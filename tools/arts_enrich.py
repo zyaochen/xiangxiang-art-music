@@ -17,10 +17,25 @@
 from __future__ import annotations
 
 from arts_enrich_gold import gold_enrichment
+from music_estates import music_gold_a, music_gold_b, music_gold_c
+from other_china_estates import china_gold, other_west_gold
 from west_figures_estates import west_figures_gold
+from west_landscapes_estates import (
+    west_figures_gold2,
+    west_flowers_gold,
+    west_landscapes_gold,
+)
 
 GOLD = gold_enrichment()
 GOLD.update(west_figures_gold())
+GOLD.update(west_figures_gold2())
+GOLD.update(west_landscapes_gold())
+GOLD.update(west_flowers_gold())
+GOLD.update(other_west_gold())
+GOLD.update(china_gold())
+GOLD.update(music_gold_a())
+GOLD.update(music_gold_b())
+GOLD.update(music_gold_c())
 
 # 流派 / 风格细节：把按风格分组的 era_background 真实化
 STYLE_HISTORY = {
