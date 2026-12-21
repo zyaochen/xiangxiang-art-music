@@ -8,6 +8,8 @@ import json
 import sys
 from pathlib import Path
 
+from arts_enrich import template_enrichment
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 BOOK_DIR = ROOT / "book"
@@ -116,9 +118,107 @@ CHAPTER_SPEC = [
 ]
 
 
-def render_painting_card(p: dict, m: dict) -> str:
+def _qa_block(qa: dict) -> str:
+    opts = qa.get("options") or []
+    if len(opts) != 3:
+        return ""
+    ans_idx = qa.get("answer", 0)
+    letters = ["A", "B", "C"]
+    lines = [f'\n??? tip "亲子小问答：{qa.get("q", "")}"']
+    options_str = " ｜ ".join(f"{letters[i]}. {o}" for i, o in enumerate(opts))
+    lines.append(f"    选项：{options_str}\n")
+    correct = opts[ans_idx]
+    lines.append(
+        f"    **答案**：**{letters[ans_idx]}. {correct}** — {qa.get('explain', '')}"
+    )
+    return "\n".join(lines)
+
+
+def _chapter_index_table(items: list[dict], kind: str) -> str:
+    if not items:
+        return ""
+    if kind == "painting":
+        rows = [
+            f"## 本卷速查表（共 {len(items)} 件）\n",
+            "| 编号 | 作品 | 艺术家 · 时代 | 国家 | 主色 |",
+            "|---|---|---|---|---|",
+        ]
+        for p in items:
+            rows.append(
+                f"| {p['code']} | **{p['name']}** | {p['artist']} · {p['year_label']} | {p['country']} | {p['color_word']} |"
+            )
+    else:
+        rows = [
+            f"## 本卷速查表（共 {len(items)} 支）\n",
+            "| 编号 | 曲目 | 作曲家 · 时代 | 主奏乐器 / 时长 |",
+            "|---|---|---|---|",
+        ]
+        for t in items:
+            rows.append(
+                f"| {t['code']} | **{t['name']}** | {t['composer']} · {t['year_label']} | {t['instrument']} · {t['duration_hint']} |"
+            )
+    return "\n".join(rows) + "\n\n---\n"
+
+
+def _chapter_tail(items: list[dict], kind: str) -> str:
+    if not items:
+        return ""
+    a, b = (items + items)[0], (items + items)[1] if len(items) > 1 else items[0]
+    if kind == "painting":
+        qa1 = {
+            "q": f"《{a['name']}》是哪位艺术家的作品？",
+            "options": [a["artist"], "拉斐尔", "达 · 芬奇"],
+            "answer": 0,
+            "explain": f"答对啦！《{a['name']}》是 {a['artist']} 在 {a['year_label']}创作的。",
+        }
+        qa2 = {
+            "q": f"《{b['name']}》来自哪个国家/地区？",
+            "options": [b["country"], "南极洲", "北冰洋"],
+            "answer": 0,
+            "explain": f"答对啦！《{b['name']}》来自 {b['country']}。",
+        }
+    else:
+        qa1 = {
+            "q": f"《{a['name']}》的作曲家是谁？",
+            "options": [a["composer"], "黄自", "冼星海"],
+            "answer": 0,
+            "explain": f"答对啦！《{a['name']}》是 {a['composer']} 所写。",
+        }
+        qa2 = {
+            "q": f"《{b['name']}》的主奏乐器 / 配置是什么？",
+            "options": [b["instrument"], "三角铁独奏", "口哨"],
+            "answer": 0,
+            "explain": f"答对啦！《{b['name']}》以「{b['instrument']}」为主。",
+        }
+    return (
+        "---\n\n"
+        "## 🌙 章末睡前 3 分钟\n\n"
+        + _qa_block(qa1).replace('??? tip "亲子小问答', '??? tip "章末亲子问答 1')
+        + "\n\n"
+        + _qa_block(qa2).replace('??? tip "亲子小问答', '??? tip "章末亲子问答 2')
+        + "\n\n### 安静读 1 分钟\n\n"
+        "合上书，爸爸妈妈与孩子各自闭上眼睛 20 秒——回想今天最打动的一件作品，"
+        "用一句话告诉对方「为什么它被记住了」。"
+    )
+
+
+def render_painting_card(
+    p: dict, m: dict, items_by_id: dict[str, dict] | None = None
+) -> str:
     author = m.get("author", "Wikimedia Commons")
     lic = m.get("license", "Public Domain")
+    en = template_enrichment(p)
+    mag_lines = "\n".join(f"  - {x}" for x in en.get("magnifier_3", []))
+    looks = en.get("lookalikes") or []
+    if looks and items_by_id:
+        names = [
+            items_by_id.get(x, {}).get("name", x) for x in looks if x in items_by_id
+        ]
+        looks_str = (
+            "、".join(f"《{n}》" for n in names) if names else "（本卷内对照待补全）"
+        )
+    else:
+        looks_str = "（本卷内对照待补全）"
     return f"""## {p["code"]} · {p["name"]}（{p["artist"]} · {p["year_label"]}）
 
 <div class="enc-card">
@@ -130,19 +230,42 @@ def render_painting_card(p: dict, m: dict) -> str:
 
 ![{p["name"]} · {p["artist"]}](assets/photos/{p["id"]}.webp)
 
+> **🌏 创作现场**：{en["habitat"]}
+> **📜 时代背景**：{en["era_background"]}
+
 - **👶 3 岁指着看**：{p["age3"]}
 - **🤔 4 岁为什么**：{p["age4"]}
 - **🔬 5–6 岁小科学家**：{p["age5"]}
 - **✨ 哇！冷知识**：{p["fun_fact"]}
-- **🎨 亲子互动**：{p["interaction"]}
+- **🔍 放大镜 3 个特征**：
+{mag_lines}
+- **🎵 诗与艺术警句**：{en["poem_or_song"]}
+- **🎨 亲子手工**：{en["hands_on"]}
+- **👀 同款流派对照**：{looks_str}
+- **📚 姐妹馆互链**：{en["sister_link"]}
 - *图源：{author}（{lic}）*
 </div>
+{_qa_block(en.get("parent_qa", {}))}
 """
 
 
-def render_music_card(track: dict, m: dict) -> str:
+def render_music_card(
+    track: dict, m: dict, items_by_id: dict[str, dict] | None = None
+) -> str:
     author = m.get("author", "Wikimedia Commons")
     lic = m.get("license", "Open License")
+    en = template_enrichment(track)
+    mag_lines = "\n".join(f"  - {x}" for x in en.get("magnifier_3", []))
+    looks = en.get("lookalikes") or []
+    if looks and items_by_id:
+        names = [
+            items_by_id.get(x, {}).get("name", x) for x in looks if x in items_by_id
+        ]
+        looks_str = (
+            "、".join(f"《{n}》" for n in names) if names else "（本卷内对照待补全）"
+        )
+    else:
+        looks_str = "（本卷内对照待补全）"
     return f"""## {track["code"]} · {track["name"]}（{track["composer"]} · {track["year_label"]}）
 
 <div class="enc-card">
@@ -155,13 +278,22 @@ def render_music_card(track: dict, m: dict) -> str:
 
 <audio controls preload="none" src="assets/audio/{track["id"]}.mp3" style="width:100%"></audio>
 
+> **🌏 创作现场**：{en["habitat"]}
+> **📜 时代背景**：{en["era_background"]}
+
 - **👶 3 岁指着听**：{track["age3"]}
 - **🤔 4 岁为什么**：{track["age4"]}
 - **🔬 5–6 岁小侦探**：{track["age5"]}
 - **✨ 哇！冷知识**：{track["fun_fact"]}
-- **🎵 亲子互动**：{track["interaction"]}
+- **🔍 放大镜 3 个特征**：
+{mag_lines}
+- **🎵 乐句原文**：{en["poem_or_song"]}
+- **🎨 亲子动作**：{en["hands_on"]}
+- **👀 同款时代对照**：{looks_str}
+- **📚 姐妹馆互链**：{en["sister_link"]}
 - *演奏/音频来源：{author}（{lic}）*
 </div>
+{_qa_block(en.get("parent_qa", {}))}
 """
 
 
@@ -263,20 +395,27 @@ def render_outputs() -> dict[Path, str]:
             items = [p for p in paintings if p["category"] in cats]
         else:
             items = [m for m in music if m["category"] in cats]
+        items_by_id = {it["id"]: it for it in items}
         chunks = [
             f"# {code}｜{stage}｜{title}\n",
             f"![{title}](assets/svg/{svg_name})\n",
             f"> 本章收录 **{len(items)} 件作品**，全部配有开放许可、艺术家背景、3/4/5–6 岁三层口播与可一键互动的亲子小实验。\n",
+            _chapter_index_table(items, kind),
         ]
         for it in items:
             if kind == "painting":
                 chunks.append(
-                    render_painting_card(it, manifest.get(f"painting:{it['id']}", {}))
+                    render_painting_card(
+                        it, manifest.get(f"painting:{it['id']}", {}), items_by_id
+                    )
                 )
             else:
                 chunks.append(
-                    render_music_card(it, manifest.get(f"music:{it['id']}", {}))
+                    render_music_card(
+                        it, manifest.get(f"music:{it['id']}", {}), items_by_id
+                    )
                 )
+        chunks.append(_chapter_tail(items, kind))
         outputs[BOOK_DIR / fname] = "\n".join(chunks)
 
     svg_assets = [
