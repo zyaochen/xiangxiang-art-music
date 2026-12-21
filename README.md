@@ -5,7 +5,7 @@
 - **在线电子书（推荐收藏在手机 / iPad 随时翻阅）**：<https://zyaochen.github.io/xiangxiang-art-music/>
 - **想想的艺术游乐场（看画放大镜 · 听曲猜画 · 听声辨乐器 · 红黄蓝调色盘 · 手作打印中心 · 一键离线包）**：<https://zyaochen.github.io/xiangxiang-art-music/playground/>
 - **从总览开始翻阅**：[`book/README.md`](book/README.md) ｜ **结构化数据**：[`data/arts.json`](data/arts.json) ｜ **图片署名清单**：[`CREDITS.md`](CREDITS.md)
-- **姐妹馆**：🌿 [想想的自然万物大百科](https://zyaochen.github.io/xiangxiang-encyclopedia/) ｜ 🎠 [想想的 3–6 岁成长手账](https://zyaochen.github.io/xiangxiang-3to6/) ｜ 🌍 [想想的世界地图与中国游历馆](https://zyaochen.github.io/xiangxiang-atlas/)
+- **姐妹馆**：🌿 [想想的自然万物大百科](https://zyaochen.github.io/xiangxiang-encyclopedia/) ｜ 🎠 [想想的 3–6 岁成长手账](https://zyaochen.github.io/xiangxiang-3to6/) ｜ 🌍 [想想的世界地图](https://zyaochen.github.io/xiangxiang-atlas/) ｜ 🏙️ [城市生活社会馆](https://zyaochen.github.io/xiangxiang-city-life/) ｜ 🏮 [中国文化时间长河馆](https://zyaochen.github.io/xiangxiang-culture-time/)
 
 ![想想的名画、古典乐与亲子手作馆全景路线](book/assets/svg/00-art-music-overview.svg)
 
