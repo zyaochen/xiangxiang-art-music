@@ -30,10 +30,10 @@ def main() -> int:
     arts = json.loads((DATA_DIR / "arts.json").read_text(encoding="utf-8"))
     paintings = arts.get("paintings", [])
     music = arts.get("music", [])
-    if len(paintings) != 48:
-        errs.append(f"Expected 48 paintings, got {len(paintings)}")
-    if len(music) != 36:
-        errs.append(f"Expected 36 music tracks, got {len(music)}")
+    if len(paintings) != 51:
+        errs.append(f"Expected 51 paintings, got {len(paintings)}")
+    if len(music) != 42:
+        errs.append(f"Expected 42 music tracks, got {len(music)}")
 
     md_files = sorted(BOOK_DIR.glob("*.md"))
     if len(md_files) != 13:

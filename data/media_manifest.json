@@ -672,6 +672,78 @@
       "author": "Orgelputzer",
       "bytes": 25305,
       "sha256": "862f681350042432bc45ec59ef6b635a6faefd7005146456cb28599c8f9c5d24"
+    },
+    "painting:angelus-millet": {
+      "file": "book/assets/photos/angelus-millet.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_(II)_001.jpg",
+      "license": "Public domain",
+      "author": "Jean-François Millet",
+      "bytes": 37094,
+      "sha256": "cf8a77c2f678a698da0419936150a2847e5738a7d05ee4c24440a2821b74395a"
+    },
+    "painting:rhinoceros-duerer": {
+      "file": "book/assets/photos/rhinoceros-duerer.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCrer%27s_Rhinoceros,_1515.jpg",
+      "license": "Public domain",
+      "author": "Albrecht Dürer",
+      "bytes": 91096,
+      "sha256": "c68d8419d8d144d8ac5e00c0ab69b89327487b1d1ba077bd00d5069b5da9ab0d"
+    },
+    "painting:iris-korin": {
+      "file": "book/assets/photos/iris-korin.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KORIN-Irises-R.jpg",
+      "license": "Public domain",
+      "author": "Ogata Korin, died 1716",
+      "bytes": 46882,
+      "sha256": "02b561e685bca0a3448f26ad280884cae41fb766692eced89bb3338ade7f3bab"
+    },
+    "music:schubert-trout": {
+      "file": "book/assets/audio/schubert-trout.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:F._Schubert._Serenada._in_Ukrainian_(Otroshenko,_audio).ogg",
+      "license": "CC BY-SA 4.0",
+      "author": "A1",
+      "bytes": 24990,
+      "sha256": "c7c6b52f25f46139c3d083a8200dd79966ad34b9a01b8c0219e573ed2478006e"
+    },
+    "music:eine-kleine-andante": {
+      "file": "book/assets/audio/eine-kleine-andante.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mozart_-_Serenade_No._13_for_strings_in_G_major,_K._525_-_Romanze.ogg",
+      "license": "Public domain",
+      "author": "Wolfgang Amadeus Mozart",
+      "bytes": 25826,
+      "sha256": "958f0d30a9cdc60f32c7c977644858bfbf2cf7298613d95b10d1a77a5eeb253e"
+    },
+    "music:haydn-clock": {
+      "file": "book/assets/audio/haydn-clock.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Geneva_Camerata_-_Haydn%27s_Symphony_No.101_in_D_major_(The_Clock),_Hob.I-101_-_II._Andante.ogg",
+      "license": "CC BY 3.0",
+      "author": "The Geneva Camerata",
+      "bytes": 24677,
+      "sha256": "643516240ac66da3e049382d254be48b292aae7d2ea9d3bcc3601f28f302a0f3"
+    },
+    "music:erhu-erquan": {
+      "file": "book/assets/audio/erhu-erquan.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BA%8C%E6%B3%89%E6%98%A0%E6%9C%88.ogg",
+      "license": "CC BY-SA 4.0",
+      "author": "Originally composed and performed by 阿炳 (Abing), record by: David290 , performed by :Zhang Peijian",
+      "bytes": 24781,
+      "sha256": "4f6e26350bf07fe71ab2443e772b9ca4c1f99ecfba834ffb4167705707069919"
+    },
+    "music:macdowell-wild-rose": {
+      "file": "book/assets/audio/macdowell-wild-rose.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:To_A_Wild_Rose-_Edward_MacDowell_(played_by_blackhat999).wav",
+      "license": "CC0",
+      "author": "blackhat999",
+      "bytes": 24677,
+      "sha256": "bf8e015148ba293da98e02052876bac0da0ec55647c25503ffc3ce9fa5a97c99"
+    },
+    "music:grieg-hall-mountain": {
+      "file": "book/assets/audio/grieg-hall-mountain.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Musopen_-_In_the_Hall_Of_The_Mountain_King.ogg",
+      "license": "Public domain",
+      "author": "Grieg, Edvard; Musopen Symphony Orchestra",
+      "bytes": 25513,
+      "sha256": "975c467e059d9463798b4bd5cf1ab3fe591cba6b47740812b8e28c2124c4f122"
     }
   }
 }

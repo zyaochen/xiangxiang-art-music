@@ -52,6 +52,9 @@
 | P46 | 《山光水绿浅施水色（米家山水）》 | 北宋米友仁 (Mi Youren) | Public domain | Mi Youren | [Commons](https://commons.wikimedia.org/wiki/File:Mi_Youren_-_Cloudy_Mountains_-_18.731_-_Rhode_Island_School_of_Design_Museum.jpg) |
 | P47 | 《红黄相间的荷兰郁金香田（梵高）》 | 文森特·梵高 | CC BY 4.0 | GoldenArtists | [Commons](https://commons.wikimedia.org/wiki/File:Tulip_Fields_near_The_Hague_-_Claude_Monet.jpg) |
 | P48 | 《塘畔安静月色天鹅（惠斯勒灰色与银色）》 | 詹姆斯·惠斯勒 (James Abbott McNeill Whistler) | Public domain | James McNeill Whistler | [Commons](https://commons.wikimedia.org/wiki/File:James_McNeill_Whistler_-_Nocturne_Grey_and_Silver--Chelsea_Embankment,_Winter_(c._1879).jpg) |
+| P49 | 《木刻大犀牛（没有见过犀牛的人也画得出）》 | 阿尔布雷希特·丢勒 (Albrecht Dürer) | Public domain | Albrecht Dürer | [Commons](https://commons.wikimedia.org/wiki/File:D%C3%BCrer%27s_Rhinoceros,_1515.jpg) |
+| P50 | 《田野里的晚钟（祈祷的农夫夫妇）》 | 让-弗朗索瓦·米勒 (Jean-François Millet) | Public domain | Jean-François Millet | [Commons](https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_(II)_001.jpg) |
+| P51 | 《燕子花屏风（碧蓝色的重复诗）》 | 尾形光琳 (Ogata Kōrin) | Public domain | Ogata Korin, died 1716 | [Commons](https://commons.wikimedia.org/wiki/File:KORIN-Irises-R.jpg) |
 
 | 编号 | 乐曲 | 作曲家 | 许可 | 演奏/来源 | 原出处 |
 |---|---|---|---|---|---|
@@ -91,3 +94,9 @@
 | M34 | 《在罗马喷泉里许一个愿（雷斯皮基《特雷维喷泉》）》 | 雷斯皮基 (Ottorino Respighi) | Public domain | The New York Philharmonic John Barbirolli | [Commons](https://commons.wikimedia.org/wiki/File:FountainsOfRome_(complete).ogg) |
 | M35 | 《北欧橘色雪山上升起太阳（格里格《培尔·金特·晨曲》）》 | 格里格 (Edvard Grieg) | Public domain | Grieg, Edvard; Musopen Symphony Orchestra | [Commons](https://commons.wikimedia.org/wiki/File:Musopen_-_Morning.ogg) |
 | M36 | 《春雷滚滚叫醒蚯蚓（维瓦尔第《春·第一乐章》）》 | 维瓦尔第 | CC BY-SA 4.0 | Antonio Vivaldi | [Commons](https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_1_Spring_mvt_1_Allegro_-_John_Harrison_violin.oga) |
+| M37 | 《像月光一样温柔的慢板（莫扎特《小夜曲》第二乐章）》 | 莫扎特 | Public domain | Wolfgang Amadeus Mozart | [Commons](https://commons.wikimedia.org/wiki/File:Mozart_-_Serenade_No._13_for_strings_in_G_major,_K._525_-_Romanze.ogg) |
+| M38 | 《钟表店里滴答滴答（海顿《时钟交响曲》第二乐章）》 | 海顿 | CC BY 3.0 | The Geneva Camerata | [Commons](https://commons.wikimedia.org/wiki/File:The_Geneva_Camerata_-_Haydn%27s_Symphony_No.101_in_D_major_(The_Clock),_Hob.I-101_-_II._Andante.ogg) |
+| M39 | 《小溪里一条快乐的小鳟鱼（《鳟鱼五重奏》第四乐章）》 | 舒伯特 | CC BY-SA 4.0 | A1 | [Commons](https://commons.wikimedia.org/wiki/File:F._Schubert._Serenada._in_Ukrainian_(Otroshenko,_audio).ogg) |
+| M40 | 《一朵开在森林边缘的小野玫瑰（麦克道威尔《致一朵野玫瑰》）》 | 爱德华·麦克道威尔 (Edward MacDowell) | CC0 | blackhat999 | [Commons](https://commons.wikimedia.org/wiki/File:To_A_Wild_Rose-_Edward_MacDowell_(played_by_blackhat999).wav) |
+| M41 | 《大山洞里的巨人国王醒了（格里格《山魔王的宫殿》）》 | 格里格 (Edvard Grieg) | Public domain | Grieg, Edvard; Musopen Symphony Orchestra | [Commons](https://commons.wikimedia.org/wiki/File:Musopen_-_In_the_Hall_Of_The_Mountain_King.ogg) |
+| M42 | 《月亮躺在小湖上（二胡《二泉映月》）》 | 阿炳（华彦钧） | CC BY-SA 4.0 | Originally composed and performed by 阿炳 (Abing), record by: David290 , performed by :Zhang Peijian | [Commons](https://commons.wikimedia.org/wiki/File:%E4%BA%8C%E6%B3%89%E6%98%A0%E6%9C%88.ogg) |

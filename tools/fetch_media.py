@@ -60,6 +60,9 @@ CURATED_FILES: dict[str, str] = {
     "pink-peach": "File:Vincent van Gogh - De roze boomgaard - Google Art Project.jpg",
     "circus": "File:Renoir, Pierre-Auguste - Dance at Le Moulin de la Galette, 1876.jpg",
     "blue-heron": "File:Emperor Huizong - Plum Blossoms and Wild Partridge - Google Art Project.jpg",
+    # v3.0 additions
+    "rhinoceros-duerer": "File:Dürer's Rhinoceros, 1515.jpg",
+    "iris-korin": "File:KORIN-Irises-R.jpg",
 }
 
 ALLOWED_LICENSES = (

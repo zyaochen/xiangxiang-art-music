@@ -9,7 +9,7 @@ class TestArtsData(unittest.TestCase):
     def test_paintings_schema_and_counts(self) -> None:
         arts = json.loads((ROOT / "data" / "arts.json").read_text(encoding="utf-8"))
         paintings = arts["paintings"]
-        self.assertEqual(len(paintings), 48)
+        self.assertEqual(len(paintings), 51)
         for p in paintings:
             for k in (
                 "id",
@@ -33,7 +33,7 @@ class TestArtsData(unittest.TestCase):
     def test_music_schema_and_counts(self) -> None:
         arts = json.loads((ROOT / "data" / "arts.json").read_text(encoding="utf-8"))
         music = arts["music"]
-        self.assertEqual(len(music), 36)
+        self.assertEqual(len(music), 42)
         for m in music:
             for k in (
                 "id",

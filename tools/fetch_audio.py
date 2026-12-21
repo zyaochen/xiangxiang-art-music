@@ -175,6 +175,12 @@ CURATED_AUDIO_FILES: dict[str, str] = {
     "eine-kleine": "File:Mozart - Eine kleine Nachtmusik - 1. Allegro.ogg",
     "hummel-trumpet": "File:Clarke Trumpet Voluntary.ogg",
     "danube": 'File:"An der schönen, blauen Donau" performed by the U.S. Marine Band.mp3',
+    # v3.0 additions
+    "eine-kleine-andante": "File:Mozart - Serenade No. 13 for strings in G major, K. 525 - Romanze.ogg",
+    "haydn-clock": "File:The Geneva Camerata - Haydn's Symphony No.101 in D major (The Clock), Hob.I-101 - II. Andante.ogg",
+    "erhu-erquan": "File:二泉映月.ogg",
+    "macdowell-wild-rose": "File:To A Wild Rose- Edward MacDowell (played by blackhat999).wav",
+    "grieg-hall-mountain": "File:Musopen - In the Hall Of The Mountain King.ogg",
 }
 
 

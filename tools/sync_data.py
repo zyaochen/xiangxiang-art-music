@@ -312,11 +312,11 @@ def render_readme(paintings: list[dict], music: list[dict]) -> str:
     table = "\n".join(rows)
     return f"""# ARTM-00｜想想的名画、古典乐与亲子手作馆
 
-> 献给**想想妈妈**和**想想**的 3–6 岁艺术与古典音乐启蒙绘本馆：**48 幅公版传世名画 WebP（跨越七世纪的中国工笔 / 水墨与西洋油画 / 日本浮世绘）** + **36 段开放许可古典乐 15 秒精选 MP3** + **30 张周末亲子手作卡**，配备护眼零广告的 **[想想的艺术游乐场](playground/)**（看画放大镜 · 听曲猜画 · 听声辨乐器 · 红黄蓝调色盘实验 · 手作打印中心）。
+> 献给**想想妈妈**和**想想**的 3–6 岁艺术与古典音乐启蒙绘本馆：**51 幅公版传世名画 WebP（跨越七世纪的中国工笔 / 水墨与西洋油画 / 日本浮世绘）** + **42 段开放许可古典乐 15 秒精选 MP3** + **30 张周末亲子手作卡**，配备护眼零广告的 **[想想的艺术游乐场](playground/)**（看画放大镜 · 听曲猜画 · 听声辨乐器 · 红黄蓝调色盘实验 · 手作打印中心）。
 
 ![想想的名画、古典乐与亲子手作馆全景路线](assets/svg/00-art-music-overview.svg)
 
-## 全书目录（13 篇 · 48 画 + 36 曲 + 30 手作）
+## 全书目录（13 篇 · 51 画 + 42 曲 + 30 手作）
 
 | 编号 | 分卷 | 章节标题 | 收录 | 看点 |
 |---|---|---|---:|---|
@@ -324,7 +324,7 @@ def render_readme(paintings: list[dict], music: list[dict]) -> str:
 
 ## 艺术、安全与隐私底线
 
-- **48 幅公版名画 + 36 段古典乐全部授权清白**：取自 Wikimedia Commons 开放许可（CC0 / PD / CC BY / CC BY-SA），本地 WebP + MP3 静态打包，逐条署名见 [`CREDITS.md`](../CREDITS.md)。
+- **51 幅公版名画 + 42 段古典乐全部授权清白**：取自 Wikimedia Commons 开放许可（CC0 / PD / CC BY / CC BY-SA），本地 WebP + MP3 静态打包，逐条署名见 [`CREDITS.md`](../CREDITS.md)。
 - **零上传家庭隐私**：想想最喜欢哪幅画、最爱哪段旋律、完成了几张手作卡全部只存自家本机（`localStorage` + `IndexedDB`），支持一键导出完整 JSON 备份。
 - **护眼舒适阅读**：支持无波点暖纸 / 暖杏护眼 / 柔和暗夜三色温、三档字号、专注阅读模式与 15 分钟温柔护眼提醒。
 - **公版与开放许可声明**：本馆选取的所有画作均为作者逝世满 70 年以上的公版（Public Domain）作品，所有音频均取自开放许可录音，绝不收录任何在世艺术家的在世画作或任何仍受商业保护的演出录音。
@@ -478,8 +478,11 @@ def main() -> int:
     for path, content in outputs.items():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding="utf-8")
+    arts = json.loads((DATA_DIR / "arts.json").read_text(encoding="utf-8"))
+    n_p = len(arts.get("paintings", []))
+    n_m = len(arts.get("music", []))
     print(
-        f"OK: synced {len(outputs) - 1} book chapters + playground/data.js (48 paintings + 36 music)."
+        f"OK: synced {len(outputs) - 1} book chapters + playground/data.js ({n_p} paintings + {n_m} music)."
     )
     return 0
 
