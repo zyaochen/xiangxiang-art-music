@@ -188,6 +188,7 @@ POEM_BY_CATEGORY = {
     "乐器大探险": ("「大弦嘈嘈如急雨，小弦切切如私语」", "白居易《琵琶行》 · 唐诗"),
 }
 
+
 def template_enrichment(item: dict) -> dict:
     """单条艺术作品或乐曲的深度派生（金牌直通）。"""
     iid = item["id"]
@@ -221,7 +222,9 @@ def template_enrichment(item: dict) -> dict:
             f"画家最想告诉孩子的：{style['道理']}",
         ]
         parent_qa_q = f"《{name}》是哪位艺术家创作的？"
-        parent_qa_explain = f"答对啦！这幅《{name}》是 {author} 在 {item['year_label']}创作的。"
+        parent_qa_explain = (
+            f"答对啦！这幅《{name}》是 {author} 在 {item['year_label']}创作的。"
+        )
     else:
         style = MUSIC_HISTORY.get(cat, MUSIC_HISTORY["自然与四季"])
         habitat = (
