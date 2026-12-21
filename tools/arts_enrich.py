@@ -17,8 +17,10 @@
 from __future__ import annotations
 
 from arts_enrich_gold import gold_enrichment
+from west_figures_estates import west_figures_gold
 
 GOLD = gold_enrichment()
+GOLD.update(west_figures_gold())
 
 # 流派 / 风格细节：把按风格分组的 era_background 真实化
 STYLE_HISTORY = {
