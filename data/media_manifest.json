@@ -1,0 +1,677 @@
+{
+  "version": "1.0",
+  "items": {
+    "painting:sunflowers": {
+      "file": "book/assets/photos/sunflowers.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_128.jpg",
+      "license": "Public domain",
+      "author": "Vincent van Gogh",
+      "bytes": 42176,
+      "sha256": "47ae0ebd66b344f56ab2a08f09c0b8eda1836b4bd7daf1258ba71022fafd8985"
+    },
+    "painting:starry-night": {
+      "file": "book/assets/photos/starry-night.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+      "license": "Public domain",
+      "author": "Vincent van Gogh",
+      "bytes": 90920,
+      "sha256": "2dffab22e198b90d2948a927297219d53782794c0c5ddcdc87b2d13b7fc539ac"
+    },
+    "painting:great-wave": {
+      "file": "book/assets/photos/great-wave.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg",
+      "license": "Public domain",
+      "author": "Katsushika Hokusai",
+      "bytes": 70940,
+      "sha256": "1be344c6ee9f4312586262eb178878f53b52e7753b1e15c944461c06feb34459"
+    },
+    "painting:mona-lisa": {
+      "file": "book/assets/photos/mona-lisa.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+      "license": "Public domain",
+      "author": "Leonardo da Vinci",
+      "bytes": 18622,
+      "sha256": "bf57fc96579e3ac341371430d4b8569188201660ffadf98d65411967d1628455"
+    },
+    "painting:girl-pearl": {
+      "file": "book/assets/photos/girl-pearl.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg",
+      "license": "Public domain",
+      "author": "Johannes Vermeer",
+      "bytes": 19880,
+      "sha256": "dad5467874b2cb6384dfd8c82c2cba5f23b533537d14e9c5138262201acb4c9c"
+    },
+    "painting:son-of-man": {
+      "file": "book/assets/photos/son-of-man.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Children_of_Men_Baby.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "FR",
+      "bytes": 27310,
+      "sha256": "4ee94445096b2634b16c3160b6d1be0785668f89b2f44fabef774c5a8fb48c50"
+    },
+    "painting:thunder-flower": {
+      "file": "book/assets/photos/thunder-flower.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Li_Song,_Basket_of_Flowers.jpg",
+      "license": "Public domain",
+      "author": "Li Song",
+      "bytes": 44262,
+      "sha256": "4fe22a2288d8a043103865dc1a75c0df41f8577c72919009de08343abd2cccfb"
+    },
+    "painting:cherry-blossom-cat": {
+      "file": "book/assets/photos/cherry-blossom-cat.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Utagawa_Kuniyoshi,_Portrait_of_Chicasei_Goy%C3%B4_(Wu_Yong)_(1827%E2%80%931830).jpg",
+      "license": "Public domain",
+      "author": "Utagawa Kuniyoshi",
+      "bytes": 39098,
+      "sha256": "8b3fbb6f7288fae2c2f5386cf312a3972f110eff435837801c8b4065815cbc31"
+    },
+    "painting:清明上河图": {
+      "file": "book/assets/photos/清明上河图.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Along_the_River_7-119-3.jpg",
+      "license": "Public domain",
+      "author": "Chen Mei (陳枚), Sun Hu (孫祜), Jin Kun (金昆), Dai Hong (戴洪) and Cheng Zhidao (程志道), five court painters under t...",
+      "bytes": 3970,
+      "sha256": "99f7de0000d0a546a145680226fc5fc540f1d05259577d3295b12b941674a6e9"
+    },
+    "painting:water-mill": {
+      "file": "book/assets/photos/water-mill.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Meindert_Hobbema_001.jpg",
+      "license": "Public domain",
+      "author": "Meindert Hobbema",
+      "bytes": 37946,
+      "sha256": "4acbad0d502c7043af09ff55898aa9ab389f15bf8ed020f8883531b662a2974f"
+    },
+    "painting:beach": {
+      "file": "book/assets/photos/beach.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Manet_and_the_French_impressionists-_Pissarro-Claude_Monet-Sisley-Renoir-Berthe_Morisot-C%C3%A9zanne-Guillaumin_(1910)_(14596777548).jpg",
+      "license": "No restrictions",
+      "author": "Internet Archive Book Images",
+      "bytes": 47422,
+      "sha256": "036946f63d519fd589aee69841d433b3ecc96a3c0680b67fc41ef3f1ebf70217"
+    },
+    "painting:sunday": {
+      "file": "book/assets/photos/sunday.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte,_Georges_Seurat,_1884.jpg",
+      "license": "Public domain",
+      "author": "Georges Seurat",
+      "bytes": 74228,
+      "sha256": "5708854e25999a68cac0d5288ab49a0836db21393a888e90d18977b750d224bb"
+    },
+    "painting:water-babies": {
+      "file": "book/assets/photos/water-babies.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_On_the_Beach_-_Google_Art_Project.jpg",
+      "license": "Public domain",
+      "author": "Édouard Manet",
+      "bytes": 34850,
+      "sha256": "b8dcfc68612570892d7deac29c285ef1ca47efaf1334824b180e3585c16c4f86"
+    },
+    "painting:flowers-vase": {
+      "file": "book/assets/photos/flowers-vase.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amandelbloesem_-_s0176V1962_-_Van_Gogh_Museum.jpg",
+      "license": "Public domain",
+      "author": "Vincent van Gogh",
+      "bytes": 62694,
+      "sha256": "85cac49c017ed07c92af6233998be8e49f025706040f3d4a49d99683e43d4b5b"
+    },
+    "painting:mountain-water": {
+      "file": "book/assets/photos/mountain-water.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mi_Youren_-_Cloudy_Mountains_-_18.731_-_Rhode_Island_School_of_Design_Museum.jpg",
+      "license": "Public domain",
+      "author": "Mi Youren",
+      "bytes": 9136,
+      "sha256": "a149c58668377229ce6f9349db2eaca7fd76fb178ede2afbbf67253eafc4fb69"
+    },
+    "painting:garden-tulips": {
+      "file": "book/assets/photos/garden-tulips.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tulip_Fields_near_The_Hague_-_Claude_Monet.jpg",
+      "license": "CC BY 4.0",
+      "author": "GoldenArtists",
+      "bytes": 76704,
+      "sha256": "52a748a6d43d63530bb60aefb9694ed36dfbcd866def3b638e46b23b076adaeb"
+    },
+    "painting:composition-mondrian": {
+      "file": "book/assets/photos/composition-mondrian.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mondriaanmode_door_Yves_St_Laurent_(1966).jpg",
+      "license": "CC0",
+      "author": "Eric Koch for Anefo",
+      "bytes": 34942,
+      "sha256": "9ee66cb8ad491201bccaea67b96add9778f7062eee2d5a4ce4ecf022c669ff4e"
+    },
+    "painting:shabal": {
+      "file": "book/assets/photos/shabal.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jean_Sim%C3%A9on_Chardin_-_The_Prayer_before_Meal_-_WGA04768.jpg",
+      "license": "Public domain",
+      "author": "Jean-Baptiste-Siméon Chardin",
+      "bytes": 17906,
+      "sha256": "a8be88a1a19920482c352f23cd2749317e272f41aae1f01702a99d2ee2f7a08b"
+    },
+    "painting:qianli-jiangshan": {
+      "file": "book/assets/photos/qianli-jiangshan.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wang_Ximeng._A_Thousand_Li_of_Rivers_and_Mountains._(Complete,_51,3x1191,5_cm)._1113._Palace_museum,_Beijing.jpg",
+      "license": "Public domain",
+      "author": "Wang Xi",
+      "bytes": 3506,
+      "sha256": "a97a990b96ad2eb5c93ed772af51a7afd6a47e14958ba5966fabd760a92b5304"
+    },
+    "painting:富春山居图": {
+      "file": "book/assets/photos/富春山居图.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dwelling_in_the_Fuchun_Mountains_(first_half).JPG",
+      "license": "Public domain",
+      "author": "Huang Gongwang",
+      "bytes": 52956,
+      "sha256": "e954efb8e86430f9f37774d692b1bcc7ac8c25af4bbd403033f2fe7fb198e5e8"
+    },
+    "painting:lady-fan": {
+      "file": "book/assets/photos/lady-fan.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Court_Ladies_Preparing_Newly_Woven_Silk.jpg",
+      "license": "Public domain",
+      "author": "Zhang Xuan",
+      "bytes": 4922,
+      "sha256": "791c275c86102eb7f4592c3fa888b4f8c178e72af4ab58339648845e347343b6"
+    },
+    "painting:lanting": {
+      "file": "book/assets/photos/lanting.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Poetry_Gathering_at_the_Orchid_Pavilion_(Hobara_Museum_of_History_and_Culture).jpg",
+      "license": "Public domain",
+      "author": "Kumasaka Tekizan 熊坂適山 (1796-1864)",
+      "bytes": 70560,
+      "sha256": "49d0883ac4dec3828aeb46f01538fa00d1f3a2df407d654da658a658ba48b664"
+    },
+    "painting:water-carrier": {
+      "file": "book/assets/photos/water-carrier.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg",
+      "license": "Public domain",
+      "author": "Johannes Vermeer",
+      "bytes": 26004,
+      "sha256": "656ddd4248a134d2ed33e9de1c8ae94c401a495859c122ca408384526fb17405"
+    },
+    "painting:carriage": {
+      "file": "book/assets/photos/carriage.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Karren_mit_rotbraunem_Ochsen.jpeg",
+      "license": "Public domain",
+      "author": "Vincent van Gogh",
+      "bytes": 36422,
+      "sha256": "c541f27694ed5d38449c254ef12183cdd9cd589728e4920c555aa49bfc081e32"
+    },
+    "painting:peace": {
+      "file": "book/assets/photos/peace.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Titian_-_Venus_with_a_Mirror_-_Google_Art_Project.jpg",
+      "license": "Public domain",
+      "author": "Titian",
+      "bytes": 25646,
+      "sha256": "3822ff0dee91d5ea2c020d0f24bcf932399e0166b5230a8ca47d876424550b7d"
+    },
+    "painting:little-blue": {
+      "file": "book/assets/photos/little-blue.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_Blue_Dancers_(1898_Pushkin_Museum).jpg",
+      "license": "Public domain",
+      "author": "Edgar Degas",
+      "bytes": 58198,
+      "sha256": "b9af2bf208071c17b1668b05182039eb279c36ce7b5c42957d7411fb82c7c67a"
+    },
+    "painting:pond-swans": {
+      "file": "book/assets/photos/pond-swans.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:James_McNeill_Whistler_-_Nocturne_Grey_and_Silver--Chelsea_Embankment,_Winter_(c._1879).jpg",
+      "license": "Public domain",
+      "author": "James McNeill Whistler",
+      "bytes": 4524,
+      "sha256": "9db152cbc794541f16317ae9157d5b5560e15566508f2c4dff2407dce766104d"
+    },
+    "painting:water-lilies": {
+      "file": "book/assets/photos/water-lilies.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Water_Lilies_-_1906,_Ryerson.jpg",
+      "license": "Public domain",
+      "author": "Claude Monet",
+      "bytes": 49176,
+      "sha256": "c4fee4428667d71c41ff42875a0f8fd1862988d7471f2624a58cb0db95d18c82"
+    },
+    "painting:rabbits-duerer": {
+      "file": "book/assets/photos/rabbits-duerer.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hare,_1502_-_Google_Art_Project.jpg",
+      "license": "Public domain",
+      "author": "Albrecht Dürer",
+      "bytes": 27494,
+      "sha256": "d16b6f9b229f2cae2cc2819518c574efbc4b659d5864c7f45b20b23182605a8d"
+    },
+    "painting:margate-sea": {
+      "file": "book/assets/photos/margate-sea.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_064.jpg",
+      "license": "Public domain",
+      "author": "J. M. W. Turner",
+      "bytes": 38792,
+      "sha256": "f640ccbba02936d1f539b4dee58671605972ba4a5adc63e80e787db0731041e3"
+    },
+    "painting:scream": {
+      "file": "book/assets/photos/scream.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Scream_-_Google_Art_Project.jpg",
+      "license": "Public domain",
+      "author": "Edvard Munch",
+      "bytes": 33266,
+      "sha256": "9160c5f96f327ec8b26f8e9caf3447c36bb58662c7b4841ca7b7b2d812ed8055"
+    },
+    "painting:breakfast-boat": {
+      "file": "book/assets/photos/breakfast-boat.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg",
+      "license": "Public domain",
+      "author": "Pierre-Auguste Renoir",
+      "bytes": 67570,
+      "sha256": "9f7832c7eaa15cf4c4a2649d82b333bac4bb402820e5309149116e7d70e4c550"
+    },
+    "painting:韩熙载夜宴图": {
+      "file": "book/assets/photos/韩熙载夜宴图.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gu_Hongzhong%27s_Night_Revels_1_edit.jpg",
+      "license": "Public domain",
+      "author": "After Gu Hongzhong",
+      "bytes": 9268,
+      "sha256": "11ff649a20a95b4983d3882fcd2cfcf5a08822e5c3aebe831cd5af5b5cf321f6"
+    },
+    "painting:saint-germain": {
+      "file": "book/assets/photos/saint-germain.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Plum_Brandy_-_Google_Art_Project.jpg",
+      "license": "Public domain",
+      "author": "Édouard Manet",
+      "bytes": 21066,
+      "sha256": "6d05ccbabbf94b181c2d3a6910fe456f712872f7a043fd56e6456b1de882316c"
+    },
+    "painting:balcony": {
+      "file": "book/assets/photos/balcony.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_The_Balcony_-_Google_Art_Project.jpg",
+      "license": "Public domain",
+      "author": "Édouard Manet",
+      "bytes": 22498,
+      "sha256": "a42443195a049fc7b6976bd270c3327b8a035fba93ade7c8a632f16cb2c2f4ef"
+    },
+    "painting:jardin": {
+      "file": "book/assets/photos/jardin.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lady_and_Child_asleep_in_a_punter_under_the_willows_(1887)_-_John_Singer_Sargent_(1886_-_1925)_(30462902862).jpg",
+      "license": "CC BY 2.0",
+      "author": "Pedro Ribeiro Simões from Lisboa, Portugal",
+      "bytes": 68344,
+      "sha256": "3d0c1b106649a131e4584d85dcc07b6da3d379a231de3ea392498b0bd8aa18b3"
+    },
+    "painting:sun-edernes": {
+      "file": "book/assets/photos/sun-edernes.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%27Dancers_in_Pink%27_by_Edgar_Degas,_pastel,_Norton_Simon_Museum.JPG",
+      "license": "Public domain",
+      "author": "Edgar Degas",
+      "bytes": 9266,
+      "sha256": "f06fb12582aed2aa1569176b20fd5dde67810fb17760c5e7ebc50cef34b71934"
+    },
+    "painting:hay-wain": {
+      "file": "book/assets/photos/hay-wain.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:John-constable-the-hay-wain.jpg",
+      "license": "CC0",
+      "author": "John Constable",
+      "bytes": 67034,
+      "sha256": "50e0903373aa960e70fd1e48f67ba5e9ca64890bd7d0c128876872e917fb1404"
+    },
+    "painting:primavera": {
+      "file": "book/assets/photos/primavera.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg",
+      "license": "Public domain",
+      "author": "Sandro Botticelli",
+      "bytes": 76522,
+      "sha256": "4782689e11585c16888b8eba284b9011ad490836b3037c6d57f11fe8b6d70b8a"
+    },
+    "painting:harvesters": {
+      "file": "book/assets/photos/harvesters.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder-_The_Harvesters_-_Google_Art_Project.jpg",
+      "license": "Public domain",
+      "author": "Pieter Bruegel the Elder",
+      "bytes": 65160,
+      "sha256": "4c8f5291327b9b6b6cf1e86f8e61de6883412d04a074fe99bf04cbe0a9b82f45"
+    },
+    "painting:eight-horses": {
+      "file": "book/assets/photos/eight-horses.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Horse_Standing_by_Xu_Beihong,_1940.jpg",
+      "license": "Public domain",
+      "author": "Xu Beihong",
+      "bytes": 17528,
+      "sha256": "dd29d0f77ac0db792ae034353f52c67eaef9611088af7f099e08e9148eaa1d70"
+    },
+    "painting:ink-fish": {
+      "file": "book/assets/photos/ink-fish.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bada_Shanren_(Chinese,_1626-1705)_-_Fish_and_Rocks_-_1953.247_-_Cleveland_Museum_of_Art.jpg",
+      "license": "Public domain",
+      "author": "Bada Shanren",
+      "bytes": 7398,
+      "sha256": "74888b26279d76dc9742a370b28c759a46af49383fa2c8753437891c09195d5f"
+    },
+    "painting:gypsy": {
+      "file": "book/assets/photos/gypsy.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_Blue_Dancers_(1898_Pushkin_Museum).jpg",
+      "license": "Public domain",
+      "author": "Edgar Degas",
+      "bytes": 58198,
+      "sha256": "b9af2bf208071c17b1668b05182039eb279c36ce7b5c42957d7411fb82c7c67a"
+    },
+    "painting:pink-peach": {
+      "file": "book/assets/photos/pink-peach.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_roze_boomgaard_-_Google_Art_Project.jpg",
+      "license": "Public domain",
+      "author": "Vincent van Gogh",
+      "bytes": 93972,
+      "sha256": "1bfd97c266bbf637f61ae76620e080428f86f86c27af6b229b90a36fbc9f3cd9"
+    },
+    "painting:circus": {
+      "file": "book/assets/photos/circus.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Renoir,_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette,_1876.jpg",
+      "license": "Public domain",
+      "author": "Pierre-Auguste Renoir",
+      "bytes": 82090,
+      "sha256": "fcb00da904a12263f0c2820a362279714afdd7be4a53edb4be203bca494ab703"
+    },
+    "painting:blue-heron": {
+      "file": "book/assets/photos/blue-heron.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%27Plum_Blossoms_and_Cranes%27_from_the_%27Colorful_Realm_of_Living_Beings%27_by_Ito_Jakuchu.jpg",
+      "license": "Public domain",
+      "author": "Itō Jakuchū",
+      "bytes": 25626,
+      "sha256": "9731f41bbedf65d6ed3a81bc584570f50f87c69876728481b3e03bbf790b3299"
+    },
+    "painting:lollll": {
+      "file": "book/assets/photos/lollll.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:El_Caballo_de_Fernando_Botero.jpg",
+      "license": "CC BY-SA 2.5 mx",
+      "author": "Martina Fink",
+      "bytes": 23022,
+      "sha256": "45e316af1dbf6d2f6048cee038a1c2515bc7751f851f584114d655e70488bce9"
+    },
+    "painting:bamboo": {
+      "file": "book/assets/photos/bamboo.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Xubeihong_bamboo_woman.jpg",
+      "license": "Public domain",
+      "author": "The original uploader was Tiangong83 at Chinese Wikipedia .",
+      "bytes": 21862,
+      "sha256": "db53e90be36cd93ad0412adaecfb9a330a056a2260cd28a20d07d1e2703e738c"
+    },
+    "music:animal-carnival-swan": {
+      "file": "book/assets/audio/animal-carnival-swan.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:JOHN_MICHEL_CELLO-SAINT_SAENS_CARNIVAL_OF_ANIMALS_THE_SWAN.ogg",
+      "license": "CC BY-SA 3.0",
+      "author": "Camille Saint-Saëns",
+      "bytes": 26036,
+      "sha256": "324374c0a1ba7a71e5cedc26c1fcc57a04c58488f767848bf1e39907e54c9dce"
+    },
+    "music:four-seasons-spring": {
+      "file": "book/assets/audio/four-seasons-spring.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_1_Spring_mvt_1_Allegro_-_John_Harrison_violin.oga",
+      "license": "CC BY-SA 4.0",
+      "author": "Antonio Vivaldi",
+      "bytes": 25409,
+      "sha256": "435112a5809dd975ab69b8ecccac8c63b9dbf3ff56a86b152a358ca6e1456170"
+    },
+    "music:four-seasons-winter": {
+      "file": "book/assets/audio/four-seasons-winter.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_2_Summer_mvt_3_Presto_-_John_Harrison_violin.oga",
+      "license": "CC BY-SA 4.0",
+      "author": "Antonio Vivaldi",
+      "bytes": 26036,
+      "sha256": "91c882d8fcf6b340d09b69fe4cf1cf361d970be114dc41f3abdebe854a9eb7bc"
+    },
+    "music:ebb-ave-maria": {
+      "file": "book/assets/audio/ebb-ave-maria.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:JOHN_MICHEL_CELLO-BACH_AVE_MARIA.ogg",
+      "license": "Public domain",
+      "author": "Composer: Charles Gounod (1818–1893) Cello: John Michel , Professor of Cello at Central Washington Universi...",
+      "bytes": 25723,
+      "sha256": "1951174f8098c5a529b48b721cc13a6a896eef897137a55f563d678e56f05747"
+    },
+    "music:beethoven-ode": {
+      "file": "book/assets/audio/beethoven-ode.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beethoven_-_opus47-2_02.ogg",
+      "license": "CC BY-SA 2.0",
+      "author": "Ludwig van Beethoven",
+      "bytes": 25305,
+      "sha256": "22e14c14b5e0eff07a57b76831d3decdd235e1fb0bcde1fb9e0cfeef62670f30"
+    },
+    "music:haydn-surprise": {
+      "file": "book/assets/audio/haydn-surprise.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Haydn;_Symphony_No._94_%22Surprise%22,_2._Andante.ogg",
+      "license": "Public domain",
+      "author": "Boston Symphony Orchestra Serge Koussevitzky",
+      "bytes": 25514,
+      "sha256": "341caf4750abdbe641c950bdb103b28039780db75aabd1dea1ad678d2d2a97c3"
+    },
+    "music:vivaldi-winter": {
+      "file": "book/assets/audio/vivaldi-winter.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_3_Autumn_mvt_3_Allegro_-_John_Harrison_violin.oga",
+      "license": "CC BY-SA 4.0",
+      "author": "Music by Antonio Vivaldi published in 1725; Recording copyright John Harrison ( JohnHarrisonViolin.com )",
+      "bytes": 25723,
+      "sha256": "107566c7ef2c562e9e5e20dca553ec320fc4eab1a04d9856ed5bb670da3f533c"
+    },
+    "music:mendelssohn-wedding": {
+      "file": "book/assets/audio/mendelssohn-wedding.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Midsummer_Night%27s_Dream,_Op._61_-_Nocturne.ogg",
+      "license": "Public domain",
+      "author": "European Archive",
+      "bytes": 27812,
+      "sha256": "ea07b1cb3b7d1e951834289d5ea23447e5b6e26265a95b24e0da4073070ee5c0"
+    },
+    "music:bach-cello": {
+      "file": "book/assets/audio/bach-cello.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:JOHN_MICHEL_CELLO-J_S_BACH_CELLO_SUITE_1_in_G_Prelude.ogg",
+      "license": "CC BY-SA 3.0",
+      "author": "Johann Sebastian Bach",
+      "bytes": 24678,
+      "sha256": "07e6a840765e451890d1bae1fe113a184c6d4a1b18c82742eda74bf3445366fe"
+    },
+    "music:flute-little": {
+      "file": "book/assets/audio/flute-little.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mozart_-_Concerto_in_D_for_Flute_K.314.ladybyron.ogg",
+      "license": "CC BY-SA 3.0",
+      "author": "Wolfgang Amadeus Mozart",
+      "bytes": 24469,
+      "sha256": "f1cb97507578426c828de4d24d39a8ddd0ab1b5525bfdba6978b6d849f1617c3"
+    },
+    "music:gymnopedie": {
+      "file": "book/assets/audio/gymnopedie.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Debussy_Gymnopedie_1,_arrangement_of_Satie%E2%80%99s_Gymnopedie_3.wav",
+      "license": "Public domain",
+      "author": "Satie arr Debussy",
+      "bytes": 24678,
+      "sha256": "49856804edcc99bb4457131cffe45f4fd4cda814f910e16da8a8d970ba361e69"
+    },
+    "music:bach-air": {
+      "file": "book/assets/audio/bach-air.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach_-_Aria_de_la_Suite_n%C2%B03_(Air_On_The_G-String)_-_Arr_for_alto_saxophone_and_piano_-_David_Hernando_Vitores.ogg",
+      "license": "CC BY-SA 4.0",
+      "author": "Johann Sebastian Bach",
+      "bytes": 24782,
+      "sha256": "c4a06b5db736de292fb0313a0dfa9d7fa252c2eb7ab416632b4e3842cd86f9bf"
+    },
+    "music:hungarian-dance": {
+      "file": "book/assets/audio/hungarian-dance.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hungarian_Dances_-_No._5_in_F_Sharp_Minor_(Collections_in_piano)_JMC,Han.ogg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jason M. C., Han",
+      "bytes": 28021,
+      "sha256": "e5a52072103b264a104c58b99b2f5e708c84f8169d1e9db708919d4f131619e4"
+    },
+    "music:ponte-vecchio": {
+      "file": "book/assets/audio/ponte-vecchio.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FountainsOfRome_(complete).ogg",
+      "license": "Public domain",
+      "author": "The New York Philharmonic John Barbirolli",
+      "bytes": 24469,
+      "sha256": "5107252aacb7b390e1d598e10e0e910a40c9766f3cf1254e60311f17f8574df8"
+    },
+    "music:morning-mood": {
+      "file": "book/assets/audio/morning-mood.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Musopen_-_Morning.ogg",
+      "license": "Public domain",
+      "author": "Grieg, Edvard; Musopen Symphony Orchestra",
+      "bytes": 25200,
+      "sha256": "9fd9bd5cb320c40533e227765519aa9be63a001c8d94be67817f4c8399616972"
+    },
+    "music:spring-vivaldi": {
+      "file": "book/assets/audio/spring-vivaldi.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_1_Spring_mvt_1_Allegro_-_John_Harrison_violin.oga",
+      "license": "CC BY-SA 4.0",
+      "author": "Antonio Vivaldi",
+      "bytes": 25409,
+      "sha256": "435112a5809dd975ab69b8ecccac8c63b9dbf3ff56a86b152a358ca6e1456170"
+    },
+    "music:animal-carnival-lion": {
+      "file": "book/assets/audio/animal-carnival-lion.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Dying_Swan_-_black_angel_JMC_Han.ogg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jason M. C., Han",
+      "bytes": 27917,
+      "sha256": "a62083179470085efd6a8727ecd838b4602c7d6e0edf1a7805fc040030aaa7be"
+    },
+    "music:animal-carnival-elephant": {
+      "file": "book/assets/audio/animal-carnival-elephant.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Judith_Bokor_plays_Le_Cygne_by_Saint-Sa%C3%ABns.flac",
+      "license": "Public domain",
+      "author": "Judith Bokor",
+      "bytes": 24991,
+      "sha256": "51dccd29c7dcfb5cfba7ed1fa7aadfe185ae69d77de053691ae7537fd5e049d1"
+    },
+    "music:animal-carnival-aquarium": {
+      "file": "book/assets/audio/animal-carnival-aquarium.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Dying_Swan_-_black_angel_JMC_Han.ogg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jason M. C., Han",
+      "bytes": 27917,
+      "sha256": "a62083179470085efd6a8727ecd838b4602c7d6e0edf1a7805fc040030aaa7be"
+    },
+    "music:toccata-bach": {
+      "file": "book/assets/audio/toccata-bach.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Toccata_and_Fugue_in_D_Minor_(ISRC_USUAN1100350).mp3",
+      "license": "CC BY 3.0",
+      "author": "Kevin MacLeod",
+      "bytes": 24573,
+      "sha256": "93bf1a5b4acd445d7ec003ad01f7787d7827ae404ea184d339dca3b0bf7c29ea"
+    },
+    "music:canon-pachelbel": {
+      "file": "book/assets/audio/canon-pachelbel.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pachelbel_-_Canon_in_D_major,_P._37_(Guitar).ogg",
+      "license": "CC BY-SA 4.0",
+      "author": "Aitua",
+      "bytes": 27812,
+      "sha256": "0c7f0535906f632709b8980460bc28dd8f4db7d7f90b56d60ed7035898d1e686"
+    },
+    "music:voi-che-sapete": {
+      "file": "book/assets/audio/voi-che-sapete.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KV.265_12_Variations_on_Ah_vous_dirai-je,_Maman_Mozart_JMC,_Han.ogg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jason M. C., Han",
+      "bytes": 27917,
+      "sha256": "097a641ebf4f964336d3e7d21e95bcda053349dee830faaac0d6b859daf8043b"
+    },
+    "music:nutcracker-sugar": {
+      "file": "book/assets/audio/nutcracker-sugar.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Nutcracker_(Dance_of_Sugar_Plum_Fairy),_Piano_performer_JMC,_Han.ogg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jason M. C., Han",
+      "bytes": 27812,
+      "sha256": "f654a934b70a446a2cf449b1f4444032f6062dfae051065a621ecd360bd1a813"
+    },
+    "music:beethoven-fur-elise": {
+      "file": "book/assets/audio/beethoven-fur-elise.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zh-%E8%B7%AF%E5%BE%B7%E7%BB%B4%E5%B8%8C%C2%B7%E8%8C%83%C2%B7%E8%B4%9D%E5%A4%9A%E8%8A%AC-part_2.ogg",
+      "license": "CC BY-SA 3.0",
+      "author": "Speaker: Blove maple Authors of the article",
+      "bytes": 26976,
+      "sha256": "ba5b614648697532513735960a8e46d9ac1722fa92f4348a977c88dfc4995cb2"
+    },
+    "music:frog-galliard": {
+      "file": "book/assets/audio/frog-galliard.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Green_Sleeves_(The_piano_skills_abstracted_from_Chinese_Guzheng).ogg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jason M. C., Han",
+      "bytes": 28021,
+      "sha256": "01f29ba72cf6942c60a752618664ec93e09d11ca8e19fda6eff70909bc2edb54"
+    },
+    "music:bell-lullaby": {
+      "file": "book/assets/audio/bell-lullaby.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Franz_Schubert_-_Octet_-_1._Adagio_-_Allegro.ogg",
+      "license": "CC BY-SA 2.0",
+      "author": "Franz Schubert",
+      "bytes": 25409,
+      "sha256": "e05a6459706b365e3b743826697db13d2a1bb09d58f5e179ac86454e1339618f"
+    },
+    "music:clair-de-lune": {
+      "file": "book/assets/audio/clair-de-lune.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Clair_de_lune_(Claude_Debussy)_Suite_bergamasque.ogg",
+      "license": "Public domain",
+      "author": "Claude Debussy",
+      "bytes": 24678,
+      "sha256": "0e0b3af8fb7cce19dc06090f53eb1f4a24d1e34df6a7c2e4002dba716fb65286"
+    },
+    "music:beethoven-moonlight": {
+      "file": "book/assets/audio/beethoven-moonlight.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zh-%E8%B7%AF%E5%BE%B7%E7%BB%B4%E5%B8%8C%C2%B7%E8%8C%83%C2%B7%E8%B4%9D%E5%A4%9A%E8%8A%AC-part_2.ogg",
+      "license": "CC BY-SA 3.0",
+      "author": "Speaker: Blove maple Authors of the article",
+      "bytes": 26976,
+      "sha256": "ba5b614648697532513735960a8e46d9ac1722fa92f4348a977c88dfc4995cb2"
+    },
+    "music:sleeping-beauty": {
+      "file": "book/assets/audio/sleeping-beauty.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Violinist_CARRIE_REHKOPF-TCHAIKOVSKY_VIOLIN_CONCERTO_3rd_mvt.ogg",
+      "license": "CC BY-SA 3.0",
+      "author": "Pyotr Ilyich Tchaikovsky",
+      "bytes": 25618,
+      "sha256": "c1e773952f947de71bbf7dfe06e450ea44b98a2dee1838ae619e6efea943043b"
+    },
+    "music:saint-seans-tortoises": {
+      "file": "book/assets/audio/saint-seans-tortoises.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Dying_Swan_-_black_angel_JMC_Han.ogg",
+      "license": "CC BY-SA 4.0",
+      "author": "Jason M. C., Han",
+      "bytes": 27917,
+      "sha256": "a62083179470085efd6a8727ecd838b4602c7d6e0edf1a7805fc040030aaa7be"
+    },
+    "music:saint-seans-fossils": {
+      "file": "book/assets/audio/saint-seans-fossils.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Judith_Bokor_plays_Le_Cygne_by_Saint-Sa%C3%ABns.flac",
+      "license": "Public domain",
+      "author": "Judith Bokor",
+      "bytes": 24991,
+      "sha256": "51dccd29c7dcfb5cfba7ed1fa7aadfe185ae69d77de053691ae7537fd5e049d1"
+    },
+    "music:harp-magic": {
+      "file": "book/assets/audio/harp-magic.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ru-Nikolai_Rimsky-Korsakov.ogg",
+      "license": "CC BY-SA 4.0",
+      "author": "Spirkova Anna",
+      "bytes": 11825,
+      "sha256": "0257ed6f812e81efc5f240d10cfbd0678bbd70a5f7633b2c9d901aaab098edeb"
+    },
+    "music:eine-kleine": {
+      "file": "book/assets/audio/eine-kleine.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mozart_-_Eine_kleine_Nachtmusik_-_1._Allegro.ogg",
+      "license": "CC BY-SA 2.0",
+      "author": "Wolfgang Amadeus Mozart",
+      "bytes": 25200,
+      "sha256": "df7fd1d5e5694174b067851558037db16a371ed3e6bb6d4e7d43a02840cbae91"
+    },
+    "music:pizzicato": {
+      "file": "book/assets/audio/pizzicato.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%22Merry_Widow_Rag%22,_by_E._Clinton_Keithley_(1908).oga",
+      "license": "Public domain",
+      "author": "Wikimedia Commons",
+      "bytes": 28439,
+      "sha256": "877c362aaa72d52846d03cbd4c2e01e8d791b6ed17e3149365ae74d2e116017a"
+    },
+    "music:danube": {
+      "file": "book/assets/audio/danube.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%22An_der_sch%C3%B6nen,_blauen_Donau%22_performed_by_the_U.S._Marine_Band.mp3",
+      "license": "Public domain",
+      "author": "Wikimedia Commons",
+      "bytes": 24573,
+      "sha256": "8a1fc0ec8be4e21babaf81000b936ed3d3b4caecd645849a61caf92bf4af5489"
+    },
+    "music:hummel-trumpet": {
+      "file": "book/assets/audio/hummel-trumpet.mp3",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Clarke_Trumpet_Voluntary.ogg",
+      "license": "CC BY-SA 4.0",
+      "author": "Orgelputzer",
+      "bytes": 25305,
+      "sha256": "862f681350042432bc45ec59ef6b635a6faefd7005146456cb28599c8f9c5d24"
+    }
+  }
+}

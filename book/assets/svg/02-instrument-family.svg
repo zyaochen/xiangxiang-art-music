@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 510" width="860" height="510" role="img" aria-label="02-instrument-family">
+  <defs><linearGradient id="paperBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFDF8"/><stop offset="100%" stop-color="#F6F1E4"/></linearGradient><linearGradient id="oceanWash" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E0F2FE"/><stop offset="100%" stop-color="#BAE6FD"/></linearGradient></defs>
+  <rect x="0" y="0" width="860" height="510" rx="20" fill="url(#paperBg)" stroke="#DFD8C7" stroke-width="2"/>
+  <text x="430.0" y="38.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="20" font-weight="800" fill="#144E78" text-anchor="middle">交响乐队的「音高兄弟」四剑客：最高的小提琴到中背低音提琴</text>
+  <text x="430.0" y="62.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#5D6475" text-anchor="middle">同样是木头、同样有 4 根弦，身材越长声音就越低</text>
+  <rect x="16.0" y="96.0" width="158.0" height="240.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.6"/>
+  <text x="32.0" y="130.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="13.5" font-weight="800" fill="#0C4A6E" text-anchor="start">🎻 小提琴 Violin</text>
+  <text x="32.0" y="164.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#2B2D3C" text-anchor="start">音最高、身材最小</text>
+  <text x="32.0" y="198.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#2B2D3C" text-anchor="start">像小鸟、像儿歌开场</text>
+  <text x="32.0" y="218.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#2B2D3C" text-anchor="start"></text>
+  <rect x="226.0" y="96.0" width="158.0" height="240.0" rx="14" fill="#F5F3FF" stroke="#7C4DBA" stroke-width="1.6"/>
+  <text x="242.0" y="130.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="13.5" font-weight="800" fill="#4C1D95" text-anchor="start">🎻 中提琴 Viola</text>
+  <text x="242.0" y="164.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#2B2D3C" text-anchor="start">音略低、身材中等</text>
+  <text x="242.0" y="198.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#2B2D3C" text-anchor="start">像温柔大姐姐，略带鼻音</text>
+  <text x="242.0" y="218.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#2B2D3C" text-anchor="start"></text>
+  <rect x="378.0" y="96.0" width="158.0" height="240.0" rx="14" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+  <text x="394.0" y="130.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="13.5" font-weight="800" fill="#78350F" text-anchor="start">🎻 大提琴 Cello</text>
+  <text x="394.0" y="164.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#2B2D3C" text-anchor="start">音很低、要抱着它坐</text>
+  <text x="394.0" y="198.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#2B2D3C" text-anchor="start">像坐摇椅的胖大叔，最会讲故事</text>
+  <text x="394.0" y="218.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#2B2D3C" text-anchor="start"></text>
+  <rect x="588.0" y="96.0" width="158.0" height="240.0" rx="14" fill="#FFF1EC" stroke="#C85A32" stroke-width="1.6"/>
+  <text x="604.0" y="130.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="13.5" font-weight="800" fill="#9A3412" text-anchor="start">🎻 低音提琴 Double Bass</text>
+  <text x="604.0" y="164.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#2B2D3C" text-anchor="start">音最低、要站起来弹</text>
+  <text x="604.0" y="198.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#2B2D3C" text-anchor="start">像趴在地窖的恐龙，震震地板</text>
+  <text x="604.0" y="218.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#2B2D3C" text-anchor="start"></text>
+  <rect x="36.0" y="376.0" width="788.0" height="62.0" rx="14" fill="#ECFDF5" stroke="#1F6E4A" stroke-width="1.6"/>
+  <text x="430.0" y="412.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="13" font-weight="800" fill="#065F46" text-anchor="middle">家庭实验：雨点游戏——用手指在餐桌上快速弹是小提琴，在地板缓慢「咚」是低音提琴！</text>
+  <text x="430.0" y="492.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#5D6475" text-anchor="middle">本馆 M1/M2 巴赫大提琴独奏就是世界上最美的低音!</text>
+</svg>

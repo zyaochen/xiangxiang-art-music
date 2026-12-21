@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 480" width="860" height="480" role="img" aria-label="00-art-music-overview">
+  <defs><linearGradient id="paperBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFDF8"/><stop offset="100%" stop-color="#F6F1E4"/></linearGradient><linearGradient id="oceanWash" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E0F2FE"/><stop offset="100%" stop-color="#BAE6FD"/></linearGradient></defs>
+  <rect x="0" y="0" width="860" height="480" rx="20" fill="url(#paperBg)" stroke="#DFD8C7" stroke-width="2"/>
+  <text x="430.0" y="38.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="20" font-weight="800" fill="#144E78" text-anchor="middle">想想的名画、古典乐与亲子手作馆全景路线</text>
+  <text x="430.0" y="62.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#5D6475" text-anchor="middle">48 幅公版名画 · 36 段古典乐 15 秒精选 · 30 张周末亲子手作卡</text>
+  <rect x="36.0" y="96.0" width="384.0" height="136.0" rx="14" fill="#F5F3FF" stroke="#7C4DBA" stroke-width="1.6"/>
+  <text x="54.0" y="132.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="16" font-weight="800" fill="#4C1D95" text-anchor="start">🖼️ 名画馆</text>
+  <text x="54.0" y="158.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="600" fill="#5D6475" text-anchor="start">48 幅全人类公版名画</text>
+  <text x="54.0" y="190.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#2B2D3C" text-anchor="start">从梵高《星月夜》到宋徽宗《腊梅山禽图》，跨越七百与世界</text>
+  <text x="54.0" y="210.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#2B2D3C" text-anchor="start"></text>
+  <rect x="436.0" y="96.0" width="384.0" height="136.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.6"/>
+  <text x="454.0" y="132.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="16" font-weight="800" fill="#0C4A6E" text-anchor="start">🎵 古典乐</text>
+  <text x="454.0" y="158.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="600" fill="#5D6475" text-anchor="start">36 段经典 15 秒选段</text>
+  <text x="454.0" y="190.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#2B2D3C" text-anchor="start">巴赫、莫扎特、贝多芬、柴可夫斯基与维瓦尔第</text>
+  <text x="454.0" y="210.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#2B2D3C" text-anchor="start"></text>
+  <rect x="36.0" y="244.0" width="384.0" height="136.0" rx="14" fill="#ECFDF5" stroke="#1F6E4A" stroke-width="1.6"/>
+  <text x="54.0" y="280.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="16" font-weight="800" fill="#065F46" text-anchor="start">✂️ 亲子手作</text>
+  <text x="54.0" y="306.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="600" fill="#5D6475" text-anchor="start">30 张周末手作卡</text>
+  <text x="54.0" y="338.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#2B2D3C" text-anchor="start">蜡笔、水彩、撕纸、树叶、指印与环保素材</text>
+  <text x="54.0" y="358.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#2B2D3C" text-anchor="start"></text>
+  <rect x="436.0" y="244.0" width="384.0" height="136.0" rx="14" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+  <text x="454.0" y="280.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="16" font-weight="800" fill="#78350F" text-anchor="start">🎨 混色与乐器</text>
+  <text x="454.0" y="306.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="600" fill="#5D6475" text-anchor="start">调色盘与乐器家族体验</text>
+  <text x="454.0" y="338.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#2B2D3C" text-anchor="start">红黄蓝 11 种颜色的童趣碰撞 · 提琴家族 4 兄弟</text>
+  <text x="454.0" y="358.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#2B2D3C" text-anchor="start"></text>
+  <text x="430.0" y="462.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#5D6475" text-anchor="middle">点开某一幅画、某一段旋律或某一张手作卡，就是一次最温柔的艺术启蒙</text>
+</svg>
