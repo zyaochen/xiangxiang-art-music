@@ -49,7 +49,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Giuseppe_Arcimboldo_-_Summer,_1573.jpg",
       "author": "Giuseppe Arcimboldo",
       "license": "Public domain",
-      "sha256": "58c8684d5577532e"
+      "sha256": "58c8684d5577532e3b72596a9e2763f0fe56daa10fdfa045c07300c2647cd6d2",
+      "bytes": 174528
     },
     "painting:thunder-flower": {
       "file": "book/assets/photos/thunder-flower.webp",
@@ -67,7 +68,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Cats_suggested_as_the_fifty-three_stations_of_the_Tokaido.jpg",
       "author": "歌川国芳 (Utagawa Kuniyoshi, 1798 - 1861)",
       "license": "Public domain",
-      "sha256": "45208814e7c7f830"
+      "sha256": "45208814e7c7f83096844b4aed06e25e203a01fe4516f491413f2e0779d52b45",
+      "bytes": 209702
     },
     "painting:清明上河图": {
       "file": "book/assets/photos/清明上河图.webp",
@@ -93,7 +95,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Boulevard_Montmartre,_morning,_cloudy_weather_-_Google_Art_Project.jpg",
       "author": "Camille Pissarro",
       "license": "Public domain",
-      "sha256": "4e1759f674bec4b3"
+      "sha256": "4e1759f674bec4b30d11641a9458d364ea5d8a7556cdb72b7bdf84c16d681f9a",
+      "bytes": 374242
     },
     "painting:sunday": {
       "file": "book/assets/photos/sunday.webp",
@@ -143,7 +146,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg",
       "author": "Piet Mondrian",
       "license": "Public domain",
-      "sha256": "d3e0df1b73d9bd9f"
+      "sha256": "d3e0df1b73d9bd9f5436a99cff6db820ea6151b9321dca2f510fa304422f9b8f",
+      "bytes": 65096
     },
     "painting:shabal": {
       "file": "book/assets/photos/shabal.webp",
@@ -217,7 +221,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_The_Ballet_Class_-_Google_Art_Project.jpg",
       "author": "Edgar Degas",
       "license": "Public domain",
-      "sha256": "7186f1f7da9124e9"
+      "sha256": "7186f1f7da9124e918e1282d4c6d0cf34907d3adedf992fc1e5dabaf4a8f08f2",
+      "bytes": 211762
     },
     "painting:pond-swans": {
       "file": "book/assets/photos/pond-swans.webp",
@@ -299,7 +304,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg",
       "author": "Claude Monet",
       "license": "Public domain",
-      "sha256": "04d2f359d2d9ba14"
+      "sha256": "04d2f359d2d9ba1401e4e6c0ed4c625c2e3c0fed035af841ea3cf1259bf44b4f",
+      "bytes": 229016
     },
     "painting:sun-edernes": {
       "file": "book/assets/photos/sun-edernes.webp",
@@ -381,7 +387,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Auspicious_Cranes.jpg",
       "author": "Emperor Huizong of Song",
       "license": "Public domain",
-      "sha256": "64594b81a9262adb"
+      "sha256": "64594b81a9262adbda16d32ec9f6876f451ff97aaff9eba33955ed3fb6b5a28f",
+      "bytes": 99248
     },
     "painting:lollll": {
       "file": "book/assets/photos/lollll.webp",
@@ -423,7 +430,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_4_Winter_Air_Force_Strings_-_United_States_Air_Force_Band.mp3",
       "author": "Composition: Antonio Vivaldi; Performance: United States Air Force Band, Air Force Strings; Recordin",
       "license": "Public domain",
-      "sha256": "507777e658511bc7"
+      "sha256": "507777e658511bc719b9f8b56505a40d0423d401da218415a5335bb3687ace89",
+      "bytes": 90947
     },
     "music:ebb-ave-maria": {
       "file": "book/assets/audio/ebb-ave-maria.mp3",
@@ -441,7 +449,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Ode_to_Joy.ogg",
       "author": "Ludwig van Beethoven",
       "license": "Public domain",
-      "sha256": "54c32db3fc23bf0d"
+      "sha256": "54c32db3fc23bf0db8e24184ae1d3f513135f085579fbcd2884f98cd8080f8d0",
+      "bytes": 90662
     },
     "music:haydn-surprise": {
       "file": "book/assets/audio/haydn-surprise.mp3",
@@ -459,7 +468,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_4_Winter_mvt_1_Allegro_non_molto_-_John_Harrison_violin.oga",
       "author": "Music by Antonio Vivaldi published in 1725; Recording copyright John Harrison ( JohnHarrisonViolin.c",
       "license": "CC BY-SA 4.0",
-      "sha256": "8b86ef07e45b0bca"
+      "sha256": "8b86ef07e45b0bca15045dd49d6a789c2bb0fa921c1a4081a509647a0390a830",
+      "bytes": 90662
     },
     "music:mendelssohn-wedding": {
       "kind": "music",
@@ -469,7 +479,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Mendelssohn_Wedding_March_01.wav",
       "author": "Mendelssohn",
       "license": "Public domain",
-      "sha256": "2ba3ed552e41bc3e"
+      "sha256": "2ba3ed552e41bc3e3df05df16b7f7b07874b6b721d8738b8585db4e80ce9ea68",
+      "bytes": 90662
     },
     "music:bach-cello": {
       "file": "book/assets/audio/bach-cello.mp3",
@@ -535,7 +546,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_1_Spring_mvt_3_Allegro_-_John_Harrison_violin.oga",
       "author": "Music by Antonio Vivaldi published in 1725; Recording copyright John Harrison ( JohnHarrisonViolin.c",
       "license": "CC BY-SA 4.0",
-      "sha256": "33cd1226e622655c"
+      "sha256": "33cd1226e622655cb9e3e3040d8a7302d7e8637ee9b3ae89a189e4cd0c9ed8a1",
+      "bytes": 90662
     },
     "music:animal-carnival-lion": {
       "kind": "music",
@@ -545,7 +557,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Saint-Saens_-_The_Carnival_of_the_Animals_-_01_Introduction_et_marche_royale_du_lion.ogg",
       "author": "Camille Saint-Saëns",
       "license": "CC BY-SA 2.0",
-      "sha256": "c247ee274dff5dfe"
+      "sha256": "c247ee274dff5dfe9f1450d24107f63ec1a7f46e975dcbd252b6194fb3ade87c",
+      "bytes": 90662
     },
     "music:animal-carnival-elephant": {
       "kind": "music",
@@ -555,7 +568,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Saint-Saens_-_The_Carnival_of_the_Animals_-_05_L%27%C3%89l%C3%A9phant.ogg",
       "author": "Camille Saint-Saëns",
       "license": "CC BY-SA 2.0",
-      "sha256": "381382c710d18329"
+      "sha256": "381382c710d18329e6df978389974e4a2d21b05bccac6221dcb4e1a635b583f1",
+      "bytes": 90662
     },
     "music:animal-carnival-aquarium": {
       "kind": "music",
@@ -565,7 +579,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Saint-Saens_-_The_Carnival_of_the_Animals_-_07_Aquarium.ogg",
       "author": "Camille Saint-Saëns",
       "license": "CC BY-SA 2.0",
-      "sha256": "e25dfcd2a77d538e"
+      "sha256": "e25dfcd2a77d538ef9634671b76cab6f55a3adefab1a74a5a30a6f80697bc3a0",
+      "bytes": 90662
     },
     "music:toccata-bach": {
       "file": "book/assets/audio/toccata-bach.mp3",
@@ -607,7 +622,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Fur_Elise.ogg",
       "author": "Sebion7125",
       "license": "CC BY-SA 3.0",
-      "sha256": "54c1331dd3b7d8b7"
+      "sha256": "54c1331dd3b7d8b72014c00ddc37afac72fdf1d6956c80b4b6f423571b25c49d",
+      "bytes": 90662
     },
     "music:frog-galliard": {
       "file": "book/assets/audio/frog-galliard.mp3",
@@ -625,7 +641,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:St%C3%A4ndchen_(Schubert)-Serenade_D957_No.4,_Player_Jason,_Han.ogg",
       "author": "Jason M. C., Han",
       "license": "CC BY-SA 4.0",
-      "sha256": "e0a2e5f9b9ad37e9"
+      "sha256": "e0a2e5f9b9ad37e9833dd4f76d73fc221e0770e2a13e9cea94be74d9f94273c3",
+      "bytes": 90662
     },
     "music:clair-de-lune": {
       "file": "book/assets/audio/clair-de-lune.mp3",
@@ -643,7 +660,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Beethoven_Moonlight_1st_movement.ogg",
       "author": "Ludwig van Beethoven",
       "license": "CC BY-SA 2.0 de",
-      "sha256": "7f9ce8f45119a1bc"
+      "sha256": "7f9ce8f45119a1bcc246c66038dd9ac46755f8c0a0fb3b82d0785012a8e5f19b",
+      "bytes": 90662
     },
     "music:sleeping-beauty": {
       "kind": "music",
@@ -653,7 +671,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Tchaikovsky_-_%D0%A1%D0%BF%D1%8F%D1%89%D0%B0%D1%8F_%D0%BA%D1%80%D0%B0%D1%81%D0%B0%D0%B2%D0%B8%D1%86%D0%B0_-_Sleeping_Beauty_ouverture.ogg",
       "author": "Pyotr Ilyich Tchaikovsky",
       "license": "Public domain",
-      "sha256": "f67d803d183a5de7"
+      "sha256": "f67d803d183a5de7814c60e8fbb6cfec64040e8c5b3aa7dce5a3ec18b0c8cc81",
+      "bytes": 90662
     },
     "music:saint-seans-tortoises": {
       "kind": "music",
@@ -663,7 +682,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Saint-Saens_-_The_Carnival_of_the_Animals_-_04_Tortues.ogg",
       "author": "Camille Saint-Saëns",
       "license": "CC BY-SA 2.0",
-      "sha256": "ba5d52142edcb5ed"
+      "sha256": "ba5d52142edcb5eda6cdd15f398e077f7c5a20c4f1942af9255a2ac6c3dbdffe",
+      "bytes": 90662
     },
     "music:saint-seans-fossils": {
       "kind": "music",
@@ -673,7 +693,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Saint-Saens_-_The_Carnival_of_the_Animals_-_12_Fossiles.ogg",
       "author": "Camille Saint-Saëns",
       "license": "CC BY-SA 2.0",
-      "sha256": "26340769cbb53698"
+      "sha256": "26340769cbb53698bc722d56ad47fccacedbc50dc96e65f89418cd94aca35ed6",
+      "bytes": 90662
     },
     "music:harp-magic": {
       "kind": "music",
@@ -683,7 +704,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Rimsky-Korsakov_-_Scheherazade_-_1._Largo_e_maestoso_for_Piano_solo.ogg",
       "author": "Kirkworld",
       "license": "CC0",
-      "sha256": "53a03bf3f98fd93a"
+      "sha256": "53a03bf3f98fd93a033911c5dc5781ad097167c6700a8aee98fb6f19a0587e2d",
+      "bytes": 90662
     },
     "music:eine-kleine": {
       "file": "book/assets/audio/eine-kleine.mp3",
@@ -749,7 +771,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Franz_Schubert_-_Duo_in_A_major_for_Violin_and_Piano_-_4._Allegro_vivace.ogg",
       "author": "Franz Schubert",
       "license": "CC BY-SA 2.0",
-      "sha256": "7341e6787a86450b"
+      "sha256": "7341e6787a86450b8f006782a18b5d7a53aa4c0d6ff842b1327a90265c6e376d",
+      "bytes": 90662
     },
     "music:eine-kleine-andante": {
       "file": "book/assets/audio/eine-kleine-andante.mp3",
