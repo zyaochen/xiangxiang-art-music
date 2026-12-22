@@ -97,7 +97,11 @@ VERIFIED_OVERRIDES: dict[str, dict] = {
         ],
         "parent_qa": {
             "q": "莫奈在《撑阳伞的女人》里，是怎么让我们「看见」夏天微风的？",
-            "options": ["画出了朝同一方向飘起的纱巾、裙摆和云朵", "在天空里画了好几个大箭头", "画了一台大电风扇"],
+            "options": [
+                "画出了朝同一方向飘起的纱巾、裙摆和云朵",
+                "在天空里画了好几个大箭头",
+                "画了一台大电风扇",
+            ],
             "answer": 0,
             "explain": "答对啦！风看不见摸不着，但飘扬的裙角、纱巾和草尖让整幅画充满了风。",
         },
@@ -147,7 +151,11 @@ VERIFIED_OVERRIDES: dict[str, dict] = {
         ],
         "parent_qa": {
             "q": "毕沙罗画《蒙马特大道的清晨》时，他是站在哪里写生的？",
-            "options": ["高层旅馆的窗户边向下俯瞰", "坐在街心马车顶上", "坐着热气球在云里"],
+            "options": [
+                "高层旅馆的窗户边向下俯瞰",
+                "坐在街心马车顶上",
+                "坐着热气球在云里",
+            ],
             "answer": 0,
             "explain": "答对啦！因为眼睛怕风，毕沙罗租下高层窗口，一口气画出了清晨、雨天和夜晚等十几幅不同光影的蒙马特大道。",
         },
@@ -197,7 +205,11 @@ VERIFIED_OVERRIDES: dict[str, dict] = {
         ],
         "parent_qa": {
             "q": "德加在这幅《芭蕾舞蹈课》里，画的是芭蕾女孩们的哪个时刻？",
-            "options": ["在排练教室里跟着老教师认真上课的日常", "坐火车去海边春游", "在舞台大幕前谢幕领奖"],
+            "options": [
+                "在排练教室里跟着老教师认真上课的日常",
+                "坐火车去海边春游",
+                "在舞台大幕前谢幕领奖",
+            ],
             "answer": 0,
             "explain": "答对啦！德加最爱画幕后排练时的真实瞬间，连小女孩累了挠背的小动作都被画了下来。",
         },
@@ -222,7 +234,11 @@ VERIFIED_OVERRIDES: dict[str, dict] = {
         ],
         "parent_qa": {
             "q": "《瑞鹤图》的天空里一共飞来了多少只仙鹤，其中有几只落在屋顶上？",
-            "options": ["共 20 只，其中 2 只落在屋顶鸱尾上", "共 3 只，全都躲在云里", "共 100 只，排成一条直线"],
+            "options": [
+                "共 20 只，其中 2 只落在屋顶鸱尾上",
+                "共 3 只，全都躲在云里",
+                "共 100 只，排成一条直线",
+            ],
             "answer": 0,
             "explain": "答对啦！天上盘旋着 18 只，还有 2 只轻轻落在宫殿屋顶两侧回望同伴，一共 20 只。",
         },
@@ -297,7 +313,11 @@ VERIFIED_OVERRIDES: dict[str, dict] = {
         ],
         "parent_qa": {
             "q": "维瓦尔第在《四季·冬》第一乐章里，用短促急快的拉弦声模仿了什么场景？",
-            "options": ["冬天寒风呼啸、人们冻得直跺脚", "夏天知了在树上睡觉", "春天小鸡在蛋壳里打呼噜"],
+            "options": [
+                "冬天寒风呼啸、人们冻得直跺脚",
+                "夏天知了在树上睡觉",
+                "春天小鸡在蛋壳里打呼噜",
+            ],
             "answer": 0,
             "explain": "答对啦！维瓦尔第连乐谱上都标出了「寒风」「跺脚」「打颤」的小提示呢。",
         },
@@ -431,7 +451,13 @@ def apply_fixes(gold: dict[str, dict]) -> None:
     # Clean any stray typos across all entries
     for key, entry in list(gold.items()):
         cleaned = dict(entry)
-        for field in ("habitat", "era_background", "poem_or_song", "hands_on", "safety_tip"):
+        for field in (
+            "habitat",
+            "era_background",
+            "poem_or_song",
+            "hands_on",
+            "safety_tip",
+        ):
             val = cleaned.get(field)
             if isinstance(val, str):
                 cleaned[field] = (

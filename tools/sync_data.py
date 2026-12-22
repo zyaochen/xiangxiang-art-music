@@ -166,7 +166,9 @@ def _chapter_tail(items: list[dict], kind: str) -> str:
     a, b = (items + items)[0], (items + items)[1] if len(items) > 1 else items[0]
     if kind == "painting":
         distractors = [
-            x for x in ("拉斐尔", "米开朗基罗", "波提切利", "莫奈") if x not in a["artist"]
+            x
+            for x in ("拉斐尔", "米开朗基罗", "波提切利", "莫奈")
+            if x not in a["artist"]
         ][:2]
         qa1 = {
             "q": f"《{a['name']}》是哪位艺术家的作品？",
@@ -181,9 +183,9 @@ def _chapter_tail(items: list[dict], kind: str) -> str:
             "explain": f"答对啦！《{b['name']}》来自 {b['country']}。",
         }
     else:
-        distractors = [
-            x for x in ("黄自", "冼星海", "肖邦") if x not in a["composer"]
-        ][:2]
+        distractors = [x for x in ("黄自", "冼星海", "肖邦") if x not in a["composer"]][
+            :2
+        ]
         qa1 = {
             "q": f"《{a['name']}》的作曲家是谁？",
             "options": [a["composer"], *distractors],
