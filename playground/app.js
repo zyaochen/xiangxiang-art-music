@@ -12,7 +12,7 @@
   const P_BY_ID = Object.fromEntries(PAINTINGS.map((p) => [p.id, p]));
   const M_BY_ID = Object.fromEntries(MUSIC.map((m) => [m.id, m]));
 
-  const CACHE_NAME = "xiangxiang-art-music-v1";
+  const CACHE_NAME = "xiangxiang-art-music-v2";
   const PROFILE_KEY = "xiangxiang_art_music_profile_v1";
   const IDB_NAME = "xiangxiang_art_music_photos_v1";
   const IDB_STORE = "craft_photos";
@@ -221,7 +221,7 @@
     PAINTINGS.forEach((p) => { counts[p.category] = (counts[p.category] || 0) + 1; });
     const cats = ["all", ...Object.keys(counts).sort()];
     container.innerHTML = cats
-      .map((c) => `<button class="chip" data-cat="${c}" type="button">${c === "all" ? "全部 48" : `${c} (${counts[c]})`}</button>`)
+      .map((c) => `<button class="chip" data-cat="${c}" type="button">${c === "all" ? `全部 ${PAINTINGS.length}` : `${c} (${counts[c]})`}</button>`)
       .join("");
     container.querySelectorAll(".chip").forEach((chip) => {
       chip.addEventListener("click", () => {
@@ -327,11 +327,39 @@
       })
       .join("");
 
+    const magList = Array.isArray(item.magnifier_3) && item.magnifier_3.length
+      ? `<div class="info-tile" style="margin-top:0.55rem;"><strong>🔍 放大镜 3 个细节</strong><ul style="margin:0.35rem 0 0 1.1rem;padding:0;line-height:1.6;">${item.magnifier_3.map((x) => `<li>${x}</li>`).join("")}</ul></div>`
+      : "";
+    const deepStory = (item.habitat || item.era_background)
+      ? `<div class="info-grid" style="margin-top:0.55rem;">
+          ${item.habitat ? `<div class="info-tile"><strong>🌏 创作现场</strong><br>${item.habitat}</div>` : ""}
+          ${item.era_background ? `<div class="info-tile"><strong>📜 时代背景</strong><br>${item.era_background}</div>` : ""}
+        </div>`
+      : "";
+    const extraTiles = (item.poem_or_song || item.hands_on || item.safety_tip)
+      ? `<div class="info-grid" style="margin-top:0.55rem;">
+          ${item.poem_or_song ? `<div class="info-tile"><strong>🎵 诗与艺术警句</strong><br>${item.poem_or_song}</div>` : ""}
+          ${item.hands_on ? `<div class="info-tile"><strong>✂️ 亲子手作/动作</strong><br>${item.hands_on}</div>` : ""}
+        </div>
+        ${item.safety_tip ? `<div class="info-tile" style="margin-top:0.55rem;"><strong>🛡️ 观展与亲子小提醒</strong><br>${item.safety_tip}</div>` : ""}`
+      : "";
+    const qa = item.parent_qa && Array.isArray(item.parent_qa.options) && item.parent_qa.options.length === 3 ? item.parent_qa : null;
+    const qaHtml = qa
+      ? `<div class="info-tile" style="margin-top:0.65rem;border:1.5px dashed var(--accent);" id="modal-qa-box">
+          <strong>❓ 亲子小问答：${qa.q}</strong>
+          <div style="display:flex;flex-wrap:wrap;gap:0.45rem;margin-top:0.5rem;">
+            ${qa.options.map((opt, idx) => `<button class="pill-btn modal-qa-opt" data-idx="${idx}" type="button">${["A", "B", "C"][idx]}. ${opt}</button>`).join("")}
+          </div>
+          <div id="modal-qa-res" style="margin-top:0.45rem;font-size:0.86rem;font-weight:700;"></div>
+        </div>`
+      : "";
+
     document.getElementById("modal-body").innerHTML = `
       <div class="modal-hero">
         <div>
           <img class="modal-photo" src="${isMusic ? "./icons/icon-512.png" : item.photo}" alt="${item.name}">
-          <div class="credit-line">⭐ 图源：${item.credit}</div>
+          ${isMusic ? `<audio controls preload="metadata" src="${item.audio}" style="width:100%;margin-top:0.55rem;"></audio>` : ""}
+          <div class="credit-line">⭐ 来源：${item.credit}</div>
         </div>
         <div>
           <div class="age-box highlight"><strong>${age === "age3" ? "👶 3 岁" : age === "age4" ? "🤔 4 岁" : "🔬 5-6 岁"}</strong> ${item[age]}</div>
@@ -343,10 +371,29 @@
           <div class="info-tile" style="margin-top:0.5rem;"><strong>📚 主题分类</strong> ${item.category}${isMusic ? ` · 🎻 ${item.instrument}` : ` · 🎨 ${item.color_word}`}</div>
         </div>
       </div>
+      ${deepStory}
+      ${magList}
+      ${extraTiles}
+      ${qaHtml}
       <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-top:0.75rem;">
         <button class="primary-btn" id="btn-toggle-fav" type="button">${profile.favorite_paintings[item.id] || profile.favorite_music[item.id] ? "💔 取消收藏" : "⭐ 收藏"}</button>
         <button class="pill-btn" id="btn-play" type="button">🔊 中文口播</button>
       </div>`;
+
+    if (qa) {
+      document.querySelectorAll(".modal-qa-opt").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const picked = Number(btn.dataset.idx);
+          const ok = picked === qa.answer;
+          const res = document.getElementById("modal-qa-res");
+          if (res) {
+            res.style.color = ok ? "var(--green, #15803d)" : "var(--coral, #c2410c)";
+            res.textContent = ok ? `✅ ${qa.explain}` : `💡 再想想哦！正确答案是 ${["A", "B", "C"][qa.answer]}. ${qa.options[qa.answer]} —— ${qa.explain}`;
+          }
+          playChime(ok ? "win" : "err");
+        });
+      });
+    }
 
     document.getElementById("btn-toggle-fav").addEventListener("click", () => {
       const key = isMusic ? "favorite_music" : "favorite_paintings";
@@ -390,17 +437,26 @@
     listEl.innerHTML = MUSIC
       .map(
         (m, i) => `
-      <button class="radio-track" data-idx="${i}" type="button">
-        <div class="radio-track-name">${m.code} · ${m.name}</div>
-        <div class="radio-track-meta">${m.composer} · ${m.instrument} · ${m.duration_hint}</div>
-      </button>`)
+      <div class="radio-track ${i === radioIdx ? "active" : ""}" data-idx="${i}" style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;cursor:pointer;">
+        <div style="text-align:left;">
+          <div class="radio-track-name">${m.code} · ${m.name}</div>
+          <div class="radio-track-meta">${m.composer} · ${m.instrument} · ${m.duration_hint}</div>
+        </div>
+        <button class="pill-btn radio-detail-btn" data-mid="${m.id}" type="button" style="flex-shrink:0;font-size:0.78rem;">📖 赏析</button>
+      </div>`)
       .join("");
-    listEl.querySelectorAll(".radio-track").forEach((btn) => {
-      const i = Number(btn.dataset.idx);
-      btn.classList.toggle("active", i === radioIdx);
-      btn.addEventListener("click", () => {
+    listEl.querySelectorAll(".radio-track").forEach((row) => {
+      const i = Number(row.dataset.idx);
+      row.addEventListener("click", (ev) => {
+        if (ev.target.closest(".radio-detail-btn")) return;
         radioIdx = i;
         playRadio();
+      });
+    });
+    listEl.querySelectorAll(".radio-detail-btn").forEach((btn) => {
+      btn.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        openDetail(M_BY_ID[btn.dataset.mid]);
       });
     });
   }
@@ -442,60 +498,91 @@
     playRadio();
   });
 
-  // ---------- Quiz listen & guess painting / composer / mood ----------
+  // ---------- Quiz: painting name / classical track / composer ----------
   let quizState = { answer: null, score: 0, round: 0 };
   function newQuizRound() {
     const mode = document.getElementById("quiz-mode").value;
-    const tune = MUSIC[Math.floor(Math.random() * MUSIC.length)];
-    quizState.answer = tune;
     quizState.round++;
-    document.getElementById("quiz-score-line").textContent = `已玩 ${quizState.round} 轮`;
+    document.getElementById("quiz-score-line").textContent = `第 ${quizState.round} 轮 · 已答对 ${quizState.score} 题`;
     const clue = document.getElementById("quiz-clue-box");
-    clue.innerHTML = `
-      <div style="font-size:0.88rem;font-weight:800;margin-bottom:0.4rem;">🐾 请爸爸妈妈帮忙点这个 ▶ 按钮，闭眼静静地听这小曲，然后猜猜它最像谁？</div>
-      <button class="primary-btn" id="btn-quiz-play" type="button">▶ 播放这段 15 秒音乐</button>`;
-    document.getElementById("btn-quiz-play").addEventListener("click", () => {
-      radioAudio.src = tune.audio;
-      radioAudio.play().catch(() => {});
-    });
-
     const optionsDiv = document.getElementById("quiz-options");
     const feedbackDiv = document.getElementById("quiz-feedback");
     feedbackDiv.textContent = "";
-    let options = [];
+
     if (mode === "painting") {
-      // Find 3 random paintings + 1 painting this music reminds us of
-      const others = PAINTINGS.filter((p) => p.id !== tune.id).sort(() => Math.random() - 0.5);
-      options = [P_BY_ID[tune.id]].concat(others.slice(0, 3)).sort(() => Math.random() - 0.5);
+      const target = PAINTINGS[Math.floor(Math.random() * PAINTINGS.length)];
+      quizState.answer = target;
+      clue.innerHTML = `
+        <div style="font-size:0.88rem;font-weight:800;margin-bottom:0.5rem;">🖼️ 仔细看这幅传世名画，猜猜它的名字吧！（提示：${target.age3}）</div>
+        <img src="${target.photo}" alt="猜名画" style="max-height:240px;max-width:100%;border-radius:12px;display:block;margin:0 auto;">`;
+      const others = PAINTINGS.filter((p) => p.id !== target.id).sort(() => Math.random() - 0.5).slice(0, 3);
+      const options = [target, ...others].sort(() => Math.random() - 0.5);
       optionsDiv.innerHTML = options.map((p) => `
         <button class="game-opt" data-pid="${p.id}" type="button">
-          <img src="${p.photo}" alt="${p.name}">
-          <div style="font-size:0.86rem;font-weight:800;text-align:center;">${p.name}</div>
+          <div style="font-size:1.3rem;">🎨</div>
+          <div style="font-size:0.88rem;font-weight:800;text-align:center;">${p.name}</div>
+          <div style="font-size:0.74rem;color:var(--muted);text-align:center;">${p.artist}</div>
         </button>`).join("");
       optionsDiv.querySelectorAll(".game-opt").forEach((btn) => {
         btn.addEventListener("click", () => {
-          const sel = P_BY_ID[btn.dataset.pid];
-          const isCorrect = sel.id === tune.id;
+          const isCorrect = btn.dataset.pid === target.id;
           btn.classList.add(isCorrect ? "correct" : "wrong");
           feedbackDiv.textContent = isCorrect
-            ? `✅ 对啦！这段 ${tune.composer} 的音乐就像《${tune.name}》的画面！`
-            : `❌ 不是啦，这段曲子最像《${P_BY_ID[tune.id].name}》哦！`;
+            ? `✅ 对啦！这就是 ${target.artist} 的《${target.name}》！`
+            : `💡 再看看哦，这幅画是 ${target.artist} 的《${target.name}》！`;
+          playChime(isCorrect ? "win" : "err");
+          if (isCorrect) quizState.score++;
+        });
+      });
+    } else if (mode === "track") {
+      const tune = MUSIC[Math.floor(Math.random() * MUSIC.length)];
+      quizState.answer = tune;
+      clue.innerHTML = `
+        <div style="font-size:0.88rem;font-weight:800;margin-bottom:0.4rem;">🐾 闭眼静静听这段 15 秒古典乐，猜猜它是哪首名曲？（提示：${tune.age3}）</div>
+        <button class="primary-btn" id="btn-quiz-play" type="button">▶ 播放这段 15 秒音乐</button>`;
+      document.getElementById("btn-quiz-play").addEventListener("click", () => {
+        radioAudio.src = tune.audio;
+        radioAudio.play().catch(() => {});
+      });
+      const others = MUSIC.filter((m) => m.id !== tune.id).sort(() => Math.random() - 0.5).slice(0, 3);
+      const options = [tune, ...others].sort(() => Math.random() - 0.5);
+      optionsDiv.innerHTML = options.map((m) => `
+        <button class="game-opt" data-mid="${m.id}" type="button">
+          <div style="font-size:1.3rem;">🎵</div>
+          <div style="font-size:0.86rem;font-weight:800;text-align:center;">${m.name}</div>
+          <div style="font-size:0.74rem;color:var(--muted);text-align:center;">${m.composer}</div>
+        </button>`).join("");
+      optionsDiv.querySelectorAll(".game-opt").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const isCorrect = btn.dataset.mid === tune.id;
+          btn.classList.add(isCorrect ? "correct" : "wrong");
+          feedbackDiv.textContent = isCorrect
+            ? `✅ 太棒了！这段音乐正是《${tune.name}》！`
+            : `💡 这段音乐是 ${tune.composer} 的《${tune.name}》哦！`;
           playChime(isCorrect ? "win" : "err");
           if (isCorrect) quizState.score++;
         });
       });
     } else {
-      // Composer / mood
+      const tune = MUSIC[Math.floor(Math.random() * MUSIC.length)];
+      quizState.answer = tune;
+      clue.innerHTML = `
+        <div style="font-size:0.88rem;font-weight:800;margin-bottom:0.4rem;">🎼 听听这段 15 秒旋律，猜猜是哪位作曲家写的？</div>
+        <button class="primary-btn" id="btn-quiz-play" type="button">▶ 播放这段 15 秒音乐</button>`;
+      document.getElementById("btn-quiz-play").addEventListener("click", () => {
+        radioAudio.src = tune.audio;
+        radioAudio.play().catch(() => {});
+      });
       const others = MUSIC.filter((m) => m.composer !== tune.composer).sort(() => Math.random() - 0.5);
       const distinct = [];
-      const seen = new Set();
+      const seen = new Set([tune.composer]);
       for (const m of others) {
         if (!seen.has(m.composer) && distinct.length < 3) {
           distinct.push(m);
           seen.add(m.composer);
         }
       }
-      options = [tune].concat(distinct).sort(() => Math.random() - 0.5);
+      const options = [tune, ...distinct].sort(() => Math.random() - 0.5);
       optionsDiv.innerHTML = options.map((m) => `
         <button class="game-opt" data-mid="${m.id}" type="button">
           <div style="font-size:1.5rem;line-height:1;">🎼</div>
@@ -505,17 +592,19 @@
       optionsDiv.querySelectorAll(".game-opt").forEach((btn) => {
         btn.addEventListener("click", () => {
           const sel = M_BY_ID[btn.dataset.mid];
-          const isCorrect = sel.id === tune.id;
+          const isCorrect = sel && sel.composer === tune.composer;
           btn.classList.add(isCorrect ? "correct" : "wrong");
           feedbackDiv.textContent = isCorrect
-            ? `✅ 太棒了！这首小曲确实是 ${tune.composer} 写的！`
-            : `❌ 不是啦，这首小曲最像 ${tune.composer} 的作品哦！`;
+            ? `✅ 太棒了！这首《${tune.name}》确实是 ${tune.composer} 写的！`
+            : `💡 这首《${tune.name}》的作曲家是 ${tune.composer} 哦！`;
           playChime(isCorrect ? "win" : "err");
+          if (isCorrect) quizState.score++;
         });
       });
     }
   }
   document.getElementById("btn-quiz-next")?.addEventListener("click", newQuizRound);
+  document.getElementById("quiz-mode")?.addEventListener("change", newQuizRound);
 
   // ---------- Instrument quiz ----------
   let insState = { answer: null };
@@ -565,34 +654,50 @@
     const feedbackDiv = document.getElementById("ins-feedback");
     feedbackDiv.textContent = "";
 
-    // Build 4 candidates with distinct instruments
-    const others = MUSIC.filter((m) => m.instrument !== tune.instrument).sort(() => Math.random() - 0.5);
+    function instrumentLabel(raw) {
+      const s = (raw || "").trim();
+      if (INSTRUMENT_ICONS[s]) return INSTRUMENT_ICONS[s];
+      if (s.includes("二胡")) return "🎻 二胡";
+      if (s.includes("长笛")) return "🪈 长笛";
+      if (s.includes("小号")) return "🎺 小号";
+      if (s.includes("竖琴")) return "🪕 竖琴";
+      if (s.includes("管风琴")) return "🎹 管风琴";
+      if (s.includes("木琴")) return "🪘 木琴";
+      if (s.includes("钢片琴")) return "🔔 钢片琴";
+      if (s.includes("大提琴") || s.includes("低音提琴")) return "🎻 大提琴";
+      if (s.includes("小提琴") || s.includes("弦乐")) return "🎻 小提琴与弦乐";
+      if (s.includes("钢琴")) return "🎹 钢琴";
+      return `🎼 ${s || "管弦乐"}`;
+    }
+    const targetLabel = instrumentLabel(tune.instrument);
+    const others = MUSIC.filter((m) => instrumentLabel(m.instrument) !== targetLabel).sort(() => Math.random() - 0.5);
     const distinct = [];
-    const seen = new Set();
+    const seen = new Set([targetLabel]);
     for (const m of others) {
-      const icon = INSTRUMENT_ICONS[m.instrument] || m.instrument;
-      if (![...seen].some((s) => INSTRUMENT_ICONS[s.instrument] === icon) && distinct.length < 3) {
+      const lbl = instrumentLabel(m.instrument);
+      if (!seen.has(lbl) && distinct.length < 3) {
         distinct.push(m);
-        seen.add(m.instrument);
+        seen.add(lbl);
       }
     }
     const options = [tune].concat(distinct).sort(() => Math.random() - 0.5);
     optionsDiv.innerHTML = options.map((m) => {
-      const icon = INSTRUMENT_ICONS[m.instrument] || m.instrument;
+      const icon = instrumentLabel(m.instrument);
+      const parts = icon.split(" ");
       return `<button class="game-opt" data-mid="${m.id}" type="button">
-        <div style="font-size:1.8rem;line-height:1;">${icon.split(" ")[0]}</div>
-        <div style="font-size:0.86rem;font-weight:800;text-align:center;">${icon.split(" ").slice(1).join(" ")}</div>
+        <div style="font-size:1.8rem;line-height:1;">${parts[0]}</div>
+        <div style="font-size:0.86rem;font-weight:800;text-align:center;">${parts.slice(1).join(" ")}</div>
         <div style="font-size:0.72rem;color:var(--muted);text-align:center;">${m.composer}</div>
       </button>`;
     }).join("");
     optionsDiv.querySelectorAll(".game-opt").forEach((btn) => {
       btn.addEventListener("click", () => {
         const sel = M_BY_ID[btn.dataset.mid];
-        const isCorrect = sel.id === tune.id;
+        const isCorrect = sel && instrumentLabel(sel.instrument) === targetLabel;
         btn.classList.add(isCorrect ? "correct" : "wrong");
         feedbackDiv.textContent = isCorrect
-          ? `✅ 太棒了！这首小曲确实是 ${INSTRUMENT_ICONS[tune.instrument] || tune.instrument} 在唱歌！`
-          : `❌ 不是啦，这段曲子是 ${INSTRUMENT_ICONS[tune.instrument] || tune.instrument} 在唱歌哦！`;
+          ? `✅ 太棒了！这首小曲确实是 ${targetLabel} 在唱歌！`
+          : `💡 这段曲子是 ${targetLabel}（${tune.instrument}）在唱歌哦！`;
         playChime(isCorrect ? "win" : "err");
       });
     });
@@ -698,10 +803,19 @@
     { id: "winter-lantern", season: "winter", title: "🏮 冬天·新年灯笼", material: "红纸 + 搅棍", age: "4+" },
   ];
   const FULL_CRAFT = (CRAFTS.length > 0 ? CRAFTS : CRAFT_DEFAULT);
+  let craftSeason = "all";
+  document.querySelectorAll("[data-craft-season]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      craftSeason = btn.dataset.craftSeason;
+      document.querySelectorAll("[data-craft-season]").forEach((b) => b.classList.toggle("active", b === btn));
+      renderCrafts();
+    });
+  });
   function renderCrafts() {
     const grid = document.getElementById("craft-grid");
     if (!grid) return;
-    grid.innerHTML = FULL_CRAFT
+    const shown = craftSeason === "all" ? FULL_CRAFT : FULL_CRAFT.filter((c) => c.season === craftSeason);
+    grid.innerHTML = shown
       .map(
         (c) => `
       <button class="entry-card" data-cid="${c.id}" type="button" style="text-align:left;">
@@ -710,6 +824,7 @@
             <div class="entry-name">${c.title}</div>
           </div>
           <div class="entry-pinyin">👶 ${c.age} · ${c.material}</div>
+          ${c.tip ? `<div class="entry-snippet">${c.tip}</div>` : ""}
           <div class="entry-tags">
             <span class="mini-tag">${c.season === "spring" ? "🌸 春" : c.season === "summer" ? "☀️ 夏" : c.season === "autumn" ? "🍂 秋" : "❄️ 冬"}</span>
             ${profile.craft_done[c.id] ? '<span class="mini-tag" style="background:var(--amber-soft);color:var(--amber);">✓ 已完成</span>' : ""}
@@ -718,7 +833,7 @@
       </button>`)
       .join("");
     const countEl = document.getElementById("craft-count");
-    if (countEl) countEl.textContent = `共 ${FULL_CRAFT.length} 张手作卡 · 已完成 ${Object.keys(profile.craft_done).length} 张`;
+    if (countEl) countEl.textContent = `当前 ${shown.length} / 共 ${FULL_CRAFT.length} 张手作卡 · 已完成 ${Object.keys(profile.craft_done).length} 张`;
     grid.querySelectorAll(".entry-card").forEach((card) => {
       card.addEventListener("click", () => {
         const c = FULL_CRAFT.find((x) => x.id === card.dataset.cid);
@@ -740,7 +855,7 @@
         <option value="famous-painters">6 位大画家精选</option>
         <option value="chinese-masters">4 位中国水墨大师精选</option>
         <option value="vangogh-monet">梵高 + 莫奈双人精选</option>
-        <option value="animals">动物主题 ci 双樱</option>`;
+        <option value="animals">动物与自然主题精选</option>`;
     }
     document.getElementById("btn-do-print").addEventListener("click", () => {
       const mode = document.querySelector(".pill-btn.active[data-print-mode]")?.dataset.printMode || "bingo";

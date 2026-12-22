@@ -1,7 +1,7 @@
 # Online edition of book/, published to GitHub Pages by .github/workflows/pages.yml.
 site_name: 想想的名画、古典乐与亲子手作馆
 site_url: https://zyaochen.github.io/xiangxiang-art-music/
-site_description: 献给想想妈妈和想想的 3–6 岁艺术启蒙馆：48 幅公版名画 WebP · 36 段古典乐 15 秒精选 MP3 · 30 张周末亲子手作卡 · 离线「想想的艺术」PWA 游乐场与红黄蓝调色盘实验。
+site_description: 献给想想妈妈和想想的 3–6 岁艺术启蒙馆：51 幅公版名画 WebP · 42 段古典乐 15 秒精选 MP3 · 30 张周末亲子手作卡 · 离线「想想的艺术」PWA 游乐场与红黄蓝调色盘实验。
 repo_url: https://github.com/zyaochen/xiangxiang-art-music
 repo_name: zyaochen/xiangxiang-art-music
 edit_uri: blob/main/book/
@@ -52,6 +52,7 @@ markdown_extensions:
   - attr_list
   - md_in_html
   - admonition
+  - pymdownx.details
   - footnotes
   - toc:
       permalink: true
@@ -67,9 +68,9 @@ extra:
     指南: 零、家长使用全攻略（ARTM-01）
     西洋人物画馆: 一、西洋人物 / 趣味名画
     西洋风景与印象派: 二、西洋风景（莫奈 / 梵高）
-    西洋静物与花卉: 三、西洋花卉（梵高向日葵）
+    西洋静物、花卉与自然几何: 三、西洋静物、花卉与几何
     日本浮世绘: 四、日本浮世绘（葛饰北斋）
-    中国水墨与宫廷画: 五、中国水墨宫廷长卷
+    中国水墨、山水与宫廷长卷: 五、中国水墨宫廷长卷
     中国动物与花鸟画: 六、中国水墨动物与花鸟
     古典乐动物园: 七、古典乐（动物狂欢节）
     古典乐童话与芭蕾: 八、古典乐（童话芭蕾）
@@ -78,4 +79,4 @@ extra:
     乐器家族大探险 + 30 张周末亲子手作卡: 十一、乐器家族 + 亲子手作
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/zyaochen/xiangxiang-atlas
+      link: https://github.com/zyaochen/xiangxiang-art-music

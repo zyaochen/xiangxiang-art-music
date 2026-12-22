@@ -17,6 +17,7 @@
 from __future__ import annotations
 
 from arts_enrich_gold import gold_enrichment
+from arts_fixes import apply_fixes
 from music_estates import music_gold_a, music_gold_b, music_gold_c
 from other_china_estates import china_gold, other_west_gold, v3_gold
 from west_figures_estates import west_figures_gold
@@ -37,6 +38,7 @@ GOLD.update(v3_gold())
 GOLD.update(music_gold_a())
 GOLD.update(music_gold_b())
 GOLD.update(music_gold_c())
+apply_fixes(GOLD)
 
 # 流派 / 风格细节：把按风格分组的 era_background 真实化
 STYLE_HISTORY = {

@@ -10,8 +10,8 @@
 |---|---|---|---|
 | M07 | **糖果魔法城堡大门（巴赫《D小调托卡塔》管风琴）** | 约翰·塞巴斯蒂安·巴赫 (J.S. Bach) · 约 1704 年 | 管风琴 · 40s |
 | M09 | **手拉手大合唱欢乐颂（贝多芬《第九交响曲》）** | 贝多芬 (Ludwig van Beethoven) · 1824 年 | 管弦乐 + 合唱团 · 40s |
-| M13 | **穿裙子的小男孩唱歌（莫扎特歌剧《费加罗的婚礼》）** | 莫扎特 · 1786 年 | 人声 + 钢琴 · 40s |
-| M19 | **踢踢踏踏热闹庆典（雷哈尔《风流寡妇圆舞曲》）** | 弗朗兹·雷哈尔 (Franz Lehár) · 1905 年 | 全体小提琴只拨不用弓 · 40s |
+| M13 | **一闪一闪亮晶晶变奏曲（莫扎特《小星星变奏曲》）** | 莫扎特 · 约 1781 年 | 钢琴独奏 · 40s |
+| M19 | **踢踢踏踏热闹庆典（雷哈尔《风流寡妇圆舞曲》）** | 弗朗兹·雷哈尔 (Franz Lehár) · 1905 年 | 钢琴与圆舞曲乐队 · 40s |
 | M20 | **荣耀结婚大门（门德尔松《婚礼进行曲》）** | 门德尔松 (Felix Mendelssohn) · 1842 年 | 管风琴与全体乐队 · 40s |
 | M23 | **敲门的小信使（贝多芬《致爱丽丝》）** | 贝多芬 · 1810 年 | 钢琴 · 40s |
 | M28 | **华尔兹蓝色大河上的光（施特劳斯《蓝色多瑙河》）** | 约翰·施特劳斯二世 · 1866 年 | 弦乐华尔兹 · 40s |
@@ -23,7 +23,7 @@
 
 ## M07 · 糖果魔法城堡大门（巴赫《D小调托卡塔》管风琴）（约翰·塞巴斯蒂安·巴赫 (J.S. Bach) · 约 1704 年）
 
-<div class="enc-card">
+<div class="enc-card" markdown="1">
 <div class="enc-meta">
   <span class="enc-pill">建筑与宏伟</span>
   <span class="enc-pill">🌍 德国</span>
@@ -46,7 +46,7 @@
   - 乐器：管风琴独奏
 - **🎵 乐句原文**：「管风琴的声音，是一座会唱歌的城堡」
 - **🎨 亲子动作**：用双手在桌上「弹琴」，跟着托卡塔的音阶上下「跑」，让手指像小蚂蚁一样忙。
-- **👀 同款时代对照**：（本卷内对照待补全）
+- **👀 同款时代对照**：《大提琴的摇篮海（巴赫《第一无伴奏大提琴组曲》前奏曲）》、《弦上的月光告白（巴赫《G弦上的咏叹调》）》
 - **📚 姐妹馆互链**：🏛️ [去世界地图馆看德国教堂](https://zyaochen.github.io/xiangxiang-atlas/) ｜ 🏮 [回《中国文化长河馆》看城堡](https://zyaochen.github.io/xiangxiang-culture-time/)
 - *演奏/音频来源：Kevin MacLeod（CC BY 3.0）*
 </div>
@@ -58,7 +58,7 @@
 
 ## M09 · 手拉手大合唱欢乐颂（贝多芬《第九交响曲》）（贝多芬 (Ludwig van Beethoven) · 1824 年）
 
-<div class="enc-card">
+<div class="enc-card" markdown="1">
 <div class="enc-meta">
   <span class="enc-pill">朋友与欢乐</span>
   <span class="enc-pill">🌍 德国</span>
@@ -81,9 +81,9 @@
   - 首演：1824 年 5 月 7 日，维也纳
 - **🎵 乐句原文**：「让我们手拉手，把温柔唱给全世界」
 - **🎨 亲子动作**：和爸爸妈妈手拉手，跟着合唱的旋律轻轻摇摆，做「一家人唱歌」的小游戏。
-- **👀 同款时代对照**：《敲门的小信使（贝多芬《致爱丽丝》）》
+- **👀 同款时代对照**：《吓你一跳的小玩笑（海顿《惊愕交响曲》慢板）》、《敲门的小信使（贝多芬《致爱丽丝》）》
 - **📚 姐妹馆互链**：🏛️ [去世界地图馆看维也纳](https://zyaochen.github.io/xiangxiang-atlas/) ｜ 🏮 [回《中国文化长河馆》看手拉手](https://zyaochen.github.io/xiangxiang-culture-time/)
-- *演奏/音频来源：Ludwig van Beethoven（CC BY-SA 2.0）*
+- *演奏/音频来源：Ludwig van Beethoven（Public domain）*
 </div>
 
 ??? tip "亲子小问答：《欢乐颂》是贝多芬哪部交响曲的乐章？"
@@ -91,48 +91,48 @@
 
     **答案**：**B. 第九交响曲** — 答对啦！《欢乐颂》是贝多芬《第九交响曲》的第四乐章主题。
 
-## M13 · 穿裙子的小男孩唱歌（莫扎特歌剧《费加罗的婚礼》）（莫扎特 · 1786 年）
+## M13 · 一闪一闪亮晶晶变奏曲（莫扎特《小星星变奏曲》）（莫扎特 · 约 1781 年）
 
-<div class="enc-card">
+<div class="enc-card" markdown="1">
 <div class="enc-meta">
   <span class="enc-pill">朋友与欢乐</span>
   <span class="enc-pill">🌍 奥地利</span>
-  <span class="enc-pill enc-pill-warm">🎻 人声 + 钢琴</span>
+  <span class="enc-pill enc-pill-warm">🎻 钢琴独奏</span>
   <span class="enc-pill">⏱️ 40s</span>
 </div>
 
 <audio controls preload="none" src="assets/audio/voi-che-sapete.mp3" style="width:100%"></audio>
 
-> **🌏 创作现场**：《你可知道什么是爱情》（Voi che sapete）由奥地利作曲家莫扎特创作于 1786 年，是歌剧《费加罗的婚礼》第二幕的咏叹调。
-> **📜 时代背景**：古典主义时期。《费加罗的婚礼》于 1786 年 5 月 1 日在维也纳首演，是莫扎特最著名的歌剧之一。
+> **🌏 创作现场**：约 1781 年，年轻的莫扎特在维也纳当钢琴老师时，挑了一首家喻户晓的法国老童谣《妈妈我要对你说》（就是今天大家熟悉的《小星星》），为它一连写出 12 种性格迥异的变奏，就像给同一个好朋友换上 12 套魔法礼服。
+> **📜 时代背景**：18 世纪维也纳沙龙极流行「主题与变奏」即兴演奏，莫扎特的 KV.265 成为古典钢琴教材里最著名的变奏启蒙曲。
 
-- **👶 3 岁指着听**：一位亮亮的女孩嗓音用意大利语唱着心里小鹿乱撞的喜欢，后面的钢琴像小手鼓一样咚咚的心跳！
-- **🤔 4 岁为什么**：莫扎特仅用五线谱就把魔术师和小侍从的爱情故事写得轮子一样圆！
-- **🔬 5–6 岁小侦探**：这就是电影《肖申克的救赎》里监狱长打开广播所有人听呆的那段著名咏叹调！
-- **✨ 哇！冷知识**：歌剧就是穿着漂亮古装、站在大台子上边表演边大声唱的音乐故事。
+- **👶 3 岁指着听**：「一闪一闪亮晶晶」变成了一场魔法游戏——一会儿走得慢吞吞，一会儿像小兔子蹦蹦跳跳！
+- **🤔 4 岁为什么**：莫扎特拿一首法国老童谣《妈妈我要对你说》（也就是我们熟悉的小星星），一口气给它变出了 12 套不一样的新衣服！
+- **🔬 5–6 岁小侦探**：音乐里的「主题与变奏」就像给同一个好朋友换不同装扮：旋律骨架还在，但速度、节奏、左手伴奏每次都有新鲜花样！
+- **✨ 哇！冷知识**：很多人以为这首曲子是莫扎特 5 岁写的，其实是他 25 岁在维也纳当钢琴老师时为学生们创作的经典变奏曲！
 - **🔍 放大镜 3 个特征**：
-  - 作曲家国籍：奥地利作曲家（1756-1791 年）
-  - 曲式体裁：歌剧咏叹调（作品编号 K. 492）
-  - 首演：1786 年 5 月 1 日，维也纳
-- **🎵 乐句原文**：「唱给所有温柔的心灵的一封短信」
-- **🎨 亲子动作**：让孩子抱一个小熊，跟着旋律轻轻「啊」一声，再放下小熊安静地听。
-- **👀 同款时代对照**：《手拉手大合唱欢乐颂（贝多芬《第九交响曲》）》、《华尔兹蓝色大河上的光（施特劳斯《蓝色多瑙河》）》
-- **📚 姐妹馆互链**：🏛️ [去世界地图馆看维也纳](https://zyaochen.github.io/xiangxiang-atlas/) ｜ 🏮 [回《中国文化长河馆》看故事](https://zyaochen.github.io/xiangxiang-culture-time/)
+  - 开头最朴素的单音旋律，一听就能认出「一闪一闪亮晶晶」
+  - 随后每一段变奏都会改变速度、装饰音或左右手对话方式
+  - 轻快透明的钢琴颗粒感，听起来像一颗颗蹦跳的小星星
+- **🎵 乐句原文**：「一闪一闪亮晶晶，满天都是小星星。」—— 经典童谣
+- **🎨 亲子动作**：播放时一起玩「听节奏变动作」：旋律慢下来就像小熊走大步，旋律跑得飞快就原地踮脚轻快小碎步！
+- **👀 同款时代对照**：《月亮星星下的小夜曲（莫扎特《G大调弦乐小夜曲》）》、《像月光一样温柔的慢板（莫扎特《小夜曲》第二乐章）》
+- **📚 姐妹馆互链**：🎠 [去《3–6 成长手账》玩节奏与儿歌游戏](https://zyaochen.github.io/xiangxiang-3to6/)
 - *演奏/音频来源：Jason M. C., Han（CC BY-SA 4.0）*
 </div>
 
-??? tip "亲子小问答：《费加罗的婚礼》的作曲家是谁？"
-    选项：A. 海顿 ｜ B. 莫扎特 ｜ C. 贝多芬
+??? tip "亲子小问答：莫扎特这首 KV.265《小星星变奏曲》，一共给小星星换了多少套「音乐新衣服」？"
+    选项：A. 12 段变奏 ｜ B. 只有 1 段 ｜ C. 100 段
 
-    **答案**：**B. 莫扎特** — 答对啦！《费加罗的婚礼》由奥地利作曲家莫扎特创作。
+    **答案**：**A. 12 段变奏** — 答对啦！一共 12 段变奏，时而像滑梯飞奔、时而像摇篮轻晃，百听不厌。
 
 ## M19 · 踢踢踏踏热闹庆典（雷哈尔《风流寡妇圆舞曲》）（弗朗兹·雷哈尔 (Franz Lehár) · 1905 年）
 
-<div class="enc-card">
+<div class="enc-card" markdown="1">
 <div class="enc-meta">
   <span class="enc-pill">朋友与欢乐</span>
   <span class="enc-pill">🌍 奥地利</span>
-  <span class="enc-pill enc-pill-warm">🎻 全体小提琴只拨不用弓</span>
+  <span class="enc-pill enc-pill-warm">🎻 钢琴与圆舞曲乐队</span>
   <span class="enc-pill">⏱️ 40s</span>
 </div>
 
@@ -163,7 +163,7 @@
 
 ## M20 · 荣耀结婚大门（门德尔松《婚礼进行曲》）（门德尔松 (Felix Mendelssohn) · 1842 年）
 
-<div class="enc-card">
+<div class="enc-card" markdown="1">
 <div class="enc-meta">
   <span class="enc-pill">建筑与宏伟</span>
   <span class="enc-pill">🌍 德国</span>
@@ -188,7 +188,7 @@
 - **🎨 亲子动作**：和爸爸妈妈一起在家里走「小小的婚礼队伍」：孩子拿着小花（勿用真花刺）走在前面，爸爸妈妈在后面慢慢跟随。
 - **👀 同款时代对照**：《手拉手大合唱欢乐颂（贝多芬《第九交响曲》）》、《华尔兹蓝色大河上的光（施特劳斯《蓝色多瑙河》）》
 - **📚 姐妹馆互链**：🏛️ [去世界地图馆看德国](https://zyaochen.github.io/xiangxiang-atlas/) ｜ 🏮 [回《中国文化长河馆》看祝福](https://zyaochen.github.io/xiangxiang-culture-time/)
-- *演奏/音频来源：European Archive（Public domain）*
+- *演奏/音频来源：Mendelssohn（Public domain）*
 </div>
 
 ??? tip "亲子小问答：《婚礼进行曲》的作曲家是谁？"
@@ -198,7 +198,7 @@
 
 ## M23 · 敲门的小信使（贝多芬《致爱丽丝》）（贝多芬 · 1810 年）
 
-<div class="enc-card">
+<div class="enc-card" markdown="1">
 <div class="enc-meta">
   <span class="enc-pill">朋友与欢乐</span>
   <span class="enc-pill">🌍 德国</span>
@@ -221,9 +221,9 @@
   - 出版：1867 年（作曲家身后 40 年）
 - **🎵 乐句原文**：「轻轻的敲门声，是一封小小的信」
 - **🎨 亲子动作**：让孩子用食指在桌面上「弹一弹」，跟着旋律「咚-咚咚-咚」。
-- **👀 同款时代对照**：《手拉手大合唱欢乐颂（贝多芬《第九交响曲》）》
+- **👀 同款时代对照**：《手拉手大合唱欢乐颂（贝多芬《第九交响曲》）》、《月光下的安静湖船（贝多芬《月光奏鸣曲》慢板）》
 - **📚 姐妹馆互链**：🏛️ [去世界地图馆看德国](https://zyaochen.github.io/xiangxiang-atlas/) ｜ 🏮 [回《中国文化长河馆》看写信](https://zyaochen.github.io/xiangxiang-culture-time/)
-- *演奏/音频来源：Speaker: Blove maple Authors of the article（CC BY-SA 3.0）*
+- *演奏/音频来源：Sebion7125（CC BY-SA 3.0）*
 </div>
 
 ??? tip "亲子小问答：《致爱丽丝》的作曲家是？"
@@ -233,7 +233,7 @@
 
 ## M28 · 华尔兹蓝色大河上的光（施特劳斯《蓝色多瑙河》）（约翰·施特劳斯二世 · 1866 年）
 
-<div class="enc-card">
+<div class="enc-card" markdown="1">
 <div class="enc-meta">
   <span class="enc-pill">朋友与欢乐</span>
   <span class="enc-pill">🌍 奥地利</span>
@@ -256,7 +256,7 @@
   - 首演：1867 年，维也纳
 - **🎵 乐句原文**：「河流是大地最温柔的怀抱」
 - **🎨 亲子动作**：和爸爸妈妈手拉手跳「1-2-3」的华尔兹：向前走一步，轻轻转一圈，再向前一步。
-- **👀 同款时代对照**：《穿裙子的小男孩唱歌（莫扎特歌剧《费加罗的婚礼》）》、《踢踢踏踏热闹庆典（雷哈尔《风流寡妇圆舞曲》）》
+- **👀 同款时代对照**：《一闪一闪亮晶晶变奏曲（莫扎特《小星星变奏曲》）》、《踢踢踏踏热闹庆典（雷哈尔《风流寡妇圆舞曲》）》
 - **📚 姐妹馆互链**：🏛️ [去世界地图馆看维也纳](https://zyaochen.github.io/xiangxiang-atlas/) ｜ 🌿 [去自然大百科看河流](https://zyaochen.github.io/xiangxiang-encyclopedia/)
 - *演奏/音频来源：Wikimedia Commons（Public domain）*
 </div>
@@ -268,7 +268,7 @@
 
 ## M33 · 踢踢踏踏吉普赛大裙舞（勃拉姆斯《匈牙利舞曲第五号》）（勃拉姆斯 (Brahms) · 1869 年）
 
-<div class="enc-card">
+<div class="enc-card" markdown="1">
 <div class="enc-meta">
   <span class="enc-pill">朋友与欢乐</span>
   <span class="enc-pill">🌍 德国</span>
@@ -303,7 +303,7 @@
 
 ## M34 · 在罗马喷泉里许一个愿（雷斯皮基《特雷维喷泉》）（雷斯皮基 (Ottorino Respighi) · 1916 年）
 
-<div class="enc-card">
+<div class="enc-card" markdown="1">
 <div class="enc-meta">
   <span class="enc-pill">建筑与宏伟</span>
   <span class="enc-pill">🌍 意大利</span>
@@ -338,7 +338,7 @@
 
 ## M41 · 大山洞里的巨人国王醒了（格里格《山魔王的宫殿》）（格里格 (Edvard Grieg) · 1876 年）
 
-<div class="enc-card">
+<div class="enc-card" markdown="1">
 <div class="enc-meta">
   <span class="enc-pill">建筑与宏伟</span>
   <span class="enc-pill">🌍 挪威</span>
@@ -361,7 +361,7 @@
   - 首演：1876 年 2 月 24 日，奥斯陆
 - **🎵 乐句原文**：「一步一脚声，一步一大山」—— 挪威谚语
 - **🎨 亲子动作**：和爸爸妈妈「慢慢走-快步跑」：先用脚尖轻轻走，听到低音越来越快就换「快速小跑」，最后一起跳起来！
-- **👀 同款时代对照**：（本卷内对照待补全）
+- **👀 同款时代对照**：《像月光一样温柔的慢板（莫扎特《小夜曲》第二乐章）》、《钟表店里滴答滴答（海顿《时钟交响曲》第二乐章）》
 - **📚 姐妹馆互链**：🏛️ [去世界地图馆看挪威](https://zyaochen.github.io/xiangxiang-atlas/) ｜ 🏮 [回《中国文化长河馆》看山](https://zyaochen.github.io/xiangxiang-culture-time/)
 - *演奏/音频来源：Grieg, Edvard; Musopen Symphony Orchestra（Public domain）*
 </div>

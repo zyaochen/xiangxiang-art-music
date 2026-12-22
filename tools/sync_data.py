@@ -37,17 +37,17 @@ CHAPTER_SPEC = [
     (
         "04-west-still-life.md",
         "ARTM-04",
-        "西洋静物与花卉",
-        "梵高向日葵与夏尔丹餐桌：让孩子理解「最普通的事物也能被画成永恒」",
+        "西洋静物、花卉与自然几何",
+        "梵高向日葵、蒙德里安三原色与丢勒野兔犀牛：在静物、动物与线条里发现永恒",
         "painting",
-        {"西洋花卉", "西洋静物"},
+        {"西洋花卉", "西洋静物", "西洋几何", "西洋动物"},
         "06-painting-color-palette.svg",
     ),
     (
         "05-japan-ukiyoe.md",
         "ARTM-05",
         "日本浮世绘",
-        "葛饰北斋的大浪与樱花猫：木刻版画让日本走遍全世界",
+        "葛饰北斋的大浪与歌川国芳猫咪：木刻版画让日本走遍全世界",
         "painting",
         {"东洋浮世绘"},
         "03-east-west-gallery.svg",
@@ -55,19 +55,19 @@ CHAPTER_SPEC = [
     (
         "06-china-ink.md",
         "ARTM-06",
-        "中国水墨与宫廷画",
-        "千里江山图、兰亭雅集与寒塘独鹤：用一滴墨画出整个东方写意",
+        "中国水墨、山水与宫廷长卷",
+        "千里江山图、清明上河图、富春山居图与兰亭雅集：用一滴墨画出整个东方写意",
         "painting",
-        {"中国宫廷", "中国水墨", "中国工笔", "中国画人物", "中国画山水"},
+        {"中国宫廷", "中国水墨", "中国工笔", "中国画人物", "中国画山水", "中国画城市"},
         "03-east-west-gallery.svg",
     ),
     (
         "07-china-fauna-flora.md",
         "ARTM-07",
         "中国动物与花鸟画",
-        "徐悲鸿黑马、八大山人游鱼与徽宗腊梅翠鸟：画在宣纸上的奔跑与飞扬",
+        "徐悲鸿黑马、八大山人游鱼、李嵩花篮与宋徽宗瑞鹤：画在宣纸上的奔跑与飞扬",
         "painting",
-        {"中国画动物", "中国画植物", "中国画花鸟"},
+        {"中国画动物", "中国画植物", "中国画花鸟", "中国画花卉"},
         "03-east-west-gallery.svg",
     ),
     (
@@ -165,9 +165,12 @@ def _chapter_tail(items: list[dict], kind: str) -> str:
         return ""
     a, b = (items + items)[0], (items + items)[1] if len(items) > 1 else items[0]
     if kind == "painting":
+        distractors = [
+            x for x in ("拉斐尔", "米开朗基罗", "波提切利", "莫奈") if x not in a["artist"]
+        ][:2]
         qa1 = {
             "q": f"《{a['name']}》是哪位艺术家的作品？",
-            "options": [a["artist"], "拉斐尔", "达 · 芬奇"],
+            "options": [a["artist"], *distractors],
             "answer": 0,
             "explain": f"答对啦！《{a['name']}》是 {a['artist']} 在 {a['year_label']}创作的。",
         }
@@ -178,9 +181,12 @@ def _chapter_tail(items: list[dict], kind: str) -> str:
             "explain": f"答对啦！《{b['name']}》来自 {b['country']}。",
         }
     else:
+        distractors = [
+            x for x in ("黄自", "冼星海", "肖邦") if x not in a["composer"]
+        ][:2]
         qa1 = {
             "q": f"《{a['name']}》的作曲家是谁？",
-            "options": [a["composer"], "黄自", "冼星海"],
+            "options": [a["composer"], *distractors],
             "answer": 0,
             "explain": f"答对啦！《{a['name']}》是 {a['composer']} 所写。",
         }
@@ -221,7 +227,7 @@ def render_painting_card(
         looks_str = "（本卷内对照待补全）"
     return f"""## {p["code"]} · {p["name"]}（{p["artist"]} · {p["year_label"]}）
 
-<div class="enc-card">
+<div class="enc-card" markdown="1">
 <div class="enc-meta">
   <span class="enc-pill">{p["category"]}</span>
   <span class="enc-pill">🌍 {p["country"]}</span>
@@ -268,7 +274,7 @@ def render_music_card(
         looks_str = "（本卷内对照待补全）"
     return f"""## {track["code"]} · {track["name"]}（{track["composer"]} · {track["year_label"]}）
 
-<div class="enc-card">
+<div class="enc-card" markdown="1">
 <div class="enc-meta">
   <span class="enc-pill">{track["category"]}</span>
   <span class="enc-pill">🌍 {track["region"]}</span>
@@ -390,12 +396,16 @@ def render_outputs() -> dict[Path, str]:
         BOOK_DIR / "01-how-to-enjoy-art.md": render_ch01(),
     }
 
+    all_paintings_by_id = {p["id"]: p for p in paintings}
+    all_music_by_id = {m["id"]: m for m in music}
+
     for fname, code, stage, title, kind, cats, svg_name in CHAPTER_SPEC:
         if kind == "painting":
             items = [p for p in paintings if p["category"] in cats]
+            items_by_id = all_paintings_by_id
         else:
             items = [m for m in music if m["category"] in cats]
-        items_by_id = {it["id"]: it for it in items}
+            items_by_id = all_music_by_id
         chunks = [
             f"# {code}｜{stage}｜{title}\n",
             f"![{title}](assets/svg/{svg_name})\n",
@@ -425,23 +435,47 @@ def render_outputs() -> dict[Path, str]:
     pg_paintings = []
     for p in paintings:
         m = manifest.get(f"painting:{p['id']}", {})
+        en = template_enrichment(p)
         item = dict(p)
         item["photo"] = f"../assets/photos/{p['id']}.webp"
         item["credit"] = (
             f"{m.get('author', 'Wikimedia Commons')}（{m.get('license', 'Public Domain')}）"
         )
         item["source_url"] = m.get("source_url", "")
+        for ek in (
+            "habitat",
+            "era_background",
+            "poem_or_song",
+            "hands_on",
+            "safety_tip",
+            "magnifier_3",
+            "parent_qa",
+            "lookalikes",
+        ):
+            item[ek] = en.get(ek)
         pg_paintings.append(item)
 
     pg_music = []
     for m in music:
         mm = manifest.get(f"music:{m['id']}", {})
+        en = template_enrichment(m)
         item = dict(m)
         item["audio"] = f"../assets/audio/{m['id']}.mp3"
         item["credit"] = (
             f"{mm.get('author', 'Wikimedia Commons / Musopen')}（{mm.get('license', 'Open License')}）"
         )
         item["source_url"] = mm.get("source_url", "")
+        for ek in (
+            "habitat",
+            "era_background",
+            "poem_or_song",
+            "hands_on",
+            "safety_tip",
+            "magnifier_3",
+            "parent_qa",
+            "lookalikes",
+        ):
+            item[ek] = en.get(ek)
         pg_music.append(item)
 
     payload = {

@@ -1,5 +1,5 @@
-/* Offline-first Service Worker v1 for 想想的名画古典乐手作馆 */
-const CACHE_NAME = "xiangxiang-art-music-v1";
+/* Offline-first Service Worker v2 for 想想的名画古典乐手作馆 */
+const CACHE_NAME = "xiangxiang-art-music-v2";
 const CORE_ASSETS = [
   "./",
   "./index.html",
