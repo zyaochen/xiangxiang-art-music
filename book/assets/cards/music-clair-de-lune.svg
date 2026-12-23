@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 250" width="440" height="250" role="img" aria-label="月亮姐姐静悄悄撒银粉（德彪西《月光》）">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F3FF"/>
+      <stop offset="100%" stop-color="#DDD6FE"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="434" height="244" rx="20" fill="url(#bg)" stroke="#7C4DBA" stroke-width="2" stroke-opacity="0.45"/>
+  <!-- Gentle music staff lines -->
+  <g stroke="#7C4DBA" stroke-opacity="0.2" stroke-width="1.4" fill="none">
+    <path d="M18,78 Q120,66 220,78 T422,78"/>
+    <path d="M18,90 Q120,78 220,90 T422,90"/>
+    <path d="M18,102 Q120,90 220,102 T422,102"/>
+    <path d="M18,114 Q120,102 220,114 T422,114"/>
+    <path d="M18,126 Q120,114 220,126 T422,126"/>
+  </g>
+  <!-- Top badges -->
+  <rect x="18" y="16" width="136" height="26" rx="13" fill="#FFFDF8" stroke="#7C4DBA" stroke-width="1.3"/>
+  <text x="86" y="33" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7C4DBA" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">🎻 钢琴</text>
+  <rect x="336" y="16" width="86" height="26" rx="13" fill="#7C4DBA"/>
+  <text x="379" y="33" text-anchor="middle" font-size="11.5" font-weight="800" fill="#FFFDF8" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">M12 · 1905 </text>
+  <!-- Vintage vinyl disc medallion -->
+  <circle cx="220" cy="106" r="54" fill="#231F20" stroke="#FFFDF8" stroke-width="3"/>
+  <circle cx="220" cy="106" r="44" fill="none" stroke="#52525B" stroke-width="1"/>
+  <circle cx="220" cy="106" r="35" fill="none" stroke="#52525B" stroke-width="1"/>
+  <circle cx="220" cy="106" r="24" fill="#7C4DBA"/>
+  <text x="220" y="116" text-anchor="middle" font-size="28" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">🎵</text>
+  <!-- Floating notes -->
+  <text x="116" y="114" font-size="26" fill="#7C4DBA" opacity="0.7" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">♪</text>
+  <text x="312" y="102" font-size="28" fill="#7C4DBA" opacity="0.7" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">♫</text>
+  <!-- Bottom plate -->
+  <rect x="18" y="176" width="404" height="58" rx="13" fill="#FFFDF8" fill-opacity="0.94" stroke="#7C4DBA" stroke-width="1.2" stroke-opacity="0.35"/>
+  <text x="220" y="200" text-anchor="middle" font-size="15.5" font-weight="800" fill="#1F2937" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">《月亮姐姐静悄悄撒银粉（德彪西《月光》）》</text>
+  <text x="220" y="221" text-anchor="middle" font-size="11.5" font-weight="600" fill="#5D6475" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">🎼 德彪西 (Claude Debussy)</text>
+</svg>

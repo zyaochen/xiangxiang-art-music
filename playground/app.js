@@ -357,7 +357,7 @@
     document.getElementById("modal-body").innerHTML = `
       <div class="modal-hero">
         <div>
-          <img class="modal-photo" src="${isMusic ? "./icons/icon-512.png" : item.photo}" alt="${item.name}">
+          <img class="modal-photo" src="${isMusic ? (item.card_svg || "./icons/icon-512.png") : item.photo}" alt="${item.name}">
           ${isMusic ? `<audio controls preload="metadata" src="${item.audio}" style="width:100%;margin-top:0.55rem;"></audio>` : ""}
           <div class="credit-line">⭐ 来源：${item.credit}</div>
         </div>
@@ -811,6 +811,51 @@
       renderCrafts();
     });
   });
+  function openCraftDetail(c) {
+    if (!c) return;
+    const seasonLabel = c.season === "spring" ? "🌸 春季" : c.season === "summer" ? "☀️ 夏季" : c.season === "autumn" ? "🍂 秋季" : "❄️ 冬季";
+    document.getElementById("modal-title").textContent = c.title;
+    document.getElementById("modal-sub").textContent = `${seasonLabel}亲子手作 · 👶 ${c.age} · ⏱️ ${c.duration || "15–20 分钟"}`;
+    const mats = Array.isArray(c.materials) && c.materials.length ? c.materials : [c.material || "画纸与彩笔"];
+    const steps = Array.isArray(c.steps) && c.steps.length ? c.steps : [c.tip || "自由创作！"];
+    document.getElementById("modal-body").innerHTML = `
+      <div class="modal-hero">
+        <div>
+          ${c.card_svg ? `<img class="modal-photo" src="${c.card_svg}" alt="${c.title}" style="object-fit:contain;background:var(--surface-soft);">` : ""}
+        </div>
+        <div>
+          <div class="age-box highlight"><strong>🧰 准备材料（家中随手可得）</strong><br>${mats.join(" · ")}</div>
+          <div class="info-tile" style="margin-top:0.55rem;">
+            <strong>✂️ 分步做法（约 ${c.duration || "15 分钟"}）</strong>
+            <ol style="margin:0.35rem 0 0 1.2rem;padding:0;line-height:1.7;">${steps.map((s) => `<li>${s}</li>`).join("")}</ol>
+          </div>
+        </div>
+      </div>
+      <div class="info-grid" style="margin-top:0.55rem;">
+        <div class="info-tile"><strong>💬 陪玩夸奖金句</strong><br>${c.parent_talk || "「你选的颜色和想法真有创意！」"}</div>
+        <div class="info-tile"><strong>🛡️ 安全小提醒</strong><br>${c.safety || "选用可水洗儿童安全材料，剪裁环节由大人协助。"}</div>
+      </div>
+      <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-top:0.75rem;">
+        <button class="primary-btn" id="btn-craft-done" type="button">${profile.craft_done[c.id] ? "✅ 已完成这件作品" : "🎨 打卡：和想想一起做完啦！"}</button>
+        <button class="pill-btn" id="btn-craft-speak" type="button">🔊 朗读步骤</button>
+      </div>`;
+    document.getElementById("btn-craft-done").addEventListener("click", () => {
+      if (profile.craft_done[c.id]) delete profile.craft_done[c.id];
+      else profile.craft_done[c.id] = 1;
+      saveProfile();
+      playChime(profile.craft_done[c.id] ? "win" : "ok");
+      document.getElementById("btn-craft-done").textContent = profile.craft_done[c.id] ? "✅ 已完成这件作品" : "🎨 打卡：和想想一起做完啦！";
+      renderCrafts();
+    });
+    document.getElementById("btn-craft-speak").addEventListener("click", () => {
+      speakText(`${c.title}。准备材料：${mats.join("、")}。做法：${steps.join(" ")}`);
+      playChime("ok");
+    });
+    const modal = document.getElementById("detail-modal");
+    modal.classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+
   function renderCrafts() {
     const grid = document.getElementById("craft-grid");
     if (!grid) return;
@@ -819,14 +864,16 @@
       .map(
         (c) => `
       <button class="entry-card" data-cid="${c.id}" type="button" style="text-align:left;">
-        <div class="entry-body" style="padding:0.9rem 1rem;">
+        ${c.card_svg ? `<div style="aspect-ratio:16/9;overflow:hidden;background:var(--surface-soft);"><img src="${c.card_svg}" alt="${c.title}" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;"></div>` : ""}
+        <div class="entry-body" style="padding:0.85rem 1rem;">
           <div class="entry-title-row">
             <div class="entry-name">${c.title}</div>
           </div>
-          <div class="entry-pinyin">👶 ${c.age} · ${c.material}</div>
+          <div class="entry-pinyin">👶 ${c.age} · ⏱️ ${c.duration || "15 分钟"} · ${c.material}</div>
           ${c.tip ? `<div class="entry-snippet">${c.tip}</div>` : ""}
           <div class="entry-tags">
             <span class="mini-tag">${c.season === "spring" ? "🌸 春" : c.season === "summer" ? "☀️ 夏" : c.season === "autumn" ? "🍂 秋" : "❄️ 冬"}</span>
+            <span class="mini-tag">📖 点我看 4 步详案</span>
             ${profile.craft_done[c.id] ? '<span class="mini-tag" style="background:var(--amber-soft);color:var(--amber);">✓ 已完成</span>' : ""}
           </div>
         </div>
@@ -837,12 +884,7 @@
     grid.querySelectorAll(".entry-card").forEach((card) => {
       card.addEventListener("click", () => {
         const c = FULL_CRAFT.find((x) => x.id === card.dataset.cid);
-        if (!c) return;
-        if (profile.craft_done[c.id]) delete profile.craft_done[c.id];
-        else profile.craft_done[c.id] = 1;
-        saveProfile();
-        playChime(profile.craft_done[c.id] ? "win" : "ok");
-        renderCrafts();
+        if (c) openCraftDetail(c);
       });
     });
   }

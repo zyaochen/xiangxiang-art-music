@@ -1,5 +1,5 @@
-/* Offline-first Service Worker v2 for 想想的名画古典乐手作馆 */
-const CACHE_NAME = "xiangxiang-art-music-v2";
+/* Offline-first Service Worker v3 for 想想的名画古典乐手作馆 */
+const CACHE_NAME = "xiangxiang-art-music-v3";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -33,6 +33,7 @@ self.addEventListener("fetch", (event) => {
 
   const isMedia =
     url.pathname.includes("/assets/photos/") ||
+    url.pathname.includes("/assets/cards/") ||
     url.pathname.includes("/assets/audio/") ||
     url.pathname.includes("/assets/svg/") ||
     url.pathname.includes("/assets/icons/");

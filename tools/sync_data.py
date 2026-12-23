@@ -8,6 +8,11 @@ import json
 import sys
 from pathlib import Path
 
+from arts_depth import (
+    CHAPTER_INTRO_EXTRAS,
+    enrich_crafts,
+    render_ch01_art_guide,
+)
 from arts_enrich import template_enrichment
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -277,6 +282,8 @@ def render_music_card(
     return f"""## {track["code"]} · {track["name"]}（{track["composer"]} · {track["year_label"]}）
 
 <div class="enc-card" markdown="1">
+![{track["name"]}](assets/cards/music-{track["id"]}.svg)
+
 <div class="enc-meta">
   <span class="enc-pill">{track["category"]}</span>
   <span class="enc-pill">🌍 {track["region"]}</span>
@@ -392,10 +399,11 @@ def render_outputs() -> dict[Path, str]:
     ).get("items", {})
     paintings = arts.get("paintings", [])
     music = arts.get("music", [])
+    enriched_crafts = enrich_crafts(arts.get("crafts", []))
 
     outputs: dict[Path, str] = {
         BOOK_DIR / "README.md": render_readme(paintings, music),
-        BOOK_DIR / "01-how-to-enjoy-art.md": render_ch01(),
+        BOOK_DIR / "01-how-to-enjoy-art.md": render_ch01_art_guide(enriched_crafts),
     }
 
     all_paintings_by_id = {p["id"]: p for p in paintings}
@@ -412,8 +420,10 @@ def render_outputs() -> dict[Path, str]:
             f"# {code}｜{stage}｜{title}\n",
             f"![{title}](assets/svg/{svg_name})\n",
             f"> 本章收录 **{len(items)} 件作品**，全部配有开放许可、艺术家背景、3/4/5–6 岁三层口播与可一键互动的亲子小实验。\n",
-            _chapter_index_table(items, kind),
         ]
+        if fname in CHAPTER_INTRO_EXTRAS:
+            chunks.append(CHAPTER_INTRO_EXTRAS[fname])
+        chunks.append(_chapter_index_table(items, kind))
         for it in items:
             if kind == "painting":
                 chunks.append(
@@ -433,6 +443,9 @@ def render_outputs() -> dict[Path, str]:
     svg_assets = [
         f"../assets/svg/{p.name}"
         for p in sorted((BOOK_DIR / "assets" / "svg").glob("*.svg"))
+    ] + [
+        f"../assets/cards/{p.name}"
+        for p in sorted((BOOK_DIR / "assets" / "cards").glob("*.svg"))
     ]
     pg_paintings = []
     for p in paintings:
@@ -463,6 +476,7 @@ def render_outputs() -> dict[Path, str]:
         en = template_enrichment(m)
         item = dict(m)
         item["audio"] = f"../assets/audio/{m['id']}.mp3"
+        item["card_svg"] = f"../assets/cards/music-{m['id']}.svg"
         item["credit"] = (
             f"{mm.get('author', 'Wikimedia Commons / Musopen')}（{mm.get('license', 'Open License')}）"
         )
@@ -481,10 +495,10 @@ def render_outputs() -> dict[Path, str]:
         pg_music.append(item)
 
     payload = {
-        "version": "1.0",
+        "version": "3.0",
         "paintings": pg_paintings,
         "music": pg_music,
-        "crafts": arts.get("crafts", []),
+        "crafts": enriched_crafts,
         "svgAssets": svg_assets,
     }
     outputs[PG_DIR / "data.js"] = (
