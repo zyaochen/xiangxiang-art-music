@@ -207,11 +207,11 @@
     },
     "painting:peace": {
       "file": "book/assets/photos/peace.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Titian_-_Venus_with_a_Mirror_-_Google_Art_Project.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AMonet_-_Impression%2C_Sunrise.jpg",
       "license": "Public domain",
-      "author": "Titian",
-      "bytes": 25646,
-      "sha256": "3822ff0dee91d5ea2c020d0f24bcf932399e0166b5230a8ca47d876424550b7d"
+      "author": "Claude Monet",
+      "bytes": 130434,
+      "sha256": "76bf11e630d03bd1c3a74f8da447f45df0896aa771cb66d9b3674d414aa1a653"
     },
     "painting:little-blue": {
       "kind": "painting",
@@ -282,11 +282,11 @@
     },
     "painting:saint-germain": {
       "file": "book/assets/photos/saint-germain.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Plum_Brandy_-_Google_Art_Project.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3APierre-Auguste_Renoir_-_Two_Sisters_%28On_the_Terrace%29_-_Google_Art_Project.jpg",
       "license": "Public domain",
-      "author": "Édouard Manet",
-      "bytes": 21066,
-      "sha256": "6d05ccbabbf94b181c2d3a6910fe456f712872f7a043fd56e6456b1de882316c"
+      "author": "Pierre-Auguste Renoir",
+      "bytes": 244520,
+      "sha256": "9c342d991b871c924e3ff1e6232d5cdce4592fc51de20c69bd2008d75ec3e8e7"
     },
     "painting:balcony": {
       "file": "book/assets/photos/balcony.webp",
@@ -325,11 +325,11 @@
     },
     "painting:primavera": {
       "file": "book/assets/photos/primavera.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AClaude_Monet_-_Poppy_Field_-_Google_Art_Project.jpg",
       "license": "Public domain",
-      "author": "Sandro Botticelli",
-      "bytes": 76522,
-      "sha256": "4782689e11585c16888b8eba284b9011ad490836b3037c6d57f11fe8b6d70b8a"
+      "author": "Claude Monet",
+      "bytes": 165580,
+      "sha256": "8dd092ef6f17e4b9bd548408870ead3c9bbb5c595573dbace2c71e52d945126b"
     },
     "painting:harvesters": {
       "file": "book/assets/photos/harvesters.webp",

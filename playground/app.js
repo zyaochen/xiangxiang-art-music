@@ -957,12 +957,12 @@
         { name: "徽宗", icon: "🐦", title: "《腊梅山禽图》", hex: "#E5E7EB" },
         { name: "马蒂斯", icon: "⛵", title: "《粉色桃花》", hex: "#EC4899" },
         { name: "蒙德里安", icon: "🟥", title: "《红黄蓝》", hex: "#DC2626" },
-        { name: "波提切利", icon: "🌸", title: "《春天》", hex: "#F59E0B" },
+        { name: "雷诺阿", icon: "👒", title: "《两个姐妹（在露台上）》", hex: "#F59E0B" },
         { name: "葛饰北斋", icon: "🌊", title: "《神奈川》", hex: "#0EA5E9" },
         { name: "德加", icon: "🎀", title: "《蓝色舞者》", hex: "#A78BFA" },
       ];
       html += `<div class="print-title">9 位世界大画家迷你闪卡</div>`;
-      html += `<div class="print-sub">教爸爸妈妈照一张宝宝扮模好人的照瞳，与闪卡一起放在小箱子里玩！</div>`;
+      html += `<div class="print-sub">爸爸妈妈和想想剪下这 9 张闪卡，装进小盒子玩「摸一张说一幅名画」游戏！</div>`;
       html += `<div class="flash-grid">`;
       painters.forEach((p) => {
         html += `<div class="flash-card"><div style="background:${p.hex};color:#fff;padding:0.45rem;border-radius:8px;font-weight:800;text-align:center;margin-bottom:0.4rem;font-size:0.85rem;">${p.icon} ${p.name}</div><div style="text-align:center;font-size:0.76rem;color:var(--muted);padding-bottom:0.2rem;">${p.title}</div></div>`;
