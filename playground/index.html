@@ -66,10 +66,10 @@
           <summary>🎛️ 更多筛选与想想设置（年龄段 · 颜色 · 国家） ▾</summary>
           <div class="kid-bar" aria-label="想想的专属设置">
             <div class="kid-bar-group">
-              <strong>讲解年龄：</strong>
-              <button class="age-pill active" data-age="age3" type="button">3 岁 · 指着看</button>
-              <button class="age-pill" data-age="age4" type="button">4 岁 · 为什么</button>
-              <button class="age-pill" data-age="age5" type="button">5–6 岁 · 小科学家</button>
+              <strong>学龄阶段：</strong>
+              <button class="age-pill active" data-age="age3" type="button">🌱 小班（3–4岁）</button>
+              <button class="age-pill" data-age="age4" type="button">🌼 中班（4–5岁）</button>
+              <button class="age-pill" data-age="age5" type="button">🚀 大班（5–6岁）</button>
             </div>
           </div>
           <div class="filter-row" style="margin-top:0.5rem;">
@@ -103,6 +103,10 @@
       </div>
       <div class="game-card" style="max-width:820px;">
         <div id="radio-now-playing" class="radio-now">准备中…</div>
+        <div id="dance-move-card" class="age-box" style="margin:0.65rem 0;display:flex;justify-content:space-between;align-items:center;gap:0.6rem;flex-wrap:wrap;">
+          <div id="dance-move-text"><strong>🩰 中班起音乐舞蹈律动：</strong>点「换个舞步」，跟着古典乐一起挥丝巾、打拍子！</div>
+          <button id="btn-dance-next" class="pill-btn" type="button">🩰 换个舞步</button>
+        </div>
         <audio id="radio-audio" preload="auto"></audio>
         <div id="radio-track-list" class="radio-track-list"></div>
       </div>
