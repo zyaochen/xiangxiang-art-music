@@ -24,8 +24,8 @@ CHAPTER_SPEC = [
     (
         "02-west-figures.md",
         "ARTM-02",
-        "西洋人物画馆",
-        "巴黎的微笑与小姑娘的珍珠耳环：5 位会讲故事的西洋肖像大师",
+        "世界名画馆",
+        "西洋人物画：巴黎的微笑与珍珠耳环",
         "painting",
         {"西洋人物", "西洋趣味"},
         "05-spot-five-differences.svg",
@@ -33,8 +33,8 @@ CHAPTER_SPEC = [
     (
         "03-west-landscapes.md",
         "ARTM-03",
-        "西洋风景与印象派",
-        "莫奈睡莲、梵高星空与特纳火烧帆船：西洋画家笔下的光影山水",
+        "世界名画馆",
+        "西洋风景与印象派：莫奈睡莲与梵高星空",
         "painting",
         {"西洋风景"},
         "01-color-mixing-wheel.svg",
@@ -42,8 +42,8 @@ CHAPTER_SPEC = [
     (
         "04-west-still-life.md",
         "ARTM-04",
-        "西洋静物、花卉与自然几何",
-        "梵高向日葵、蒙德里安三原色与丢勒野兔犀牛：在静物、动物与线条里发现永恒",
+        "世界名画馆",
+        "西洋静物、花卉与自然几何：向日葵与三原色",
         "painting",
         {"西洋花卉", "西洋静物", "西洋几何", "西洋动物"},
         "06-painting-color-palette.svg",
@@ -51,8 +51,8 @@ CHAPTER_SPEC = [
     (
         "05-japan-ukiyoe.md",
         "ARTM-05",
-        "日本浮世绘",
-        "葛饰北斋的大浪与歌川国芳猫咪：木刻版画让日本走遍全世界",
+        "世界名画馆",
+        "日本浮世绘：葛饰北斋的大浪与猫咪版画",
         "painting",
         {"东洋浮世绘"},
         "03-east-west-gallery.svg",
@@ -60,8 +60,8 @@ CHAPTER_SPEC = [
     (
         "06-china-ink.md",
         "ARTM-06",
-        "中国水墨、山水与宫廷长卷",
-        "千里江山图、清明上河图、富春山居图与兰亭雅集：用一滴墨画出整个东方写意",
+        "世界名画馆",
+        "中国水墨山水与宫廷长卷：千里江山与清明上河",
         "painting",
         {"中国宫廷", "中国水墨", "中国工笔", "中国画人物", "中国画山水", "中国画城市"},
         "03-east-west-gallery.svg",
@@ -69,8 +69,8 @@ CHAPTER_SPEC = [
     (
         "07-china-fauna-flora.md",
         "ARTM-07",
-        "中国动物与花鸟画",
-        "徐悲鸿黑马、八大山人游鱼、李嵩花篮与宋徽宗瑞鹤：画在宣纸上的奔跑与飞扬",
+        "世界名画馆",
+        "中国动物与花鸟画：奔马、游鱼与瑞鹤",
         "painting",
         {"中国画动物", "中国画植物", "中国画花鸟", "中国画花卉"},
         "03-east-west-gallery.svg",
@@ -78,8 +78,8 @@ CHAPTER_SPEC = [
     (
         "08-music-animals.md",
         "ARTM-08",
-        "古典乐动物园",
-        "圣-桑动物狂欢节：狮子、大象、天鹅、乌龟与化石的交响乐",
+        "古典音乐馆",
+        "古典乐动物园：圣-桑动物狂欢节",
         "music",
         {"动物与古典"},
         "07-classical-listening-map.svg",
@@ -87,8 +87,8 @@ CHAPTER_SPEC = [
     (
         "09-music-tales.md",
         "ARTM-09",
-        "古典乐童话与芭蕾",
-        "柴可夫斯基的睡美人、胡桃夹子与糖果仙子",
+        "古典音乐馆",
+        "古典乐童话与芭蕾：睡美人与胡桃夹子",
         "music",
         {"童话与芭蕾"},
         "07-classical-listening-map.svg",
@@ -96,8 +96,8 @@ CHAPTER_SPEC = [
     (
         "10-music-friends.md",
         "ARTM-10",
-        "古典乐好朋友",
-        "施特劳斯家族、海顿惊喜与莫扎特的小夜曲：让手指跳起舞",
+        "古典音乐馆",
+        "古典乐好朋友：施特劳斯舞曲与莫扎特小夜曲",
         "music",
         {"朋友与欢乐", "建筑与宏伟"},
         "07-classical-listening-map.svg",
@@ -105,8 +105,8 @@ CHAPTER_SPEC = [
     (
         "11-music-quiet.md",
         "ARTM-11",
-        "古典乐温柔与安静",
-        "德彪西月光、萨蒂 3 首裸歌舞与巴赫 G 弦咏叹调：按下静音",
+        "古典音乐馆",
+        "古典乐温柔与安静：月光、萨蒂与巴赫咏叹调",
         "music",
         {"温柔与安静", "自然与四季"},
         "01-color-mixing-wheel.svg",
@@ -114,13 +114,32 @@ CHAPTER_SPEC = [
     (
         "12-music-instruments.md",
         "ARTM-12",
+        "乐器与亲子手作",
         "乐器家族大探险 + 30 张周末亲子手作卡",
-        "提琴 4 兄弟 + 竖琴小号长笛 + 春夏秋冬手作月历",
         "music",
         {"乐器大探险"},
         "02-instrument-family.svg",
     ),
 ]
+
+
+def _clean_sister_link(raw: str, self_repo: str = "xiangxiang-art-music") -> str:
+    """Drop self-referential links and fix legacy broken chapter paths."""
+    if not raw:
+        return ""
+    fixes = {
+        "/xiangxiang-encyclopedia/05-plants/": "/xiangxiang-encyclopedia/09-plants-trees-flowers/",
+        "/xiangxiang-encyclopedia/08-universe/": "/xiangxiang-encyclopedia/14-space-universe/",
+    }
+    kept = []
+    for part in raw.split("｜"):
+        p = part.strip()
+        if not p or f"/{self_repo}/" in p:
+            continue
+        for old, new in fixes.items():
+            p = p.replace(old, new)
+        kept.append(p)
+    return " ｜ ".join(kept)
 
 
 def _qa_block(qa: dict) -> str:
@@ -129,7 +148,7 @@ def _qa_block(qa: dict) -> str:
         return ""
     ans_idx = qa.get("answer", 0)
     letters = ["A", "B", "C"]
-    lines = [f'\n??? tip "亲子小问答：{qa.get("q", "")}"']
+    lines = [f'\n??? tip "🎯 亲子小问答：{qa.get("q", "")}"']
     options_str = " ｜ ".join(f"{letters[i]}. {o}" for i, o in enumerate(opts))
     lines.append(f"    选项：{options_str}\n")
     correct = opts[ans_idx]
@@ -144,23 +163,23 @@ def _chapter_index_table(items: list[dict], kind: str) -> str:
         return ""
     if kind == "painting":
         rows = [
-            f"## 本卷速查表（共 {len(items)} 件）\n",
-            "| 编号 | 作品 | 艺术家 · 时代 | 国家 | 主色 |",
-            "|---|---|---|---|---|",
+            f'??? info "📋 本卷名画速查表（共 {len(items)} 件，点此展开）"\n',
+            "    | 编号 | 作品 | 艺术家 · 时代 | 国家 | 主色 |",
+            "    |---|---|---|---|---|",
         ]
         for p in items:
             rows.append(
-                f"| {p['code']} | **{p['name']}** | {p['artist']} · {p['year_label']} | {p['country']} | {p['color_word']} |"
+                f"    | {p['code']} | **{p['name']}** | {p['artist']} · {p['year_label']} | {p['country']} | {p['color_word']} |"
             )
     else:
         rows = [
-            f"## 本卷速查表（共 {len(items)} 支）\n",
-            "| 编号 | 曲目 | 作曲家 · 时代 | 主奏乐器 / 时长 |",
-            "|---|---|---|---|",
+            f'??? info "📋 本卷曲目速查表（共 {len(items)} 支，点此展开）"\n',
+            "    | 编号 | 曲目 | 作曲家 · 时代 | 主奏乐器 / 时长 |",
+            "    |---|---|---|---|",
         ]
         for t in items:
             rows.append(
-                f"| {t['code']} | **{t['name']}** | {t['composer']} · {t['year_label']} | {t['instrument']} · {t['duration_hint']} |"
+                f"    | {t['code']} | **{t['name']}** | {t['composer']} · {t['year_label']} | {t['instrument']} · {t['duration_hint']} |"
             )
     return "\n".join(rows) + "\n\n---\n"
 
@@ -206,9 +225,9 @@ def _chapter_tail(items: list[dict], kind: str) -> str:
     return (
         "---\n\n"
         "## 🌙 章末睡前 3 分钟\n\n"
-        + _qa_block(qa1).replace('??? tip "亲子小问答', '??? tip "章末亲子问答 1')
+        + _qa_block(qa1).replace('??? tip "🎯 亲子小问答', '??? tip "🎯 章末亲子问答 1')
         + "\n\n"
-        + _qa_block(qa2).replace('??? tip "亲子小问答', '??? tip "章末亲子问答 2')
+        + _qa_block(qa2).replace('??? tip "🎯 亲子小问答', '??? tip "🎯 章末亲子问答 2')
         + "\n\n### 安静读 1 分钟\n\n"
         "合上书，爸爸妈妈与孩子各自闭上眼睛 20 秒——回想今天最打动的一件作品，"
         "用一句话告诉对方「为什么它被记住了」。"
@@ -221,7 +240,6 @@ def render_painting_card(
     author = m.get("author", "Wikimedia Commons")
     lic = m.get("license", "Public Domain")
     en = template_enrichment(p)
-    mag_lines = "\n".join(f"  - {x}" for x in en.get("magnifier_3", []))
     looks = en.get("lookalikes") or []
     if looks and items_by_id:
         names = [
@@ -232,6 +250,22 @@ def render_painting_card(
         )
     else:
         looks_str = "（本卷内对照待补全）"
+
+    ext_lines = [
+        f"- **🌏 创作现场**：{en['habitat']}",
+        f"- **📜 时代背景**：{en['era_background']}",
+        f"- **✨ 哇！冷知识**：{p['fun_fact']}",
+        "- **🔍 放大镜 3 个特征**：",
+        *[f"    - {x}" for x in en.get("magnifier_3", [])],
+        f"- **🎵 诗与艺术警句**：{en['poem_or_song']}",
+        f"- **👀 同款流派对照**：{looks_str}",
+    ]
+    sister = _clean_sister_link(en.get("sister_link", ""))
+    if sister:
+        ext_lines.append(f"- **📚 姐妹馆互链**：{sister}")
+    ext_lines.append(f"- *图源：{author}（{lic}）*")
+    ext_body = "\n".join(f"    {line}" for line in ext_lines)
+
     return f"""## {p["code"]} · {p["name"]}（{p["artist"]} · {p["year_label"]}）
 
 <div class="enc-card" markdown="1">
@@ -243,21 +277,15 @@ def render_painting_card(
 
 ![{p["name"]} · {p["artist"]}](assets/photos/{p["id"]}.webp)
 
-> **🌏 创作现场**：{en["habitat"]}
-> **📜 时代背景**：{en["era_background"]}
-
 - **👶 3 岁指着看**：{p["age3"]}
 - **🤔 4 岁为什么**：{p["age4"]}
 - **🔬 5–6 岁小科学家**：{p["age5"]}
-- **✨ 哇！冷知识**：{p["fun_fact"]}
-- **🔍 放大镜 3 个特征**：
-{mag_lines}
-- **🎵 诗与艺术警句**：{en["poem_or_song"]}
 - **🎨 亲子手工**：{en["hands_on"]}
-- **👀 同款流派对照**：{looks_str}
-- **📚 姐妹馆互链**：{en["sister_link"]}
-- *图源：{author}（{lic}）*
 </div>
+
+??? note "📖 给妈妈的延伸 · 创作背景、诗句与对照"
+
+{ext_body}
 {_qa_block(en.get("parent_qa", {}))}
 """
 
@@ -268,7 +296,6 @@ def render_music_card(
     author = m.get("author", "Wikimedia Commons")
     lic = m.get("license", "Open License")
     en = template_enrichment(track)
-    mag_lines = "\n".join(f"  - {x}" for x in en.get("magnifier_3", []))
     looks = en.get("lookalikes") or []
     if looks and items_by_id:
         names = [
@@ -279,6 +306,22 @@ def render_music_card(
         )
     else:
         looks_str = "（本卷内对照待补全）"
+
+    ext_lines = [
+        f"- **🌏 创作现场**：{en['habitat']}",
+        f"- **📜 时代背景**：{en['era_background']}",
+        f"- **✨ 哇！冷知识**：{track['fun_fact']}",
+        "- **🔍 放大镜 3 个特征**：",
+        *[f"    - {x}" for x in en.get("magnifier_3", [])],
+        f"- **🎵 乐句原文**：{en['poem_or_song']}",
+        f"- **👀 同款时代对照**：{looks_str}",
+    ]
+    sister = _clean_sister_link(en.get("sister_link", ""))
+    if sister:
+        ext_lines.append(f"- **📚 姐妹馆互链**：{sister}")
+    ext_lines.append(f"- *演奏/音频来源：{author}（{lic}）*")
+    ext_body = "\n".join(f"    {line}" for line in ext_lines)
+
     return f"""## {track["code"]} · {track["name"]}（{track["composer"]} · {track["year_label"]}）
 
 <div class="enc-card" markdown="1">
@@ -293,21 +336,15 @@ def render_music_card(
 
 <audio controls preload="none" src="assets/audio/{track["id"]}.mp3" style="width:100%"></audio>
 
-> **🌏 创作现场**：{en["habitat"]}
-> **📜 时代背景**：{en["era_background"]}
-
 - **👶 3 岁指着听**：{track["age3"]}
 - **🤔 4 岁为什么**：{track["age4"]}
 - **🔬 5–6 岁小侦探**：{track["age5"]}
-- **✨ 哇！冷知识**：{track["fun_fact"]}
-- **🔍 放大镜 3 个特征**：
-{mag_lines}
-- **🎵 乐句原文**：{en["poem_or_song"]}
 - **🎨 亲子动作**：{en["hands_on"]}
-- **👀 同款时代对照**：{looks_str}
-- **📚 姐妹馆互链**：{en["sister_link"]}
-- *演奏/音频来源：{author}（{lic}）*
 </div>
+
+??? note "📖 给妈妈的延伸 · 创作背景、乐句与对照"
+
+{ext_body}
 {_qa_block(en.get("parent_qa", {}))}
 """
 
