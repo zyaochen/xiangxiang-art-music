@@ -1,37 +1,55 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" width="860" height="470" role="img" aria-label="06-painting-color-palette">
-  <defs><linearGradient id="paperBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFDF8"/><stop offset="100%" stop-color="#F6F1E4"/></linearGradient><linearGradient id="oceanWash" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E0F2FE"/><stop offset="100%" stop-color="#BAE6FD"/></linearGradient></defs>
-  <rect x="0" y="0" width="860" height="470" rx="20" fill="url(#paperBg)" stroke="#DFD8C7" stroke-width="2"/>
-  <text x="430.0" y="38.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="20" font-weight="800" fill="#144E78" text-anchor="middle">10 幅名画色卡：每幅画都藏着自己的独家颜色</text>
+  <defs><linearGradient id="paperBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFDF8"/><stop offset="55%" stop-color="#FAF4E7"/><stop offset="100%" stop-color="#F2E9D6"/></linearGradient><radialGradient id="sunWashFine" cx="14%" cy="10%" r="62%"><stop offset="0%" stop-color="#FFF9E6" stop-opacity="0.88"/><stop offset="60%" stop-color="#FFF6DC" stop-opacity="0.22"/><stop offset="100%" stop-color="#FFF6DC" stop-opacity="0"/></radialGradient><linearGradient id="oceanWash" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E0F2FE"/><stop offset="100%" stop-color="#BAE6FD"/></linearGradient></defs>
+  <rect x="0" y="0" width="860" height="470" rx="20" fill="url(#paperBg)" stroke="#D9CEB8" stroke-width="2"/>
+  <rect x="1" y="1" width="858" height="468" rx="19" fill="url(#sunWashFine)"/>
+  <rect x="10" y="10" width="840" height="450" rx="14" fill="none" stroke="#E5DAC3" stroke-width="1.1" stroke-dasharray="6 4"/>
+  <text x="430.0" y="38.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="20" font-weight="800" fill="#4C1D95" text-anchor="middle">10 幅名画色卡：每幅画都藏着自己的独家颜色</text>
   <text x="430.0" y="62.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#5D6475" text-anchor="middle">像吃糖一样品尝每一位大师心里的颜色，不要错把它们都一样</text>
-  <rect x="36.0" y="96.0" width="178.0" height="152.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.6"/>
+  <rect x="38.5" y="99.5" width="178.0" height="152.0" rx="14" fill="#5B4666" opacity="0.09"/>
+  <rect x="36.0" y="96.0" width="178.0" height="152.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.5"/>
+  <path d="M50.0,97.4 H200.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <rect x="48" y="138" width="154" height="36" rx="8" fill="#F7D14A" stroke="#2B2D3C" stroke-width="1.5"/>
   <text x="126.0" y="122.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="13" font-weight="800" fill="#2B2D3C" text-anchor="middle">梵高《向日葵》</text>
   <text x="126.0" y="204.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#5D6475" text-anchor="middle">柠黄 + 金黄</text>
-  <rect x="236.0" y="96.0" width="178.0" height="152.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.6"/>
+  <rect x="238.5" y="99.5" width="178.0" height="152.0" rx="14" fill="#5B4666" opacity="0.09"/>
+  <rect x="236.0" y="96.0" width="178.0" height="152.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.5"/>
+  <path d="M250.0,97.4 H400.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <rect x="248" y="138" width="154" height="36" rx="8" fill="#4D7CBA" stroke="#2B2D3C" stroke-width="1.5"/>
   <text x="326.0" y="122.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="13" font-weight="800" fill="#2B2D3C" text-anchor="middle">莫奈《睡莲》</text>
   <text x="326.0" y="204.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#5D6475" text-anchor="middle">靛蓝 + 粉白</text>
-  <rect x="436.0" y="96.0" width="178.0" height="152.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.6"/>
+  <rect x="438.5" y="99.5" width="178.0" height="152.0" rx="14" fill="#5B4666" opacity="0.09"/>
+  <rect x="436.0" y="96.0" width="178.0" height="152.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.5"/>
+  <path d="M450.0,97.4 H600.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <rect x="448" y="138" width="154" height="36" rx="8" fill="#2A4E8E" stroke="#2B2D3C" stroke-width="1.5"/>
   <text x="526.0" y="122.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="13" font-weight="800" fill="#2B2D3C" text-anchor="middle">葛饰北斋《神奈川》</text>
   <text x="526.0" y="204.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#5D6475" text-anchor="middle">普鲁士蓝 + 雪白</text>
-  <rect x="636.0" y="96.0" width="178.0" height="152.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.6"/>
+  <rect x="638.5" y="99.5" width="178.0" height="152.0" rx="14" fill="#5B4666" opacity="0.09"/>
+  <rect x="636.0" y="96.0" width="178.0" height="152.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.5"/>
+  <path d="M650.0,97.4 H800.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <rect x="648" y="138" width="154" height="36" rx="8" fill="#C9A472" stroke="#2B2D3C" stroke-width="1.5"/>
   <text x="726.0" y="122.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="13" font-weight="800" fill="#2B2D3C" text-anchor="middle">莫迪里阿尼</text>
   <text x="726.0" y="204.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#5D6475" text-anchor="middle">蜜色 + 暗蓝</text>
-  <rect x="36.0" y="264.0" width="178.0" height="152.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.6"/>
+  <rect x="38.5" y="267.5" width="178.0" height="152.0" rx="14" fill="#5B4666" opacity="0.09"/>
+  <rect x="36.0" y="264.0" width="178.0" height="152.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.5"/>
+  <path d="M50.0,265.4 H200.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <rect x="48" y="306" width="154" height="36" rx="8" fill="#E03C31" stroke="#2B2D3C" stroke-width="1.5"/>
   <text x="126.0" y="290.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="13" font-weight="800" fill="#2B2D3C" text-anchor="middle">蒙德里安</text>
   <text x="126.0" y="372.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#5D6475" text-anchor="middle">红 + 黄 + 蓝 + 黑</text>
-  <rect x="236.0" y="264.0" width="178.0" height="152.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.6"/>
+  <rect x="238.5" y="267.5" width="178.0" height="152.0" rx="14" fill="#5B4666" opacity="0.09"/>
+  <rect x="236.0" y="264.0" width="178.0" height="152.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.5"/>
+  <path d="M250.0,265.4 H400.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <rect x="248" y="306" width="154" height="36" rx="8" fill="#3A3A3A" stroke="#2B2D3C" stroke-width="1.5"/>
   <text x="326.0" y="290.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="13" font-weight="800" fill="#2B2D3C" text-anchor="middle">悲鸿《八骏图》</text>
   <text x="326.0" y="372.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#5D6475" text-anchor="middle">墨色 + 浅灰</text>
-  <rect x="436.0" y="264.0" width="178.0" height="152.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.6"/>
+  <rect x="438.5" y="267.5" width="178.0" height="152.0" rx="14" fill="#5B4666" opacity="0.09"/>
+  <rect x="436.0" y="264.0" width="178.0" height="152.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.5"/>
+  <path d="M450.0,265.4 H600.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <rect x="448" y="306" width="154" height="36" rx="8" fill="#89B4D6" stroke="#2B2D3C" stroke-width="1.5"/>
   <text x="526.0" y="290.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="13" font-weight="800" fill="#2B2D3C" text-anchor="middle">巴黎毕加索</text>
   <text x="526.0" y="372.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#5D6475" text-anchor="middle">婴儿蓝 + 紫罗兰</text>
-  <rect x="636.0" y="264.0" width="178.0" height="152.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.6"/>
+  <rect x="638.5" y="267.5" width="178.0" height="152.0" rx="14" fill="#5B4666" opacity="0.09"/>
+  <rect x="636.0" y="264.0" width="178.0" height="152.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.5"/>
+  <path d="M650.0,265.4 H800.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <rect x="648" y="306" width="154" height="36" rx="8" fill="#9EA3A8" stroke="#2B2D3C" stroke-width="1.5"/>
   <text x="726.0" y="290.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="13" font-weight="800" fill="#2B2D3C" text-anchor="middle">惠斯勒《天鹅》</text>
   <text x="726.0" y="372.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#5D6475" text-anchor="middle">银灰 + 月白</text>

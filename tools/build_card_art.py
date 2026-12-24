@@ -44,8 +44,19 @@ def render_music_svg(m: dict) -> str:
       <stop offset="0%" stop-color="{bg}"/>
       <stop offset="100%" stop-color="{band}"/>
     </linearGradient>
+    <radialGradient id="sunGlow" cx="18%" cy="16%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vinylFine" cx="34%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#525260"/>
+      <stop offset="55%" stop-color="#353440"/>
+      <stop offset="100%" stop-color="#282632"/>
+    </radialGradient>
   </defs>
-  <rect x="3" y="3" width="434" height="244" rx="20" fill="url(#bg)" stroke="{accent}" stroke-width="2" stroke-opacity="0.45"/>
+  <rect x="3" y="3" width="434" height="244" rx="20" fill="url(#bg)" stroke="{accent}" stroke-width="1.8" stroke-opacity="0.48"/>
+  <rect x="4" y="4" width="432" height="242" rx="19" fill="url(#sunGlow)"/>
+  <rect x="10" y="10" width="420" height="230" rx="15" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.65"/>
   <!-- Gentle music staff lines -->
   <g stroke="{accent}" stroke-opacity="0.2" stroke-width="1.4" fill="none">
     <path d="M18,78 Q120,66 220,78 T422,78"/>
@@ -59,17 +70,20 @@ def render_music_svg(m: dict) -> str:
   <text x="86" y="33" text-anchor="middle" font-size="11.5" font-weight="700" fill="{accent}" font-family={FONT!r}>🎻 {inst[:10]}</text>
   <rect x="336" y="16" width="86" height="26" rx="13" fill="{accent}"/>
   <text x="379" y="33" text-anchor="middle" font-size="11.5" font-weight="800" fill="#FFFDF8" font-family={FONT!r}>{code} · {year[:5]}</text>
-  <!-- Vintage vinyl disc medallion -->
-  <circle cx="220" cy="106" r="54" fill="#231F20" stroke="#FFFDF8" stroke-width="3"/>
-  <circle cx="220" cy="106" r="44" fill="none" stroke="#52525B" stroke-width="1"/>
-  <circle cx="220" cy="106" r="35" fill="none" stroke="#52525B" stroke-width="1"/>
-  <circle cx="220" cy="106" r="24" fill="{accent}"/>
+  <!-- Vintage vinyl disc medallion (soft warm-charcoal gradient + sheen) -->
+  <ellipse cx="220" cy="161" rx="46" ry="7" fill="{accent}" opacity="0.16"/>
+  <circle cx="220" cy="106" r="54" fill="url(#vinylFine)" stroke="#FFFDF8" stroke-width="3"/>
+  <circle cx="220" cy="106" r="44" fill="none" stroke="#717184" stroke-width="1" opacity="0.65"/>
+  <circle cx="220" cy="106" r="35" fill="none" stroke="#717184" stroke-width="1" opacity="0.65"/>
+  <path d="M180,82 A46,46 0 0,1 214,61" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.28"/>
+  <circle cx="220" cy="106" r="24" fill="{accent}" stroke="#FFFDF8" stroke-width="1.4"/>
   <text x="220" y="116" text-anchor="middle" font-size="28" font-family={FONT!r}>{icon}</text>
   <!-- Floating notes -->
   <text x="116" y="114" font-size="26" fill="{accent}" opacity="0.7" font-family={FONT!r}>♪</text>
   <text x="312" y="102" font-size="28" fill="{accent}" opacity="0.7" font-family={FONT!r}>♫</text>
   <!-- Bottom plate -->
-  <rect x="18" y="176" width="404" height="58" rx="13" fill="#FFFDF8" fill-opacity="0.94" stroke="{accent}" stroke-width="1.2" stroke-opacity="0.35"/>
+  <rect x="20" y="178" width="404" height="58" rx="13" fill="{accent}" opacity="0.1"/>
+  <rect x="18" y="176" width="404" height="58" rx="13" fill="#FFFDF8" fill-opacity="0.96" stroke="{accent}" stroke-width="1.2" stroke-opacity="0.38"/>
   <text x="220" y="200" text-anchor="middle" font-size="15.5" font-weight="800" fill="#1F2937" font-family={FONT!r}>《{name}》</text>
   <text x="220" y="221" text-anchor="middle" font-size="11.5" font-weight="600" fill="#5D6475" font-family={FONT!r}>🎼 {composer}</text>
 </svg>
@@ -93,24 +107,32 @@ def render_craft_svg(c: dict) -> str:
       <stop offset="0%" stop-color="{bg}"/>
       <stop offset="100%" stop-color="{band}"/>
     </linearGradient>
+    <radialGradient id="sunGlow" cx="18%" cy="16%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect x="3" y="3" width="434" height="244" rx="20" fill="url(#bg)" stroke="{accent}" stroke-width="2" stroke-opacity="0.45"/>
+  <rect x="3" y="3" width="434" height="244" rx="20" fill="url(#bg)" stroke="{accent}" stroke-width="1.8" stroke-opacity="0.48"/>
+  <rect x="4" y="4" width="432" height="242" rx="19" fill="url(#sunGlow)"/>
+  <rect x="10" y="10" width="420" height="230" rx="15" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.65"/>
   <!-- Art easel / canvas card -->
-  <rect x="136" y="48" width="168" height="114" rx="16" fill="#FFFDF8" stroke="{accent}" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <rect x="139" y="51" width="168" height="114" rx="16" fill="{accent}" opacity="0.12"/>
+  <rect x="136" y="48" width="168" height="114" rx="16" fill="#FFFDF8" stroke="{accent}" stroke-width="2.1" stroke-dasharray="6 4"/>
   <text x="220" y="120" text-anchor="middle" font-size="52" font-family={FONT!r}>{ico}</text>
-  <!-- Paint palette dots -->
-  <circle cx="62" cy="96" r="10" fill="#EF4444" opacity="0.75"/>
-  <circle cx="84" cy="120" r="9" fill="#F59E0B" opacity="0.8"/>
-  <circle cx="64" cy="142" r="8" fill="#3B82F6" opacity="0.75"/>
-  <circle cx="376" cy="96" r="10" fill="#10B981" opacity="0.75"/>
-  <circle cx="356" cy="122" r="9" fill="#8B5CF6" opacity="0.75"/>
+  <!-- Paint palette dots with soft specular highlight -->
+  <circle cx="62" cy="96" r="10" fill="#EF4444" opacity="0.82"/><circle cx="59" cy="93" r="3" fill="#FFF" opacity="0.75"/>
+  <circle cx="84" cy="120" r="9" fill="#F59E0B" opacity="0.86"/><circle cx="81" cy="117" r="2.6" fill="#FFF" opacity="0.75"/>
+  <circle cx="64" cy="142" r="8" fill="#3B82F6" opacity="0.82"/><circle cx="61.5" cy="139.5" r="2.3" fill="#FFF" opacity="0.75"/>
+  <circle cx="376" cy="96" r="10" fill="#10B981" opacity="0.82"/><circle cx="373" cy="93" r="3" fill="#FFF" opacity="0.75"/>
+  <circle cx="356" cy="122" r="9" fill="#8B5CF6" opacity="0.82"/><circle cx="353" cy="119" r="2.6" fill="#FFF" opacity="0.75"/>
   <!-- Top badges -->
   <rect x="18" y="16" width="116" height="26" rx="13" fill="#FFFDF8" stroke="{accent}" stroke-width="1.3"/>
   <text x="76" y="33" text-anchor="middle" font-size="11.5" font-weight="700" fill="{accent}" font-family={FONT!r}>{s_label}</text>
   <rect x="318" y="16" width="104" height="26" rx="13" fill="{accent}"/>
   <text x="370" y="33" text-anchor="middle" font-size="11.5" font-weight="800" fill="#FFFDF8" font-family={FONT!r}>{cid} · 👶 {age}</text>
   <!-- Bottom plate -->
-  <rect x="18" y="176" width="404" height="58" rx="13" fill="#FFFDF8" fill-opacity="0.94" stroke="{accent}" stroke-width="1.2" stroke-opacity="0.35"/>
+  <rect x="20" y="178" width="404" height="58" rx="13" fill="{accent}" opacity="0.1"/>
+  <rect x="18" y="176" width="404" height="58" rx="13" fill="#FFFDF8" fill-opacity="0.96" stroke="{accent}" stroke-width="1.2" stroke-opacity="0.38"/>
   <text x="220" y="200" text-anchor="middle" font-size="16" font-weight="800" fill="#1F2937" font-family={FONT!r}>{name}</text>
   <text x="220" y="221" text-anchor="middle" font-size="11.5" font-weight="600" fill="#5D6475" font-family={FONT!r}>🧰 材料：{mat}</text>
 </svg>

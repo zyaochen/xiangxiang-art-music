@@ -1,21 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 510" width="860" height="510" role="img" aria-label="01-color-mixing-wheel">
-  <defs><linearGradient id="paperBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFDF8"/><stop offset="100%" stop-color="#F6F1E4"/></linearGradient><linearGradient id="oceanWash" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E0F2FE"/><stop offset="100%" stop-color="#BAE6FD"/></linearGradient></defs>
-  <rect x="0" y="0" width="860" height="510" rx="20" fill="url(#paperBg)" stroke="#DFD8C7" stroke-width="2"/>
-  <text x="430.0" y="38.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="20" font-weight="800" fill="#144E78" text-anchor="middle">小朋友的第一堂「颜色魔法课」：红黄蓝调色盘</text>
+  <defs><linearGradient id="paperBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFDF8"/><stop offset="55%" stop-color="#FAF4E7"/><stop offset="100%" stop-color="#F2E9D6"/></linearGradient><radialGradient id="sunWashFine" cx="14%" cy="10%" r="62%"><stop offset="0%" stop-color="#FFF9E6" stop-opacity="0.88"/><stop offset="60%" stop-color="#FFF6DC" stop-opacity="0.22"/><stop offset="100%" stop-color="#FFF6DC" stop-opacity="0"/></radialGradient><linearGradient id="oceanWash" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E0F2FE"/><stop offset="100%" stop-color="#BAE6FD"/></linearGradient></defs>
+  <rect x="0" y="0" width="860" height="510" rx="20" fill="url(#paperBg)" stroke="#D9CEB8" stroke-width="2"/>
+  <rect x="1" y="1" width="858" height="508" rx="19" fill="url(#sunWashFine)"/>
+  <rect x="10" y="10" width="840" height="490" rx="14" fill="none" stroke="#E5DAC3" stroke-width="1.1" stroke-dasharray="6 4"/>
+  <text x="430.0" y="38.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="20" font-weight="800" fill="#4C1D95" text-anchor="middle">小朋友的第一堂「颜色魔法课」：红黄蓝调色盘</text>
   <text x="430.0" y="62.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12.5" font-weight="500" fill="#5D6475" text-anchor="middle">三种最基本的魔力颜色相混，就能变出世界上所有的颜色</text>
-  <rect x="36.0" y="96.0" width="250.0" height="250.0" rx="14" fill="#FFF1EC" stroke="#C85A32" stroke-width="1.6"/>
+  <rect x="38.5" y="99.5" width="250.0" height="250.0" rx="14" fill="#5B4666" opacity="0.09"/>
+  <rect x="36.0" y="96.0" width="250.0" height="250.0" rx="14" fill="#FFF1EC" stroke="#C85A32" stroke-width="1.5"/>
+  <path d="M50.0,97.4 H272.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <text x="66.0" y="130.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="18" font-weight="800" fill="#9A3412" text-anchor="start">红 + 黄 =</text>
   <text x="66.0" y="168.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="16" font-weight="800" fill="#EA580C" text-anchor="start">→ 橙</text>
   <text x="66.0" y="204.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#2B2D3C" text-anchor="start">像太阳的余晖、小南瓜、橙汁和大雄狮！</text>
-  <rect x="306.0" y="96.0" width="250.0" height="250.0" rx="14" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6"/>
+  <rect x="308.5" y="99.5" width="250.0" height="250.0" rx="14" fill="#5B4666" opacity="0.09"/>
+  <rect x="306.0" y="96.0" width="250.0" height="250.0" rx="14" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <path d="M320.0,97.4 H542.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <text x="336.0" y="130.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="18" font-weight="800" fill="#78350F" text-anchor="start">黄 + 蓝 =</text>
   <text x="336.0" y="168.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="16" font-weight="800" fill="#16A34A" text-anchor="start">→ 绿</text>
   <text x="336.0" y="204.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#2B2D3C" text-anchor="start">像春天的树叶、青蛙、豌豆和大草原！</text>
-  <rect x="576.0" y="96.0" width="250.0" height="250.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.6"/>
+  <rect x="578.5" y="99.5" width="250.0" height="250.0" rx="14" fill="#5B4666" opacity="0.09"/>
+  <rect x="576.0" y="96.0" width="250.0" height="250.0" rx="14" fill="#EFF8FF" stroke="#1D6FA5" stroke-width="1.5"/>
+  <path d="M590.0,97.4 H812.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <text x="606.0" y="130.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="18" font-weight="800" fill="#0C4A6E" text-anchor="start">蓝 + 红 =</text>
   <text x="606.0" y="168.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="16" font-weight="800" fill="#7C4DBA" text-anchor="start">→ 紫</text>
   <text x="606.0" y="204.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="500" fill="#2B2D3C" text-anchor="start">像薰衣草、葡萄、夜空和紫色小公主裙！</text>
-  <rect x="36.0" y="372.0" width="788.0" height="62.0" rx="14" fill="#F5F3FF" stroke="#7C4DBA" stroke-width="1.6"/>
+  <rect x="38.5" y="375.5" width="788.0" height="62.0" rx="14" fill="#5B4666" opacity="0.09"/>
+  <rect x="36.0" y="372.0" width="788.0" height="62.0" rx="14" fill="#F5F3FF" stroke="#7C4DBA" stroke-width="1.5"/>
+  <path d="M50.0,373.4 H810.0" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.78"/>
   <text x="430.0" y="410.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="14" font-weight="800" fill="#4C1D95" text-anchor="middle">家庭实验：拿红黄蓝三支蜡笔画 9 个圆，混出橙绿紫——你已经画出一整个彩虹！</text>
   <text x="430.0" y="492.0" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="500" fill="#5D6475" text-anchor="middle">梵高最爱柠黄，徐悲鸿最爱黑墨，让想想试试自己最喜欢哪种颜色的魔法</text>
 </svg>
