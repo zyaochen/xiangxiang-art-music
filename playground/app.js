@@ -491,6 +491,26 @@
     radioShuffle = !radioShuffle;
     announce(radioShuffle ? "🎗 已开启随机播放" : "🎗 已按顺序循环播放");
   });
+
+  // K2+ Music & Dance movement prompts paired with the Classical Radio
+  const DANCE_MOVES = [
+    "🧣 丝巾小天鹅（三拍子）：手握一条丝巾，听见高音就举过头顶慢慢转圈，低音就轻蹲像飘落雪花。",
+    "👏 节奏小指挥（四拍子）：跟着强拍「拍腿 → 拍手 → 拍肩 → 举高高」，请想想决定今天是指挥快还是慢！",
+    "🐘 大象与小鸟（强弱对比）：低沉浑厚时迈大象重步，轻快清脆时踮脚尖当林间小鸟飞舞。",
+    "🗿 音乐木头人（专注力游戏）：音乐响起自由摇摆，爸爸妈妈随时点暂停，一停就立刻摆出可爱雕塑姿势！",
+    "🌊 小海浪手臂操（舒展放松）：双臂像画里的海浪一高一低温柔波浪，不强行压腿下腰，享受舒展乐趣。",
+  ];
+  let danceIdx = 0;
+  function renderDanceMove() {
+    const el = document.getElementById("dance-move-text");
+    if (el) el.innerHTML = `<strong>🩰 中班起音乐舞蹈律动：</strong>${DANCE_MOVES[danceIdx % DANCE_MOVES.length]}`;
+  }
+  document.getElementById("btn-dance-next")?.addEventListener("click", () => {
+    danceIdx += 1;
+    renderDanceMove();
+  });
+  renderDanceMove();
+
   radioAudio.addEventListener("ended", () => {
     radioIdx = radioShuffle
       ? Math.floor(Math.random() * MUSIC.length)
