@@ -154,7 +154,7 @@ VERIFIED_OVERRIDES: dict[str, dict] = {
             "answer": 0,
             "explain": "答对啦！大姐姐们熨烫丝绸时，小女孩钻到白绸下面好奇地仰头偷看。",
         },
-        "lookalikes": ["韩熙载夜宴图", "lanting"],
+        "lookalikes": ["autumn-children", "knickknack-peddler"],
         "sister_link": "🏮 [去《中国文化馆》看古今织布与衣服变迁](https://zyaochen.github.io/xiangxiang-culture-time/)",
     },
     "jardin": {
@@ -295,7 +295,7 @@ VERIFIED_OVERRIDES: dict[str, dict] = {
             "answer": 0,
             "explain": "答对啦！天上盘旋着 18 只，还有 2 只轻轻落在宫殿屋顶两侧回望同伴，一共 20 只。",
         },
-        "lookalikes": ["qianli-jiangshan", "thunder-flower"],
+        "lookalikes": ["ripe-fruit-bird", "lotus-blossom"],
         "sister_link": "🌿 [去《自然大百科》认识丹顶鹤与候鸟](https://zyaochen.github.io/xiangxiang-encyclopedia/) ｜ 🏮 [去《中国文化馆》看传统吉祥符号](https://zyaochen.github.io/xiangxiang-culture-time/)",
     },
     "garden-tulips": {

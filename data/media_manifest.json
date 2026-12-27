@@ -54,11 +54,11 @@
     },
     "painting:thunder-flower": {
       "file": "book/assets/photos/thunder-flower.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Li_Song,_Basket_of_Flowers.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ALi_Song%2C_Basket_of_Flowers.jpg",
       "license": "Public domain",
-      "author": "Li Song",
-      "bytes": 44262,
-      "sha256": "4fe22a2288d8a043103865dc1a75c0df41f8577c72919009de08343abd2cccfb"
+      "author": "Li Song (Southern Song)",
+      "bytes": 253406,
+      "sha256": "d6377aa89f5699b3cdd91aff9d397aa88f2ef4452acbf5652da8f847db45cf51"
     },
     "painting:cherry-blossom-cat": {
       "kind": "painting",
@@ -73,11 +73,11 @@
     },
     "painting:清明上河图": {
       "file": "book/assets/photos/清明上河图.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Along_the_River_7-119-3.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AAlong_the_River_During_the_Qingming_Festival_%28detail_of_original%29.jpg",
       "license": "Public domain",
-      "author": "Chen Mei (陳枚), Sun Hu (孫祜), Jin Kun (金昆), Dai Hong (戴洪) and Cheng Zhidao (程志道), five court painters under t...",
-      "bytes": 3970,
-      "sha256": "99f7de0000d0a546a145680226fc5fc540f1d05259577d3295b12b941674a6e9"
+      "author": "Zhang Zeduan (Northern Song, Rainbow Bridge detail)",
+      "bytes": 232118,
+      "sha256": "33c496d06d47903a238a875cbedf64201a1d17666dccf7fa9630106d4422503e"
     },
     "painting:water-mill": {
       "file": "book/assets/photos/water-mill.webp",
@@ -122,14 +122,6 @@
       "bytes": 62694,
       "sha256": "85cac49c017ed07c92af6233998be8e49f025706040f3d4a49d99683e43d4b5b"
     },
-    "painting:mountain-water": {
-      "file": "book/assets/photos/mountain-water.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Mi_Youren_-_Cloudy_Mountains_-_18.731_-_Rhode_Island_School_of_Design_Museum.jpg",
-      "license": "Public domain",
-      "author": "Mi Youren",
-      "bytes": 9136,
-      "sha256": "a149c58668377229ce6f9349db2eaca7fd76fb178ede2afbbf67253eafc4fb69"
-    },
     "painting:garden-tulips": {
       "file": "book/assets/photos/garden-tulips.webp",
       "source_url": "https://commons.wikimedia.org/wiki/File:Tulip_Fields_near_The_Hague_-_Claude_Monet.jpg",
@@ -159,35 +151,27 @@
     },
     "painting:qianli-jiangshan": {
       "file": "book/assets/photos/qianli-jiangshan.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Wang_Ximeng._A_Thousand_Li_of_Rivers_and_Mountains._(Complete,_51,3x1191,5_cm)._1113._Palace_museum,_Beijing.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AWang_Ximeng_-_A_Thousand_Li_of_River_%28Bridge%29.jpg",
       "license": "Public domain",
-      "author": "Wang Xi",
-      "bytes": 3506,
-      "sha256": "a97a990b96ad2eb5c93ed772af51a7afd6a47e14958ba5966fabd760a92b5304"
+      "author": "Wang Ximeng (Northern Song, detail)",
+      "bytes": 120274,
+      "sha256": "fa118cc13e4480fb542e4e9f2c5a323ef8831c1e11f1194b66d5f4c319519154"
     },
     "painting:富春山居图": {
       "file": "book/assets/photos/富春山居图.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Dwelling_in_the_Fuchun_Mountains_(first_half).JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ADwelling_in_the_Fuchun_Mountains_%28first_half%29.JPG",
       "license": "Public domain",
-      "author": "Huang Gongwang",
-      "bytes": 52956,
-      "sha256": "e954efb8e86430f9f37774d692b1bcc7ac8c25af4bbd403033f2fe7fb198e5e8"
+      "author": "Huang Gongwang (Yuan, Shengshan detail)",
+      "bytes": 140968,
+      "sha256": "d9f6255d4ea70dac52208f9da0f22907bb1407942b166a73ea43fe683cf8dc07"
     },
     "painting:lady-fan": {
       "file": "book/assets/photos/lady-fan.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Court_Ladies_Preparing_Newly_Woven_Silk.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ACourt_Ladies_Preparing_Newly_Woven_Silk_%28cropped_to_show_the_ironing%29.jpg",
       "license": "Public domain",
-      "author": "Zhang Xuan",
-      "bytes": 4922,
-      "sha256": "791c275c86102eb7f4592c3fa888b4f8c178e72af4ab58339648845e347343b6"
-    },
-    "painting:lanting": {
-      "file": "book/assets/photos/lanting.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Poetry_Gathering_at_the_Orchid_Pavilion_(Hobara_Museum_of_History_and_Culture).jpg",
-      "license": "Public domain",
-      "author": "Kumasaka Tekizan 熊坂適山 (1796-1864)",
-      "bytes": 70560,
-      "sha256": "49d0883ac4dec3828aeb46f01538fa00d1f3a2df407d654da658a658ba48b664"
+      "author": "Emperor Huizong after Zhang Xuan (Ironing silk detail)",
+      "bytes": 63482,
+      "sha256": "293ed704eb162d1996e963f57a3066ee97757e454ed9eaf488acc9de30ebbfc1"
     },
     "painting:water-carrier": {
       "file": "book/assets/photos/water-carrier.webp",
@@ -272,14 +256,6 @@
       "bytes": 67570,
       "sha256": "9f7832c7eaa15cf4c4a2649d82b333bac4bb402820e5309149116e7d70e4c550"
     },
-    "painting:韩熙载夜宴图": {
-      "file": "book/assets/photos/韩熙载夜宴图.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Gu_Hongzhong%27s_Night_Revels_1_edit.jpg",
-      "license": "Public domain",
-      "author": "After Gu Hongzhong",
-      "bytes": 9268,
-      "sha256": "11ff649a20a95b4983d3882fcd2cfcf5a08822e5c3aebe831cd5af5b5cf321f6"
-    },
     "painting:saint-germain": {
       "file": "book/assets/photos/saint-germain.webp",
       "source_url": "https://commons.wikimedia.org/wiki/File%3APierre-Auguste_Renoir_-_Two_Sisters_%28On_the_Terrace%29_-_Google_Art_Project.jpg",
@@ -339,22 +315,6 @@
       "bytes": 65160,
       "sha256": "4c8f5291327b9b6b6cf1e86f8e61de6883412d04a074fe99bf04cbe0a9b82f45"
     },
-    "painting:eight-horses": {
-      "file": "book/assets/photos/eight-horses.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Horse_Standing_by_Xu_Beihong,_1940.jpg",
-      "license": "Public domain",
-      "author": "Xu Beihong",
-      "bytes": 17528,
-      "sha256": "dd29d0f77ac0db792ae034353f52c67eaef9611088af7f099e08e9148eaa1d70"
-    },
-    "painting:ink-fish": {
-      "file": "book/assets/photos/ink-fish.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Bada_Shanren_(Chinese,_1626-1705)_-_Fish_and_Rocks_-_1953.247_-_Cleveland_Museum_of_Art.jpg",
-      "license": "Public domain",
-      "author": "Bada Shanren",
-      "bytes": 7398,
-      "sha256": "74888b26279d76dc9742a370b28c759a46af49383fa2c8753437891c09195d5f"
-    },
     "painting:gypsy": {
       "file": "book/assets/photos/gypsy.webp",
       "source_url": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_Blue_Dancers_(1898_Pushkin_Museum).jpg",
@@ -380,15 +340,12 @@
       "sha256": "fcb00da904a12263f0c2820a362279714afdd7be4a53edb4be203bca494ab703"
     },
     "painting:blue-heron": {
-      "kind": "painting",
-      "id": "blue-heron",
       "file": "book/assets/photos/blue-heron.webp",
-      "source_title": "File:Auspicious Cranes.jpg",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Auspicious_Cranes.jpg",
-      "author": "Emperor Huizong of Song",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%91%9E%E9%B9%A4%E5%9B%BE%EF%BC%88%E4%BA%AE%E7%89%88%EF%BC%89.jpg",
       "license": "Public domain",
-      "sha256": "64594b81a9262adbda16d32ec9f6876f451ff97aaff9eba33955ed3fb6b5a28f",
-      "bytes": 99248
+      "author": "Emperor Huizong of Song",
+      "bytes": 202772,
+      "sha256": "7d4932a3519f40aa6d2fdf6af7e5d4ce9b21a963c8266760992e6e08293a7f2c"
     },
     "painting:lollll": {
       "file": "book/assets/photos/lollll.webp",
@@ -397,14 +354,6 @@
       "author": "Martina Fink",
       "bytes": 23022,
       "sha256": "45e316af1dbf6d2f6048cee038a1c2515bc7751f851f584114d655e70488bce9"
-    },
-    "painting:bamboo": {
-      "file": "book/assets/photos/bamboo.webp",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Xubeihong_bamboo_woman.jpg",
-      "license": "Public domain",
-      "author": "The original uploader was Tiangong83 at Chinese Wikipedia .",
-      "bytes": 21862,
-      "sha256": "db53e90be36cd93ad0412adaecfb9a330a056a2260cd28a20d07d1e2703e738c"
     },
     "music:animal-carnival-swan": {
       "file": "book/assets/audio/animal-carnival-swan.mp3",
@@ -813,6 +762,54 @@
       "author": "Grieg, Edvard; Musopen Symphony Orchestra",
       "bytes": 25513,
       "sha256": "975c467e059d9463798b4bd5cf1ab3fe591cba6b47740812b8e28c2124c4f122"
+    },
+    "painting:autumn-children": {
+      "file": "book/assets/photos/autumn-children.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AChildren_Playing_in_an_Autumn_Courtyard_%28detail%29.jpg",
+      "license": "Public domain",
+      "author": "Su Hanchen (Northern Song, detail)",
+      "bytes": 159188,
+      "sha256": "937f20d7dfc323c9c8cc32fcc85391c27177a5f7add6d2aed4caa9e91f5bbc89"
+    },
+    "painting:five-oxen": {
+      "file": "book/assets/photos/five-oxen.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFive_Oxen_by_Han_Huang.png",
+      "license": "Public domain",
+      "author": "Han Huang (Tang, detail)",
+      "bytes": 49418,
+      "sha256": "2707d49b5a1b16ff4f18e985067404713b2900328a332e22dcc1a92944bf571e"
+    },
+    "painting:playful-cat": {
+      "file": "book/assets/photos/playful-cat.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E9%BB%84%E9%9E%A0%E7%8C%AB%E8%9D%B6%E7%BA%A8%E6%89%87%E9%A1%B5.png",
+      "license": "Public domain",
+      "author": "Huang Ju (Qing)",
+      "bytes": 60316,
+      "sha256": "32d4375bc7b828699605c8aca08a1bc012f5cb6d127aff0a363bb3990ed64808"
+    },
+    "painting:ripe-fruit-bird": {
+      "file": "book/assets/photos/ripe-fruit-bird.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%9E%97%E6%A4%BF%E6%9E%9C%E7%86%9F%E6%9D%A5%E7%A6%BD%E5%9B%BE%E9%A1%B5.png",
+      "license": "Public domain",
+      "author": "Lin Chun (Southern Song)",
+      "bytes": 80406,
+      "sha256": "1f44961f2087c6abbd52b9d3bd3fc438f9f8a2ad604f7f69e41b7cd57bde8c1e"
+    },
+    "painting:knickknack-peddler": {
+      "file": "book/assets/photos/knickknack-peddler.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%9D%8E%E5%B5%A9%E8%B4%A7%E9%83%8E%E5%9B%BE%E5%8D%B7.png",
+      "license": "Public domain",
+      "author": "Li Song (Southern Song, Palace Museum detail)",
+      "bytes": 99166,
+      "sha256": "3b5e0e5fa2d65e1e0a605e8d0fb6aeccb92263957a88c146d7a6f5d5e12b5d0d"
+    },
+    "painting:lotus-blossom": {
+      "file": "book/assets/photos/lotus-blossom.webp",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E5%87%BA%E6%B0%B4%E8%8A%99%E8%93%89%E5%9B%BE%EF%BC%88%E4%BA%AE%E6%88%AA%EF%BC%89.jpg",
+      "license": "Public domain",
+      "author": "Wu Bing (Southern Song)",
+      "bytes": 215348,
+      "sha256": "1ef054600b6fc8ca6d20d22e8abb455920c4b4bb5940b28546f7fa23fc395a97"
     }
   }
 }

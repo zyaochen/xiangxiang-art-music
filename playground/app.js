@@ -1024,9 +1024,9 @@
         PAINTINGS.find((p) => p.id === "mona-lisa"),
         PAINTINGS.find((p) => p.id === "great-wave"),
         PAINTINGS.find((p) => p.id === "composition-mondrian"),
-        PAINTINGS.find((p) => p.id === "韩熙载夜宴图"),
-        PAINTINGS.find((p) => p.id === "富春山居图"),
-        PAINTINGS.find((p) => p.id === "eight-horses"),
+        PAINTINGS.find((p) => p.id === "qianli-jiangshan"),
+        PAINTINGS.find((p) => p.id === "autumn-children"),
+        PAINTINGS.find((p) => p.id === "playful-cat"),
       ].filter(Boolean);
       html += `<div class="print-title">3×3 名画 Bingo 挑战卡</div>`;
       html += `<div class="print-sub">与爸爸妈妈和孩子比赛：先找出所有画名、找出最喜欢的 3 幅名画贴小贴纸！</div>`;
@@ -1040,8 +1040,8 @@
       const painters = [
         { name: "梵高", icon: "🌻", title: "《星月夜》与《向日葵》", hex: "#FBBF24" },
         { name: "莫奈", icon: "💦", title: "《睡莲》与《撑伞的女人》", hex: "#3B82F6" },
-        { name: "徐悲鸿", icon: "🐎", title: "《黑马图》", hex: "#1F2937" },
-        { name: "徽宗", icon: "🐦", title: "《腊梅山禽图》", hex: "#E5E7EB" },
+        { name: "苏汉臣", icon: "🧸", title: "《秋庭戏婴图》", hex: "#EA580C" },
+        { name: "宋徽宗", icon: "🕊️", title: "《瑞鹤图》", hex: "#0284C7" },
         { name: "马蒂斯", icon: "⛵", title: "《粉色桃花》", hex: "#EC4899" },
         { name: "蒙德里安", icon: "🟥", title: "《红黄蓝》", hex: "#DC2626" },
         { name: "雷诺阿", icon: "👒", title: "《两个姐妹（在露台上）》", hex: "#F59E0B" },
