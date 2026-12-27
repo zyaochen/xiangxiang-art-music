@@ -15,7 +15,7 @@
 | P09 | 《红黄蓝的构成》 | 皮特·蒙德里安 (Piet Mondrian) | Public domain | Piet Mondrian | [Commons](https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg) |
 | P10 | 《胖胖的小马雕塑（波特罗《马》）》 | 费尔南多·波特罗 (Fernando Botero) | CC BY-SA 2.5 mx | Martina Fink | [Commons](https://commons.wikimedia.org/wiki/File:El_Caballo_de_Fernando_Botero.jpg) |
 | P11 | 《野兔水彩精确画》 | 阿尔布雷希特·丢勒 (Albrecht Dürer) | Public domain | Albrecht Dürer | [Commons](https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hare,_1502_-_Google_Art_Project.jpg) |
-| P12 | 《百花图卷·花篮图》 | 南宋院体画家·李嵩 / 故宫博物院 | Public domain | Li Song | [Commons](https://commons.wikimedia.org/wiki/File:Li_Song,_Basket_of_Flowers.jpg) |
+| P12 | 《花篮图（四季盛开的竹编小花篮）》 | 南宋院体画家·李嵩 (Li Song) | Public domain | Li Song (Southern Song) | [Commons](https://commons.wikimedia.org/wiki/File%3ALi_Song%2C_Basket_of_Flowers.jpg) |
 | P13 | 《海上的火：特纳火烧大帆船》 | 威廉·特纳 (J.M.W. Turner) | Public domain | J. M. W. Turner | [Commons](https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_064.jpg) |
 | P14 | 《猫咪东海道五十三次（歌川国芳）》 | 歌川国芳 (Utagawa Kuniyoshi) | Public domain | 歌川国芳 (Utagawa Kuniyoshi, 1798 - 1861) | [Commons](https://commons.wikimedia.org/wiki/File:Cats_suggested_as_the_fifty-three_stations_of_the_Tokaido.jpg) |
 | P15 | 《饭前祈祷（夏尔丹温暖餐桌）》 | 让-巴蒂斯特·夏尔丹 (Jean-Baptiste-Siméon Chardin) | Public domain | Jean-Baptiste-Siméon Chardin | [Commons](https://commons.wikimedia.org/wiki/File:Jean_Sim%C3%A9on_Chardin_-_The_Prayer_before_Meal_-_WGA04768.jpg) |
@@ -24,15 +24,15 @@
 | P18 | 《桥上的大声呼喊（蒙克《呐喊》）》 | 爱德华·蒙克 (Edvard Munch) | Public domain | Edvard Munch | [Commons](https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Scream_-_Google_Art_Project.jpg) |
 | P19 | 《船上草地野餐（雷诺阿）》 | 皮埃尔-奥古斯特·雷诺阿 (Pierre-Auguste Renoir) | Public domain | Pierre-Auguste Renoir | [Commons](https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg) |
 | P20 | 《八月麦田收麦忙（老勃鲁盖尔）》 | 老彼得·勃鲁盖尔 (Pieter Bruegel the Elder) | Public domain | Pieter Bruegel the Elder | [Commons](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder-_The_Harvesters_-_Google_Art_Project.jpg) |
-| P21 | 《千里江山图（青绿山水长卷）》 | 北宋少年画家王希孟 (Wang Ximeng) | Public domain | Wang Xi | [Commons](https://commons.wikimedia.org/wiki/File:Wang_Ximeng._A_Thousand_Li_of_Rivers_and_Mountains._(Complete,_51,3x1191,5_cm)._1113._Palace_museum,_Beijing.jpg) |
-| P22 | 《清明上河图·北宋汴京日常生活》 | 北宋画家张择端 (Zhang Zeduan) | Public domain | Chen Mei (陳枚), Sun Hu (孫祜), Jin Kun (金昆), Dai Hong (戴洪) and Cheng Zhidao (程志道), five court painters under t... | [Commons](https://commons.wikimedia.org/wiki/File:Along_the_River_7-119-3.jpg) |
-| P23 | 《琵琶演奏与宴会倾听（《韩熙载夜宴图》局部）》 | 五代南唐宫廷顾闳中 | Public domain | After Gu Hongzhong | [Commons](https://commons.wikimedia.org/wiki/File:Gu_Hongzhong%27s_Night_Revels_1_edit.jpg) |
-| P24 | 《富春山居图·黄公望浙江老家水墨》 | 元代大画家黄公望 (Huang Gongwang) | Public domain | Huang Gongwang | [Commons](https://commons.wikimedia.org/wiki/File:Dwelling_in_the_Fuchun_Mountains_(first_half).JPG) |
-| P25 | 《捣练图（唐代宫廷丝绸手作）》 | 唐·张萱原作 / 宋徽宗赵佶摹 | Public domain | Zhang Xuan | [Commons](https://commons.wikimedia.org/wiki/File:Court_Ladies_Preparing_Newly_Woven_Silk.jpg) |
-| P26 | 《立着的黑马（徐悲鸿 1940 年）》 | 现代水墨大师徐悲鸿 (Xu Beihong) | Public domain | Xu Beihong | [Commons](https://commons.wikimedia.org/wiki/File:Horse_Standing_by_Xu_Beihong,_1940.jpg) |
-| P27 | 《八大山人猫石游鱼图》 | 清初画家八大山人 (Bada Shanren) | Public domain | Bada Shanren | [Commons](https://commons.wikimedia.org/wiki/File:Bada_Shanren_(Chinese,_1626-1705)_-_Fish_and_Rocks_-_1953.247_-_Cleveland_Museum_of_Art.jpg) |
-| P28 | 《水墨画竹（徐悲鸿墨竹与雅韵仕女）》 | 现代水墨大师徐悲鸿 (Xu Beihong) | Public domain | The original uploader was Tiangong83 at Chinese Wikipedia . | [Commons](https://commons.wikimedia.org/wiki/File:Xubeihong_bamboo_woman.jpg) |
-| P29 | 《兰亭曲水流觞（东晋文人和睦诗会）》 | 明代仇英摹王羲之雅趣 | Public domain | Kumasaka Tekizan 熊坂適山 (1796-1864) | [Commons](https://commons.wikimedia.org/wiki/File:Poetry_Gathering_at_the_Orchid_Pavilion_(Hobara_Museum_of_History_and_Culture).jpg) |
+| P21 | 《千里江山图（发光的青绿高山与长桥局部）》 | 北宋少年画家·王希孟 (Wang Ximeng) | Public domain | Wang Ximeng (Northern Song, detail) | [Commons](https://commons.wikimedia.org/wiki/File%3AWang_Ximeng_-_A_Thousand_Li_of_River_%28Bridge%29.jpg) |
+| P22 | 《清明上河图（热闹的虹桥过船局部）》 | 北宋画家·张择端 (Zhang Zeduan) | Public domain | Zhang Zeduan (Northern Song, Rainbow Bridge detail) | [Commons](https://commons.wikimedia.org/wiki/File%3AAlong_the_River_During_the_Qingming_Festival_%28detail_of_original%29.jpg) |
+| P23 | 《秋庭戏婴图（宋代萌娃玩推枣磨）》 | 北宋画家·苏汉臣 (Su Hanchen) | Public domain | Su Hanchen (Northern Song, detail) | [Commons](https://commons.wikimedia.org/wiki/File%3AChildren_Playing_in_an_Autumn_Courtyard_%28detail%29.jpg) |
+| P24 | 《富春山居图（云朵一样的家乡山水·剩山图）》 | 元代大画家·黄公望 (Huang Gongwang) | Public domain | Huang Gongwang (Yuan, Shengshan detail) | [Commons](https://commons.wikimedia.org/wiki/File%3ADwelling_in_the_Fuchun_Mountains_%28first_half%29.JPG) |
+| P25 | 《捣练图（白绸底下偷看的小女孩）》 | 唐·张萱原作 / 宋徽宗赵佶摹 | Public domain | Emperor Huizong after Zhang Xuan (Ironing silk detail) | [Commons](https://commons.wikimedia.org/wiki/File%3ACourt_Ladies_Preparing_Newly_Woven_Silk_%28cropped_to_show_the_ironing%29.jpg) |
+| P26 | 《五牛图（呆萌大眼牛与黑白花牛局部）》 | 唐代画家·韩滉 (Han Huang) | Public domain | Han Huang (Tang, detail) | [Commons](https://commons.wikimedia.org/wiki/File%3AFive_Oxen_by_Han_Huang.png) |
+| P27 | 《猫蝶图（仰头看小蝴蝶的胖花猫）》 | 清代画家·黄鞠 (Huang Ju) | Public domain | Huang Ju (Qing) | [Commons](https://commons.wikimedia.org/wiki/File%3A%E9%BB%84%E9%9E%A0%E7%8C%AB%E8%9D%B6%E7%BA%A8%E6%89%87%E9%A1%B5.png) |
+| P28 | 《果熟来禽图（大红沙果与绒毛小鸟）》 | 南宋画家·林椿 (Lin Chun) | Public domain | Lin Chun (Southern Song) | [Commons](https://commons.wikimedia.org/wiki/File%3A%E6%9E%97%E6%A4%BF%E6%9E%9C%E7%86%9F%E6%9D%A5%E7%A6%BD%E5%9B%BE%E9%A1%B5.png) |
+| P29 | 《货郎图（古代移动大玩具货架）》 | 南宋画家·李嵩 (Li Song) | Public domain | Li Song (Southern Song, Palace Museum detail) | [Commons](https://commons.wikimedia.org/wiki/File%3A%E6%9D%8E%E5%B5%A9%E8%B4%A7%E9%83%8E%E5%9B%BE%E5%8D%B7.png) |
 | P30 | 《两个姐妹（在露台上）（雷诺阿温暖肖像）》 | 皮埃尔-奥古斯特·雷诺阿 (Pierre-Auguste Renoir) | Public domain | Pierre-Auguste Renoir | [Commons](https://commons.wikimedia.org/wiki/File%3APierre-Auguste_Renoir_-_Two_Sisters_%28On_the_Terrace%29_-_Google_Art_Project.jpg) |
 | P31 | 《维米尔倒牛奶的女仆》 | 约翰内斯·维米尔 | Public domain | Johannes Vermeer | [Commons](https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg) |
 | P32 | 《阳台上的姐妹？（马奈《阳台》）》 | 爱德华·马奈 | Public domain | Édouard Manet | [Commons](https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_The_Balcony_-_Google_Art_Project.jpg) |
@@ -48,8 +48,8 @@
 | P42 | 《盛开的杏花（梵高送给小侄子的礼物）》 | 文森特·梵高 | Public domain | Vincent van Gogh | [Commons](https://commons.wikimedia.org/wiki/File:Amandelbloesem_-_s0176V1962_-_Van_Gogh_Museum.jpg) |
 | P43 | 《阳光广场的狂欢大舞会（雷诺阿《煎饼磨坊》）》 | 皮埃尔-奥古斯特·雷诺阿 | Public domain | Pierre-Auguste Renoir | [Commons](https://commons.wikimedia.org/wiki/File:Renoir,_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette,_1876.jpg) |
 | P44 | 《芭蕾舞蹈课（德加排练室）》 | 埃德加·德加 (Edgar Degas) | Public domain | Edgar Degas | [Commons](https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_The_Ballet_Class_-_Google_Art_Project.jpg) |
-| P45 | 《瑞鹤图（宋徽宗赵佶）》 | 宋徽宗赵佶 | Public domain | Emperor Huizong of Song | [Commons](https://commons.wikimedia.org/wiki/File:Auspicious_Cranes.jpg) |
-| P46 | 《山光水绿浅施水色（米家山水）》 | 北宋米友仁 (Mi Youren) | Public domain | Mi Youren | [Commons](https://commons.wikimedia.org/wiki/File:Mi_Youren_-_Cloudy_Mountains_-_18.731_-_Rhode_Island_School_of_Design_Museum.jpg) |
+| P45 | 《瑞鹤图（蓝天上飞舞的二十只白仙鹤）》 | 北宋皇帝画家·宋徽宗赵佶 | Public domain | Emperor Huizong of Song | [Commons](https://commons.wikimedia.org/wiki/File%3A%E7%91%9E%E9%B9%A4%E5%9B%BE%EF%BC%88%E4%BA%AE%E7%89%88%EF%BC%89.jpg) |
+| P46 | 《出水芙蓉图（粉嫩盛开的大荷花）》 | 南宋院体画家·吴炳 (Wu Bing) | Public domain | Wu Bing (Southern Song) | [Commons](https://commons.wikimedia.org/wiki/File%3A%E5%87%BA%E6%B0%B4%E8%8A%99%E8%93%89%E5%9B%BE%EF%BC%88%E4%BA%AE%E6%88%AA%EF%BC%89.jpg) |
 | P47 | 《海牙附近的郁金香田（莫奈）》 | 克劳德·莫奈 (Claude Monet) | CC BY 4.0 | GoldenArtists | [Commons](https://commons.wikimedia.org/wiki/File:Tulip_Fields_near_The_Hague_-_Claude_Monet.jpg) |
 | P48 | 《塘畔安静月色天鹅（惠斯勒灰色与银色）》 | 詹姆斯·惠斯勒 (James Abbott McNeill Whistler) | Public domain | James McNeill Whistler | [Commons](https://commons.wikimedia.org/wiki/File:James_McNeill_Whistler_-_Nocturne_Grey_and_Silver--Chelsea_Embankment,_Winter_(c._1879).jpg) |
 | P49 | 《木刻大犀牛（没有见过犀牛的人也画得出）》 | 阿尔布雷希特·丢勒 (Albrecht Dürer) | Public domain | Albrecht Dürer | [Commons](https://commons.wikimedia.org/wiki/File:D%C3%BCrer%27s_Rhinoceros,_1515.jpg) |
