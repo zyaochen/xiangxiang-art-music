@@ -12,7 +12,7 @@
   const P_BY_ID = Object.fromEntries(PAINTINGS.map((p) => [p.id, p]));
   const M_BY_ID = Object.fromEntries(MUSIC.map((m) => [m.id, m]));
 
-  const SHELL_CACHE = "xiangxiang-art-music-shell-v11";
+  const SHELL_CACHE = "xiangxiang-art-music-shell-v12";
   const MEDIA_CACHE = "xiangxiang-art-music-media-v2";
   const PROFILE_KEY = "xiangxiang_art_music_profile_v1";
   const IDB_NAME = "xiangxiang_art_music_photos_v1";
@@ -508,15 +508,15 @@
     listEl.innerHTML = MUSIC
       .map(
         (m, i) => `
-      <div class="radio-track ${i === radioIdx ? "active" : ""}" data-idx="${i}" style="display:flex;justify-content:space-between;align-items:center;gap:0.6rem;cursor:pointer;">
-        <div style="display:flex;align-items:center;gap:0.65rem;min-width:0;text-align:left;">
-          ${m.card_svg ? `<img src="${m.card_svg}" alt="${m.name}" loading="lazy" style="width:68px;aspect-ratio:4/3;object-fit:contain;background:#ffffff;border-radius:10px;border:1px solid var(--border);flex-shrink:0;display:block;">` : ""}
-          <div style="min-width:0;">
-            <div class="radio-track-name">${m.code} · ${m.name}</div>
-            <div class="radio-track-meta">${m.composer} · ${m.instrument} · ${m.duration_hint}</div>
+      <div class="radio-track ${i === radioIdx ? "active" : ""}" data-idx="${i}">
+        ${m.card_svg ? `<div class="radio-track-cover"><img src="${m.card_svg}" alt="${m.name}" loading="lazy"></div>` : ""}
+        <div class="radio-track-body">
+          <div class="radio-track-name" title="${m.code} · ${m.name}">${m.code} · ${m.name}</div>
+          <div class="radio-track-foot">
+            <div class="radio-track-meta">${m.composer} · ${m.duration_hint}</div>
+            <button class="pill-btn radio-detail-btn" data-mid="${m.id}" type="button">📖 赏析</button>
           </div>
         </div>
-        <button class="pill-btn radio-detail-btn" data-mid="${m.id}" type="button" style="flex-shrink:0;font-size:0.78rem;">📖 赏析</button>
       </div>`)
       .join("");
     listEl.querySelectorAll(".radio-track").forEach((row) => {
