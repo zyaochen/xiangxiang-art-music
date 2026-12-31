@@ -12,7 +12,7 @@
   const P_BY_ID = Object.fromEntries(PAINTINGS.map((p) => [p.id, p]));
   const M_BY_ID = Object.fromEntries(MUSIC.map((m) => [m.id, m]));
 
-  const SHELL_CACHE = "xiangxiang-art-music-shell-v9";
+  const SHELL_CACHE = "xiangxiang-art-music-shell-v10";
   const MEDIA_CACHE = "xiangxiang-art-music-media-v1";
   const PROFILE_KEY = "xiangxiang_art_music_profile_v1";
   const IDB_NAME = "xiangxiang_art_music_photos_v1";
