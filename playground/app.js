@@ -12,7 +12,8 @@
   const P_BY_ID = Object.fromEntries(PAINTINGS.map((p) => [p.id, p]));
   const M_BY_ID = Object.fromEntries(MUSIC.map((m) => [m.id, m]));
 
-  const CACHE_NAME = "xiangxiang-art-music-v2";
+  const SHELL_CACHE = "xiangxiang-art-music-shell-v8";
+  const MEDIA_CACHE = "xiangxiang-art-music-media-v1";
   const PROFILE_KEY = "xiangxiang_art_music_profile_v1";
   const IDB_NAME = "xiangxiang_art_music_photos_v1";
   const IDB_STORE = "craft_photos";
@@ -167,6 +168,11 @@
 
   // ---------- Theme / Font / Night mode ----------
   function applyTheme() {
+    if (window.XXCore) {
+      const sh = window.XXCore.getShared();
+      profile.theme_mode = sh.theme;
+      profile.font_size = sh.font;
+    }
     document.body.classList.toggle("night", profile.theme_mode === "night");
     document.body.classList.toggle("sepia", profile.theme_mode === "sepia");
     document.body.classList.toggle("font-lg", profile.font_size === "lg");
@@ -177,6 +183,7 @@
     const seq = ["day", "sepia", "night"];
     const idx = seq.indexOf(profile.theme_mode);
     profile.theme_mode = seq[(idx + 1) % seq.length];
+    if (window.XXCore) window.XXCore.setShared({ theme: profile.theme_mode });
     applyTheme();
     const names = { day: "☀️ 无波点暖纸", sepia: "🍑 暖杏护眼", night: "🌙 柔和暗夜" };
     announce(`已切换到 ${names[profile.theme_mode]}`);
@@ -185,6 +192,7 @@
     const seq = ["md", "lg", "xl"];
     const idx = seq.indexOf(profile.font_size);
     profile.font_size = seq[(idx + 1) % seq.length];
+    if (window.XXCore) window.XXCore.setShared({ font: profile.font_size });
     applyTheme();
     const names = { md: "标准", lg: "大字", xl: "特大" };
     announce(`已切换到 ${names[profile.font_size]}字号`);
@@ -211,35 +219,35 @@
   }
   tabBtns.forEach((b) => b.addEventListener("click", () => activateTab(b.dataset.tab)));
 
-  // ---------- Offline pack ----------
+  // ---------- Offline pack (dual-cache: shell + persistent media) ----------
   const offlineBtn = document.getElementById("btn-offline-pack");
   let offlineBusy = false;
   if (offlineBtn) {
     offlineBtn.addEventListener("click", async () => {
       if (offlineBusy) return;
       offlineBusy = true;
-      offlineBtn.textContent = "📥 下载中...";
-      const urls = [
-        "./index.html", "./style.css", "./data.js", "./app.js", "./manifest.json",
+      const shellUrls = [
+        "./", "./index.html", "./style.css", "./xx_core.css", "./xx_core.js",
+        "./data.js", "./app.js", "./manifest.json",
         "./icons/icon.svg", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png",
+      ];
+      const mediaUrls = [
         ...SVG_ASSETS,
         ...PAINTINGS.map((p) => p.photo),
         ...MUSIC.map((m) => m.audio),
       ];
-      let done = 0;
       try {
-        const cache = await caches.open(CACHE_NAME);
-        for (const u of urls) {
-          try {
-            const r = await fetch(u);
-            if (r.ok) await cache.put(u, r);
-          } catch (_) { /* ignore */ }
-          done++;
-          offlineBtn.textContent = `📥 ${done}/${urls.length}..`;
+        if (window.XXCore) {
+          await window.XXCore.downloadOfflinePack({
+            shellCacheName: SHELL_CACHE,
+            mediaCacheName: MEDIA_CACHE,
+            shellUrls,
+            mediaUrls,
+            button: offlineBtn,
+            onDone: (r) => announce(`✅ 离线包已就绪（${r.okCount} 件），现在可以开飞行模式玩耍`),
+          });
         }
-        announce(`✅ 离线包已就绪（${done} 件），现在可以尝试飞行模式玩耍`);
       } finally {
-        offlineBtn.textContent = "📥 离线包（4MB）";
         offlineBusy = false;
       }
     });
@@ -529,6 +537,18 @@
     radioAudio.src = tune.audio;
     radioAudio.play().catch(() => {});
     radioPlaying = true;
+    if (window.XXCore && MUSIC[radioIdx]) {
+      const m = MUSIC[radioIdx];
+      window.XXCore.setMediaSession({
+        title: `${m.composer} · ${m.name}`,
+        artist: "想想的古典乐电台",
+        album: "名画古典乐手作馆",
+        onPlay: () => playRadio(),
+        onPause: () => stopRadio(),
+        onPrev: () => { radioIdx = (radioIdx - 1 + MUSIC.length) % MUSIC.length; playRadio(); },
+        onNext: () => { radioIdx = (radioIdx + 1) % MUSIC.length; playRadio(); },
+      });
+    }
     renderRadio();
   }
   function stopRadio() {
@@ -1130,7 +1150,23 @@
   renderMixer();
   renderCrafts();
   renderPrint();
-  startEyeReminder();
+  if (window.XXCore) {
+    window.XXCore.startEyeTimer({
+      pillContainer: document.querySelector(".topbar-actions"),
+      tip: "抱想想看看窗外远处 20 秒，或闭眼只听古典乐电台休息一会儿。",
+    });
+    window.XXCore.initKidMode({ container: document.querySelector(".topbar-actions") });
+    const dl = window.XXCore.parseDeepLink();
+    if (dl.tab && document.querySelector(`.tab-btn[data-tab="${dl.tab}"]`)) {
+      activateTab(dl.tab);
+    }
+    if (dl.id) {
+      const pic = PAINTINGS.find((p) => p.id === dl.id);
+      if (pic) openDetail(pic);
+    }
+  } else {
+    startEyeReminder();
+  }
 
   // Service Worker registration
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
