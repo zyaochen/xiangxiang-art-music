@@ -24,7 +24,7 @@
 ## M07 · 糖果魔法城堡大门（巴赫《D小调托卡塔》管风琴）（约翰·塞巴斯蒂安·巴赫 (J.S. Bach) · 约 1704 年）
 
 <div class="enc-card" markdown="1">
-![糖果魔法城堡大门（巴赫《D小调托卡塔》管风琴）](assets/cards/music-toccata-bach.svg)
+![糖果魔法城堡大门（巴赫《D小调托卡塔》管风琴）](assets/cards/music-toccata-bach.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">建筑与宏伟</span>
@@ -63,7 +63,7 @@
 ## M09 · 手拉手大合唱欢乐颂（贝多芬《第九交响曲》）（贝多芬 (Ludwig van Beethoven) · 1824 年）
 
 <div class="enc-card" markdown="1">
-![手拉手大合唱欢乐颂（贝多芬《第九交响曲》）](assets/cards/music-beethoven-ode.svg)
+![手拉手大合唱欢乐颂（贝多芬《第九交响曲》）](assets/cards/music-beethoven-ode.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">朋友与欢乐</span>
@@ -102,7 +102,7 @@
 ## M13 · 一闪一闪亮晶晶变奏曲（莫扎特《小星星变奏曲》）（莫扎特 · 约 1781 年）
 
 <div class="enc-card" markdown="1">
-![一闪一闪亮晶晶变奏曲（莫扎特《小星星变奏曲》）](assets/cards/music-voi-che-sapete.svg)
+![一闪一闪亮晶晶变奏曲（莫扎特《小星星变奏曲》）](assets/cards/music-voi-che-sapete.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">朋友与欢乐</span>
@@ -141,7 +141,7 @@
 ## M19 · 踢踢踏踏热闹庆典（雷哈尔《风流寡妇圆舞曲》）（弗朗兹·雷哈尔 (Franz Lehár) · 1905 年）
 
 <div class="enc-card" markdown="1">
-![踢踢踏踏热闹庆典（雷哈尔《风流寡妇圆舞曲》）](assets/cards/music-pizzicato.svg)
+![踢踢踏踏热闹庆典（雷哈尔《风流寡妇圆舞曲》）](assets/cards/music-pizzicato.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">朋友与欢乐</span>
@@ -180,7 +180,7 @@
 ## M20 · 荣耀结婚大门（门德尔松《婚礼进行曲》）（门德尔松 (Felix Mendelssohn) · 1842 年）
 
 <div class="enc-card" markdown="1">
-![荣耀结婚大门（门德尔松《婚礼进行曲》）](assets/cards/music-mendelssohn-wedding.svg)
+![荣耀结婚大门（门德尔松《婚礼进行曲》）](assets/cards/music-mendelssohn-wedding.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">建筑与宏伟</span>
@@ -219,7 +219,7 @@
 ## M23 · 敲门的小信使（贝多芬《致爱丽丝》）（贝多芬 · 1810 年）
 
 <div class="enc-card" markdown="1">
-![敲门的小信使（贝多芬《致爱丽丝》）](assets/cards/music-beethoven-fur-elise.svg)
+![敲门的小信使（贝多芬《致爱丽丝》）](assets/cards/music-beethoven-fur-elise.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">朋友与欢乐</span>
@@ -258,7 +258,7 @@
 ## M28 · 华尔兹蓝色大河上的光（施特劳斯《蓝色多瑙河》）（约翰·施特劳斯二世 · 1866 年）
 
 <div class="enc-card" markdown="1">
-![华尔兹蓝色大河上的光（施特劳斯《蓝色多瑙河》）](assets/cards/music-danube.svg)
+![华尔兹蓝色大河上的光（施特劳斯《蓝色多瑙河》）](assets/cards/music-danube.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">朋友与欢乐</span>
@@ -297,7 +297,7 @@
 ## M33 · 踢踢踏踏吉普赛大裙舞（勃拉姆斯《匈牙利舞曲第五号》）（勃拉姆斯 (Brahms) · 1869 年）
 
 <div class="enc-card" markdown="1">
-![踢踢踏踏吉普赛大裙舞（勃拉姆斯《匈牙利舞曲第五号》）](assets/cards/music-hungarian-dance.svg)
+![踢踢踏踏吉普赛大裙舞（勃拉姆斯《匈牙利舞曲第五号》）](assets/cards/music-hungarian-dance.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">朋友与欢乐</span>
@@ -336,7 +336,7 @@
 ## M34 · 在罗马喷泉里许一个愿（雷斯皮基《特雷维喷泉》）（雷斯皮基 (Ottorino Respighi) · 1916 年）
 
 <div class="enc-card" markdown="1">
-![在罗马喷泉里许一个愿（雷斯皮基《特雷维喷泉》）](assets/cards/music-ponte-vecchio.svg)
+![在罗马喷泉里许一个愿（雷斯皮基《特雷维喷泉》）](assets/cards/music-ponte-vecchio.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">建筑与宏伟</span>
@@ -375,7 +375,7 @@
 ## M41 · 大山洞里的巨人国王醒了（格里格《山魔王的宫殿》）（格里格 (Edvard Grieg) · 1876 年）
 
 <div class="enc-card" markdown="1">
-![大山洞里的巨人国王醒了（格里格《山魔王的宫殿》）](assets/cards/music-grieg-hall-mountain.svg)
+![大山洞里的巨人国王醒了（格里格《山魔王的宫殿》）](assets/cards/music-grieg-hall-mountain.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">建筑与宏伟</span>

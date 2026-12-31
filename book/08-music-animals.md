@@ -22,7 +22,7 @@
 ## M01 · 威风凛凛狮子王（圣-桑《动物狂欢节》）（圣-桑 (Camille Saint-Saëns) · 1886 年）
 
 <div class="enc-card" markdown="1">
-![威风凛凛狮子王（圣-桑《动物狂欢节》）](assets/cards/music-animal-carnival-lion.svg)
+![威风凛凛狮子王（圣-桑《动物狂欢节》）](assets/cards/music-animal-carnival-lion.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">动物与古典</span>
@@ -61,7 +61,7 @@
 ## M02 · 爱转圈的大象圆舞曲（圣-桑）（圣-桑 · 1886 年）
 
 <div class="enc-card" markdown="1">
-![爱转圈的大象圆舞曲（圣-桑）](assets/cards/music-animal-carnival-elephant.svg)
+![爱转圈的大象圆舞曲（圣-桑）](assets/cards/music-animal-carnival-elephant.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">动物与古典</span>
@@ -100,7 +100,7 @@
 ## M03 · 月下安静湖水上的白天鹅（圣-桑 · 1886 年）
 
 <div class="enc-card" markdown="1">
-![月下安静湖水上的白天鹅](assets/cards/music-animal-carnival-swan.svg)
+![月下安静湖水上的白天鹅](assets/cards/music-animal-carnival-swan.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">动物与古典</span>
@@ -139,7 +139,7 @@
 ## M04 · 水晶泡泡海底世界（圣-桑《水族馆》）（圣-桑 · 1886 年）
 
 <div class="enc-card" markdown="1">
-![水晶泡泡海底世界（圣-桑《水族馆》）](assets/cards/music-animal-carnival-aquarium.svg)
+![水晶泡泡海底世界（圣-桑《水族馆》）](assets/cards/music-animal-carnival-aquarium.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">动物与古典</span>
@@ -178,7 +178,7 @@
 ## M14 · 吓你一跳的小玩笑（海顿《惊愕交响曲》慢板）（海顿 (Franz Joseph Haydn) · 1791 年）
 
 <div class="enc-card" markdown="1">
-![吓你一跳的小玩笑（海顿《惊愕交响曲》慢板）](assets/cards/music-haydn-surprise.svg)
+![吓你一跳的小玩笑（海顿《惊愕交响曲》慢板）](assets/cards/music-haydn-surprise.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">动物与古典</span>
@@ -217,7 +217,7 @@
 ## M21 · 慢慢走的乌龟阿公（圣-桑《动物狂欢节·乌龟》）（圣-桑 · 1886 年）
 
 <div class="enc-card" markdown="1">
-![慢慢走的乌龟阿公（圣-桑《动物狂欢节·乌龟》）](assets/cards/music-saint-seans-tortoises.svg)
+![慢慢走的乌龟阿公（圣-桑《动物狂欢节·乌龟》）](assets/cards/music-saint-seans-tortoises.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">动物与古典</span>
@@ -256,7 +256,7 @@
 ## M22 · 叮叮当当恐龙骨头舞（圣-桑《动物狂欢节·化石》）（圣-桑 · 1886 年）
 
 <div class="enc-card" markdown="1">
-![叮叮当当恐龙骨头舞（圣-桑《动物狂欢节·化石》）](assets/cards/music-saint-seans-fossils.svg)
+![叮叮当当恐龙骨头舞（圣-桑《动物狂欢节·化石》）](assets/cards/music-saint-seans-fossils.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">动物与古典</span>
@@ -295,7 +295,7 @@
 ## M30 · 雨点叮咚青蛙之笛（17世纪爱尔兰绿袖）（传统古曲 (Greensleeves) · 1580 年）
 
 <div class="enc-card" markdown="1">
-![雨点叮咚青蛙之笛（17世纪爱尔兰绿袖）](assets/cards/music-frog-galliard.svg)
+![雨点叮咚青蛙之笛（17世纪爱尔兰绿袖）](assets/cards/music-frog-galliard.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">动物与古典</span>

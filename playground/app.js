@@ -12,8 +12,8 @@
   const P_BY_ID = Object.fromEntries(PAINTINGS.map((p) => [p.id, p]));
   const M_BY_ID = Object.fromEntries(MUSIC.map((m) => [m.id, m]));
 
-  const SHELL_CACHE = "xiangxiang-art-music-shell-v10";
-  const MEDIA_CACHE = "xiangxiang-art-music-media-v1";
+  const SHELL_CACHE = "xiangxiang-art-music-shell-v11";
+  const MEDIA_CACHE = "xiangxiang-art-music-media-v2";
   const PROFILE_KEY = "xiangxiang_art_music_profile_v1";
   const IDB_NAME = "xiangxiang_art_music_photos_v1";
   const IDB_STORE = "craft_photos";
@@ -508,10 +508,13 @@
     listEl.innerHTML = MUSIC
       .map(
         (m, i) => `
-      <div class="radio-track ${i === radioIdx ? "active" : ""}" data-idx="${i}" style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;cursor:pointer;">
-        <div style="text-align:left;">
-          <div class="radio-track-name">${m.code} · ${m.name}</div>
-          <div class="radio-track-meta">${m.composer} · ${m.instrument} · ${m.duration_hint}</div>
+      <div class="radio-track ${i === radioIdx ? "active" : ""}" data-idx="${i}" style="display:flex;justify-content:space-between;align-items:center;gap:0.6rem;cursor:pointer;">
+        <div style="display:flex;align-items:center;gap:0.65rem;min-width:0;text-align:left;">
+          ${m.card_svg ? `<img src="${m.card_svg}" alt="${m.name}" loading="lazy" style="width:68px;aspect-ratio:4/3;object-fit:contain;background:#ffffff;border-radius:10px;border:1px solid var(--border);flex-shrink:0;display:block;">` : ""}
+          <div style="min-width:0;">
+            <div class="radio-track-name">${m.code} · ${m.name}</div>
+            <div class="radio-track-meta">${m.composer} · ${m.instrument} · ${m.duration_hint}</div>
+          </div>
         </div>
         <button class="pill-btn radio-detail-btn" data-mid="${m.id}" type="button" style="flex-shrink:0;font-size:0.78rem;">📖 赏析</button>
       </div>`)
@@ -971,7 +974,7 @@
       .map(
         (c) => `
       <button class="entry-card" data-cid="${c.id}" type="button" style="text-align:left;">
-        ${c.card_svg ? `<div style="aspect-ratio:16/9;overflow:hidden;background:var(--surface-soft);"><img src="${c.card_svg}" alt="${c.title}" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;"></div>` : ""}
+        ${c.card_svg ? `<div style="aspect-ratio:4/3;overflow:hidden;background:#ffffff;"><img src="${c.card_svg}" alt="${c.title}" loading="lazy" style="width:100%;height:100%;object-fit:contain;background:#ffffff;display:block;"></div>` : ""}
         <div class="entry-body" style="padding:0.85rem 1rem;">
           <div class="entry-title-row">
             <div class="entry-name">${c.title}</div>

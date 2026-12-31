@@ -25,7 +25,7 @@
 ## M17 · 长长睫毛玫瑰公主的圆舞曲（柴可夫斯基《睡美人》）（柴可夫斯基 (Tchaikovsky) · 1889 年）
 
 <div class="enc-card" markdown="1">
-![长长睫毛玫瑰公主的圆舞曲（柴可夫斯基《睡美人》）](assets/cards/music-sleeping-beauty.svg)
+![长长睫毛玫瑰公主的圆舞曲（柴可夫斯基《睡美人》）](assets/cards/music-sleeping-beauty.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">童话与芭蕾</span>
@@ -64,7 +64,7 @@
 ## M18 · 叮当脆糖霜仙子（柴可夫斯基《胡桃夹子》糖梅仙子）（柴可夫斯基 · 1892 年）
 
 <div class="enc-card" markdown="1">
-![叮当脆糖霜仙子（柴可夫斯基《胡桃夹子》糖梅仙子）](assets/cards/music-nutcracker-sugar.svg)
+![叮当脆糖霜仙子（柴可夫斯基《胡桃夹子》糖梅仙子）](assets/cards/music-nutcracker-sugar.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">童话与芭蕾</span>
