@@ -1,6 +1,6 @@
 /* Dual-cache Service Worker for 想想的名画古典乐手作馆
    SHELL_CACHE refreshes on deploy; MEDIA_CACHE persists downloaded paintings/audio/SVGs across updates. */
-const SHELL_CACHE = "xiangxiang-art-music-shell-v15";
+const SHELL_CACHE = "xiangxiang-art-music-shell-v16";
 const MEDIA_CACHE = "xiangxiang-art-music-media-v2";
 
 const CORE_ASSETS = [
