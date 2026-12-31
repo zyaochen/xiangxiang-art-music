@@ -20,7 +20,7 @@
 ## M24 · 大提琴的摇篮海（巴赫《第一无伴奏大提琴组曲》前奏曲）（巴赫 · 1720 年）
 
 <div class="enc-card" markdown="1">
-![大提琴的摇篮海（巴赫《第一无伴奏大提琴组曲》前奏曲）](assets/cards/music-bach-cello.svg)
+![大提琴的摇篮海（巴赫《第一无伴奏大提琴组曲》前奏曲）](assets/cards/music-bach-cello.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">乐器大探险</span>
@@ -59,7 +59,7 @@
 ## M25 · 为国王队伍前进（克拉克《丹麦王子进行曲》）（耶利米·克拉克 (Jeremiah Clarke) · 1700 年）
 
 <div class="enc-card" markdown="1">
-![为国王队伍前进（克拉克《丹麦王子进行曲》）](assets/cards/music-hummel-trumpet.svg)
+![为国王队伍前进（克拉克《丹麦王子进行曲》）](assets/cards/music-hummel-trumpet.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">乐器大探险</span>
@@ -98,7 +98,7 @@
 ## M26 · 天方夜谭海浪引子（里姆斯基-柯萨科夫）（里姆斯基-柯萨柯夫 · 1888 年）
 
 <div class="enc-card" markdown="1">
-![天方夜谭海浪引子（里姆斯基-柯萨科夫）](assets/cards/music-harp-magic.svg)
+![天方夜谭海浪引子（里姆斯基-柯萨科夫）](assets/cards/music-harp-magic.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">乐器大探险</span>
@@ -137,7 +137,7 @@
 ## M27 · 在溪边喝水的小百灵（魔笛《铃鸟之歌》巴比诺长笛）（莫扎特 · 1791 年）
 
 <div class="enc-card" markdown="1">
-![在溪边喝水的小百灵（魔笛《铃鸟之歌》巴比诺长笛）](assets/cards/music-flute-little.svg)
+![在溪边喝水的小百灵（魔笛《铃鸟之歌》巴比诺长笛）](assets/cards/music-flute-little.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">乐器大探险</span>
@@ -176,7 +176,7 @@
 ## M38 · 钟表店里滴答滴答（海顿《时钟交响曲》第二乐章）（海顿 · 1794 年）
 
 <div class="enc-card" markdown="1">
-![钟表店里滴答滴答（海顿《时钟交响曲》第二乐章）](assets/cards/music-haydn-clock.svg)
+![钟表店里滴答滴答（海顿《时钟交响曲》第二乐章）](assets/cards/music-haydn-clock.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">乐器大探险</span>
@@ -215,7 +215,7 @@
 ## M42 · 月亮躺在小湖上（二胡《二泉映月》）（阿炳（华彦钧） · 约 1940 年代）
 
 <div class="enc-card" markdown="1">
-![月亮躺在小湖上（二胡《二泉映月》）](assets/cards/music-erhu-erquan.svg)
+![月亮躺在小湖上（二胡《二泉映月》）](assets/cards/music-erhu-erquan.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">乐器大探险</span>

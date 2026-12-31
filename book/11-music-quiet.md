@@ -30,7 +30,7 @@
 ## M05 · 小鸟唱歌的春天清晨（维瓦尔第《四季·春》）（维瓦尔第 (Antonio Vivaldi) · 1725 年）
 
 <div class="enc-card" markdown="1">
-![小鸟唱歌的春天清晨（维瓦尔第《四季·春》）](assets/cards/music-four-seasons-spring.svg)
+![小鸟唱歌的春天清晨（维瓦尔第《四季·春》）](assets/cards/music-four-seasons-spring.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">自然与四季</span>
@@ -69,7 +69,7 @@
 ## M06 · 慢慢烤火的暖冬小屋（维瓦尔第《四季·冬》慢板）（维瓦尔第 · 1725 年）
 
 <div class="enc-card" markdown="1">
-![慢慢烤火的暖冬小屋（维瓦尔第《四季·冬》慢板）](assets/cards/music-four-seasons-winter.svg)
+![慢慢烤火的暖冬小屋（维瓦尔第《四季·冬》慢板）](assets/cards/music-four-seasons-winter.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">自然与四季</span>
@@ -108,7 +108,7 @@
 ## M08 · 祈祷一般安静的平均律钢琴（巴赫 G 大调前奏曲）（巴赫 / 古诺改编 (Gounod) · 1859 年）
 
 <div class="enc-card" markdown="1">
-![祈祷一般安静的平均律钢琴（巴赫 G 大调前奏曲）](assets/cards/music-ebb-ave-maria.svg)
+![祈祷一般安静的平均律钢琴（巴赫 G 大调前奏曲）](assets/cards/music-ebb-ave-maria.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">温柔与安静</span>
@@ -147,7 +147,7 @@
 ## M10 · 好朋友一个一个加入的小圆圈（帕赫贝尔《卡农》）（帕赫贝尔 (Johann Pachelbel) · 1680 年）
 
 <div class="enc-card" markdown="1">
-![好朋友一个一个加入的小圆圈（帕赫贝尔《卡农》）](assets/cards/music-canon-pachelbel.svg)
+![好朋友一个一个加入的小圆圈（帕赫贝尔《卡农》）](assets/cards/music-canon-pachelbel.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">温柔与安静</span>
@@ -186,7 +186,7 @@
 ## M11 · 月亮星星下的小夜曲（莫扎特《G大调弦乐小夜曲》）（莫扎特 (Wolfgang Amadeus Mozart) · 1787 年）
 
 <div class="enc-card" markdown="1">
-![月亮星星下的小夜曲（莫扎特《G大调弦乐小夜曲》）](assets/cards/music-eine-kleine.svg)
+![月亮星星下的小夜曲（莫扎特《G大调弦乐小夜曲》）](assets/cards/music-eine-kleine.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">温柔与安静</span>
@@ -225,7 +225,7 @@
 ## M12 · 月亮姐姐静悄悄撒银粉（德彪西《月光》）（德彪西 (Claude Debussy) · 1905 年）
 
 <div class="enc-card" markdown="1">
-![月亮姐姐静悄悄撒银粉（德彪西《月光》）](assets/cards/music-clair-de-lune.svg)
+![月亮姐姐静悄悄撒银粉（德彪西《月光》）](assets/cards/music-clair-de-lune.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">自然与四季</span>
@@ -264,7 +264,7 @@
 ## M15 · 冬风与雪花（维瓦尔第《四季·冬》第一乐章）（维瓦尔第 · 1725 年）
 
 <div class="enc-card" markdown="1">
-![冬风与雪花（维瓦尔第《四季·冬》第一乐章）](assets/cards/music-vivaldi-winter.svg)
+![冬风与雪花（维瓦尔第《四季·冬》第一乐章）](assets/cards/music-vivaldi-winter.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">自然与四季</span>
@@ -303,7 +303,7 @@
 ## M16 · 月光下的安静湖船（贝多芬《月光奏鸣曲》慢板）（贝多芬 · 1801 年）
 
 <div class="enc-card" markdown="1">
-![月光下的安静湖船（贝多芬《月光奏鸣曲》慢板）](assets/cards/music-beethoven-moonlight.svg)
+![月光下的安静湖船（贝多芬《月光奏鸣曲》慢板）](assets/cards/music-beethoven-moonlight.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">温柔与安静</span>
@@ -342,7 +342,7 @@
 ## M29 · 坐在红色沙发上慢慢想心事（萨蒂《裸体歌舞 No.1》）（埃里克·萨蒂 (Erik Satie) · 1888 年）
 
 <div class="enc-card" markdown="1">
-![坐在红色沙发上慢慢想心事（萨蒂《裸体歌舞 No.1》）](assets/cards/music-gymnopedie.svg)
+![坐在红色沙发上慢慢想心事（萨蒂《裸体歌舞 No.1》）](assets/cards/music-gymnopedie.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">温柔与安静</span>
@@ -381,7 +381,7 @@
 ## M31 · 弦上的月光告白（巴赫《G弦上的咏叹调》）（巴赫 · 1720 年）
 
 <div class="enc-card" markdown="1">
-![弦上的月光告白（巴赫《G弦上的咏叹调》）](assets/cards/music-bach-air.svg)
+![弦上的月光告白（巴赫《G弦上的咏叹调》）](assets/cards/music-bach-air.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">温柔与安静</span>
@@ -420,7 +420,7 @@
 ## M32 · 叮铃铃月亮铃小夜曲（舒伯特《小夜曲》）（舒伯特 (Franz Schubert) · 1826 年）
 
 <div class="enc-card" markdown="1">
-![叮铃铃月亮铃小夜曲（舒伯特《小夜曲》）](assets/cards/music-bell-lullaby.svg)
+![叮铃铃月亮铃小夜曲（舒伯特《小夜曲》）](assets/cards/music-bell-lullaby.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">温柔与安静</span>
@@ -459,7 +459,7 @@
 ## M35 · 北欧橘色雪山上升起太阳（格里格《培尔·金特·晨曲》）（格里格 (Edvard Grieg) · 1875 年）
 
 <div class="enc-card" markdown="1">
-![北欧橘色雪山上升起太阳（格里格《培尔·金特·晨曲》）](assets/cards/music-morning-mood.svg)
+![北欧橘色雪山上升起太阳（格里格《培尔·金特·晨曲》）](assets/cards/music-morning-mood.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">自然与四季</span>
@@ -498,7 +498,7 @@
 ## M36 · 春日田园舞曲（维瓦尔第《四季·春》第三乐章）（维瓦尔第 · 1725 年）
 
 <div class="enc-card" markdown="1">
-![春日田园舞曲（维瓦尔第《四季·春》第三乐章）](assets/cards/music-spring-vivaldi.svg)
+![春日田园舞曲（维瓦尔第《四季·春》第三乐章）](assets/cards/music-spring-vivaldi.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">自然与四季</span>
@@ -537,7 +537,7 @@
 ## M37 · 像月光一样温柔的慢板（莫扎特《小夜曲》第二乐章）（莫扎特 · 1787 年）
 
 <div class="enc-card" markdown="1">
-![像月光一样温柔的慢板（莫扎特《小夜曲》第二乐章）](assets/cards/music-eine-kleine-andante.svg)
+![像月光一样温柔的慢板（莫扎特《小夜曲》第二乐章）](assets/cards/music-eine-kleine-andante.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">温柔与安静</span>
@@ -576,7 +576,7 @@
 ## M39 · 欢快小溪二重奏（舒伯特 A 大调小提琴奏鸣曲第四乐章）（舒伯特 · 1817 年）
 
 <div class="enc-card" markdown="1">
-![欢快小溪二重奏（舒伯特 A 大调小提琴奏鸣曲第四乐章）](assets/cards/music-schubert-trout.svg)
+![欢快小溪二重奏（舒伯特 A 大调小提琴奏鸣曲第四乐章）](assets/cards/music-schubert-trout.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">自然与四季</span>
@@ -615,7 +615,7 @@
 ## M40 · 一朵开在森林边缘的小野玫瑰（麦克道威尔《致一朵野玫瑰》）（爱德华·麦克道威尔 (Edward MacDowell) · 1896 年）
 
 <div class="enc-card" markdown="1">
-![一朵开在森林边缘的小野玫瑰（麦克道威尔《致一朵野玫瑰》）](assets/cards/music-macdowell-wild-rose.svg)
+![一朵开在森林边缘的小野玫瑰（麦克道威尔《致一朵野玫瑰》）](assets/cards/music-macdowell-wild-rose.webp)
 
 <div class="enc-meta">
   <span class="enc-pill">温柔与安静</span>

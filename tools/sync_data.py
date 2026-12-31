@@ -20,6 +20,14 @@ DATA_DIR = ROOT / "data"
 BOOK_DIR = ROOT / "book"
 PG_DIR = ROOT / "playground"
 
+
+def _card_rel(prefix: str, item_id: str) -> str:
+    """Prefer upgraded watercolor WebP when present, else fall back to SVG."""
+    webp = BOOK_DIR / "assets" / "cards" / f"{prefix}-{item_id}.webp"
+    ext = "webp" if webp.is_file() else "svg"
+    return f"assets/cards/{prefix}-{item_id}.{ext}"
+
+
 CHAPTER_SPEC = [
     (
         "02-west-figures.md",
@@ -325,7 +333,7 @@ def render_music_card(
     return f"""## {track["code"]} · {track["name"]}（{track["composer"]} · {track["year_label"]}）
 
 <div class="enc-card" markdown="1">
-![{track["name"]}](assets/cards/music-{track["id"]}.svg)
+![{track["name"]}]({_card_rel("music", track["id"])})
 
 <div class="enc-meta">
   <span class="enc-pill">{track["category"]}</span>
@@ -482,13 +490,21 @@ def render_outputs() -> dict[Path, str]:
         chunks.append(_chapter_tail(items, kind))
         outputs[BOOK_DIR / fname] = "\n".join(chunks)
 
-    svg_assets = [
-        f"../assets/svg/{p.name}"
-        for p in sorted((BOOK_DIR / "assets" / "svg").glob("*.svg"))
-    ] + [
-        f"../assets/cards/{p.name}"
-        for p in sorted((BOOK_DIR / "assets" / "cards").glob("*.svg"))
-    ]
+    svg_assets = (
+        [
+            f"../assets/svg/{p.name}"
+            for p in sorted((BOOK_DIR / "assets" / "svg").glob("*.svg"))
+        ]
+        + [
+            f"../assets/cards/{p.name}"
+            for p in sorted((BOOK_DIR / "assets" / "cards").glob("*.webp"))
+        ]
+        + [
+            f"../assets/cards/{p.name}"
+            for p in sorted((BOOK_DIR / "assets" / "cards").glob("*.svg"))
+            if not (BOOK_DIR / "assets" / "cards" / f"{p.stem}.webp").is_file()
+        ]
+    )
     pg_paintings = []
     for p in paintings:
         m = manifest.get(f"painting:{p['id']}", {})
@@ -518,7 +534,7 @@ def render_outputs() -> dict[Path, str]:
         en = template_enrichment(m)
         item = dict(m)
         item["audio"] = f"../assets/audio/{m['id']}.mp3"
-        item["card_svg"] = f"../assets/cards/music-{m['id']}.svg"
+        item["card_svg"] = f"../{_card_rel('music', m['id'])}"
         item["credit"] = (
             f"{mm.get('author', 'Wikimedia Commons / Musopen')}（{mm.get('license', 'Open License')}）"
         )

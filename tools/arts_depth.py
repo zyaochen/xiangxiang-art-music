@@ -476,7 +476,7 @@ def enrich_crafts(crafts: list[dict]) -> list[dict]:
         merged["safety"] = d.get(
             "safety", "使用可水洗儿童安全耗材，剪裁环节由大人陪伴协助。"
         )
-        merged["card_svg"] = f"../assets/cards/craft-{c['id']}.svg"
+        merged["card_svg"] = f"../assets/cards/craft-{c['id']}.webp"
         out.append(merged)
     return out
 
