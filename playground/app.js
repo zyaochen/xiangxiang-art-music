@@ -12,7 +12,7 @@
   const P_BY_ID = Object.fromEntries(PAINTINGS.map((p) => [p.id, p]));
   const M_BY_ID = Object.fromEntries(MUSIC.map((m) => [m.id, m]));
 
-  const SHELL_CACHE = "xiangxiang-art-music-shell-v8";
+  const SHELL_CACHE = "xiangxiang-art-music-shell-v9";
   const MEDIA_CACHE = "xiangxiang-art-music-media-v1";
   const PROFILE_KEY = "xiangxiang_art_music_profile_v1";
   const IDB_NAME = "xiangxiang_art_music_photos_v1";
@@ -1156,6 +1156,7 @@
       tip: "抱想想看看窗外远处 20 秒，或闭眼只听古典乐电台休息一会儿。",
     });
     window.XXCore.initKidMode({ container: document.querySelector(".topbar-actions") });
+    window.XXCore.initMinimalChrome({ slug: "art-music", primaryTabs: ["gallery", "radio", "mixer", "quiz"] });
     const dl = window.XXCore.parseDeepLink();
     if (dl.tab && document.querySelector(`.tab-btn[data-tab="${dl.tab}"]`)) {
       activateTab(dl.tab);
